@@ -6,7 +6,7 @@ import { RichText } from '@payloadcms/richtext-lexical/react'
 import { Newsletter, PostCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
-import { formatDate, getPost, getPosts, mediaUrl } from '@/lib/data'
+import { formatDate, getPost, getPosts, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
 
 export const revalidate = 3600
 
@@ -64,7 +64,7 @@ export default async function PostPage({ params }: Props) {
           </div>
 
           <div className="author-box">
-            <img src="/images/portrait-green.webp" alt="Habib ur Rehman" />
+            <img src={profilePhoto(await getSettings(), 'thumb')} alt="Habib ur Rehman" />
             <div>
               <strong>Habib ur Rehman</strong>
               <p>

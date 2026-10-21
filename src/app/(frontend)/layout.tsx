@@ -3,7 +3,7 @@ import React from 'react'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Blocks'
 import { Reveal } from '@/components/Reveal'
-import { getSettings } from '@/lib/data'
+import { getSettings, profilePhoto } from '@/lib/data'
 import './styles.css'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SERVER_URL || 'https://habiburrehman.tech'
@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: 'Habib ur Rehman',
       title,
       description: s.metaDescription || undefined,
-      images: ['/images/portrait-green.webp'],
+      images: [profilePhoto(s)],
     },
     twitter: { card: 'summary_large_image' },
   }

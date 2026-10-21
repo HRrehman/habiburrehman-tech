@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { Newsletter, TestimonialCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
-import { getMentorship, getSettings, getTestimonials } from '@/lib/data'
+import { getMentorship, getSettings, getTestimonials, profilePhoto } from '@/lib/data'
 
 export const revalidate = 3600
 
@@ -21,7 +21,7 @@ export default async function MentorshipPage() {
     <>
       <PageHero word="Mentorship" eyebrow="Consultations & Mentorships" title={page.headline} lead={page.intro}>
         <div className="avatar-ring" style={{ marginTop: 34, marginBottom: 0 }} data-reveal>
-          <img src="/images/portrait-green.webp" alt="Habib ur Rehman" />
+          <img src={profilePhoto(settings, 'thumb')} alt="Habib ur Rehman" />
         </div>
       </PageHero>
 

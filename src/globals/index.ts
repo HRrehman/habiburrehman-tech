@@ -45,6 +45,14 @@ export const SiteSettings: GlobalConfig = {
               ],
             },
             {
+              name: 'profilePhoto',
+              type: 'upload',
+              relationTo: 'media',
+              admin: {
+                description: 'Your main photo: blog author box, mentorship page, home mentorship card and social share image.',
+              },
+            },
+            {
               name: 'bookingUrl',
               type: 'text',
               admin: { description: 'Calendly / Cal.com link for mentorship calls. Empty = contact form.' },
@@ -197,6 +205,22 @@ export const AboutPage: GlobalConfig = {
   ...common,
   fields: [
     headline('headline', 'Hero headline'),
+    {
+      name: 'photo',
+      label: 'Profile photo (round)',
+      type: 'upload',
+      relationTo: 'media',
+      admin: { description: 'Round photo above the story. Empty = Profile photo from Site Settings.' },
+    },
+    {
+      name: 'gallery',
+      label: 'Photo collage',
+      type: 'upload',
+      relationTo: 'media',
+      hasMany: true,
+      maxRows: 4,
+      admin: { description: '4 photos shown tilted in the "Life as a builder" section. Portrait (tall) photos look best.' },
+    },
     { name: 'story', type: 'richText', label: 'My story' },
     headline('builderHeadline', '“Life as a builder” headline'),
     { name: 'builderLeft', type: 'textarea' },
