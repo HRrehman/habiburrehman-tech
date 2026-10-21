@@ -4,7 +4,7 @@ import { RichText } from '@payloadcms/richtext-lexical/react'
 import { CtaBand, Newsletter } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { Headline, PageHero, Stripes } from '@/components/ui'
-import { getAbout, getHome } from '@/lib/data'
+import { getAbout, getHome, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
 
 export const revalidate = 3600
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'From a $30 website to 2,000+ projects, the story of Habib ur Rehman, WordPress developer, designer and mentor.',
 }
 
-const GALLERY = [
+const DEFAULT_GALLERY = [
   ['/images/desk-code.webp', 'Habib coding at his desk'],
   ['/images/cafe-sitting.webp', 'Habib at a café'],
   ['/images/smile-tee.webp', 'Habib smiling'],
@@ -22,7 +22,11 @@ const GALLERY = [
 ]
 
 export default async function AboutPage() {
-  const [about, home] = await Promise.all([getAbout(), getHome()])
+  const [about, home, settings] = await Promise.all([getAbout(), getHome(), getSettings()])
+  const uploaded = (about.gallery ?? [])
+    .filter((m) => typeof m === 'object')
+    .map((m) => [mediaUrl(m, 'card')!, (m as { alt?: string }).alt ?? ''])
+  const gallery = uploaded.length ? uploaded : DEFAULT_GALLERY
 
   return (
     <>
@@ -41,7 +45,7 @@ export default async function AboutPage() {
       <section className="section on-light" style={{ paddingBottom: 0 }}>
         <div className="container">
           <div className="avatar-ring" data-reveal>
-            <img src="/images/portrait-green.webp" alt="Habib ur Rehman" />
+            <img src={mediaUrl(about.photo, 'thumb', profilePhoto(settings, 'thumb'))} alt="Habib ur Rehman" />
           </div>
           {about.story && (
             <div className="prose lead-first" data-reveal>
@@ -79,7 +83,7 @@ export default async function AboutPage() {
           </div>
 
           <div className="collage" data-reveal>
-            {GALLERY.map(([src, alt]) => (
+            {gallery.map(([src, alt]) => (
               <figure key={src}>
                 <img src={src} alt={alt} loading="lazy" />
               </figure>

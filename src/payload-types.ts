@@ -949,6 +949,14 @@ export interface AboutPage {
    * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
    */
   headline?: string | null;
+  /**
+   * Round photo above the story. Empty = Profile photo from Site Settings.
+   */
+  photo?: (number | null) | Media;
+  /**
+   * 4 photos shown tilted in the "Life as a builder" section. Portrait (tall) photos look best.
+   */
+  gallery?: (number | Media)[] | null;
   story?: {
     root: {
       type: string;
@@ -1049,6 +1057,10 @@ export interface SiteSetting {
   whatsapp?: string | null;
   location?: string | null;
   /**
+   * Your main photo: blog author box, mentorship page, home mentorship card and social share image.
+   */
+  profilePhoto?: (number | null) | Media;
+  /**
    * Calendly / Cal.com link for mentorship calls. Empty = contact form.
    */
   bookingUrl?: string | null;
@@ -1127,6 +1139,8 @@ export interface HomePageSelect<T extends boolean = true> {
  */
 export interface AboutPageSelect<T extends boolean = true> {
   headline?: T;
+  photo?: T;
+  gallery?: T;
   story?: T;
   builderHeadline?: T;
   builderLeft?: T;
@@ -1203,6 +1217,7 @@ export interface SiteSettingsSelect<T extends boolean = true> {
   email?: T;
   whatsapp?: T;
   location?: T;
+  profilePhoto?: T;
   bookingUrl?: T;
   socials?:
     | T

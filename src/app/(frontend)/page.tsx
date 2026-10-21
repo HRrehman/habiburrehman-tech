@@ -19,6 +19,7 @@ import {
   getTestimonials,
   getTools,
   mediaUrl,
+  profilePhoto,
   proofAvatars,
 } from '@/lib/data'
 
@@ -295,7 +296,7 @@ export default async function HomePage() {
             <span className="eyebrow dark">{home.mentorship?.eyebrow}</span>
             <h3>
               {home.mentorship?.title}
-              <img src="/images/portrait-green.webp" alt="" />
+              <img src={profilePhoto(settings, 'thumb')} alt="" />
             </h3>
             <Paragraphs text={home.mentorship?.description} />
             <Link href="/mentorship" className="btn dark">

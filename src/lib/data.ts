@@ -98,6 +98,10 @@ export function proofAvatars(home: { proofAvatars?: (number | Media)[] | null })
   return urls.length ? urls : undefined
 }
 
+/** Habib's main photo from Site Settings, or the bundled default. */
+export const profilePhoto = (settings: { profilePhoto?: number | Media | null }, size: 'thumb' | 'card' = 'card') =>
+  mediaUrl(settings.profilePhoto, size, '/images/portrait-green.webp')!
+
 export const formatDate = (date?: string | null) =>
   date
     ? new Date(date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
