@@ -1,0 +1,133 @@
+/* eslint-disable @next/next/no-img-element */
+import type { Metadata } from 'next'
+import { RichText } from '@payloadcms/richtext-lexical/react'
+import { CtaBand, Newsletter } from '@/components/Blocks'
+import { Icon } from '@/components/Icon'
+import { Headline, PageHero, Stripes } from '@/components/ui'
+import { getAbout, getHome } from '@/lib/data'
+
+export const revalidate = 3600
+
+export const metadata: Metadata = {
+  title: 'About',
+  description:
+    'From a $30 website to 2,000+ projects, the story of Habib ur Rehman, WordPress developer, designer and mentor.',
+}
+
+const GALLERY = [
+  ['/images/desk-code.webp', 'Habib coding at his desk'],
+  ['/images/cafe-sitting.webp', 'Habib at a café'],
+  ['/images/smile-tee.webp', 'Habib smiling'],
+  ['/images/talk-solutions.webp', 'Habib on a client call'],
+]
+
+export default async function AboutPage() {
+  const [about, home] = await Promise.all([getAbout(), getHome()])
+
+  return (
+    <>
+      <PageHero word="Habib ur Rehman" title={about.headline}>
+        <div className="pills" data-reveal style={{ '--d': '0.15s' } as React.CSSProperties}>
+          {home.introRoles?.map((r, i) => (
+            <span key={r.id ?? i} className={`pill${i === 1 ? ' active' : ''}`}>
+              {r.label}
+            </span>
+          ))}
+        </div>
+      </PageHero>
+
+      <Stripes />
+
+      <section className="section on-light" style={{ paddingBottom: 0 }}>
+        <div className="container">
+          <div className="avatar-ring" data-reveal>
+            <img src="/images/portrait-green.webp" alt="Habib ur Rehman" />
+          </div>
+          {about.story && (
+            <div className="prose lead-first" data-reveal>
+              <RichText data={about.story} />
+            </div>
+          )}
+        </div>
+        <div className="container" style={{ marginTop: 90 }}>
+          <div className="stats">
+            {home.stats?.map((s, i) => (
+              <div className="stat" key={s.id ?? i} data-reveal>
+                <strong>{s.value}</strong>
+                <span>{s.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div style={{ height: 100 }} />
+      </section>
+
+      <Stripes flip />
+
+      <section className="section on-dark">
+        <div className="container">
+          <div className="two-col">
+            <div data-reveal>
+              <h2>
+                <Headline text={about.builderHeadline} gold />
+              </h2>
+              <p className="big">{about.builderLeft}</p>
+            </div>
+            <p className="big strong" data-reveal style={{ marginTop: 10 }}>
+              {about.builderRight}
+            </p>
+          </div>
+
+          <div className="collage" data-reveal>
+            {GALLERY.map(([src, alt]) => (
+              <figure key={src}>
+                <img src={src} alt={alt} loading="lazy" />
+              </figure>
+            ))}
+          </div>
+
+          <div className="focus-grid">
+            {about.focus?.map((f, i) => (
+              <div className="focus-item" key={f.id ?? i} data-reveal style={{ '--d': `${(i % 3) * 0.08}s` } as React.CSSProperties}>
+                <Icon name={f.icon ?? 'code'} />
+                <h3>{f.title}</h3>
+                <p>{f.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Stripes />
+
+      {!!about.timeline?.length && (
+        <section className="section on-light">
+          <div className="container">
+            <div className="section-head" data-reveal>
+              <span className="eyebrow">The Journey</span>
+              <h2>
+                From $30 to <span className="hl">2K+.</span>
+              </h2>
+            </div>
+            <div className="timeline">
+              {about.timeline.map((t, i) => (
+                <div className="t-row" key={t.id ?? i} data-reveal>
+                  <div className="t-year">{t.year}</div>
+                  <div>
+                    <h3>{t.title}</h3>
+                    {t.text && <p>{t.text}</p>}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 90 }}>
+              <CtaBand />
+            </div>
+          </div>
+        </section>
+      )}
+
+      <Newsletter />
+    </>
+  )
+}
