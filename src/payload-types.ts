@@ -106,12 +106,14 @@ export interface Config {
     'about-page': AboutPage;
     'mentorship-page': MentorshipPage;
     'site-settings': SiteSetting;
+    'email-settings': EmailSetting;
   };
   globalsSelect: {
     'home-page': HomePageSelect<false> | HomePageSelect<true>;
     'about-page': AboutPageSelect<false> | AboutPageSelect<true>;
     'mentorship-page': MentorshipPageSelect<false> | MentorshipPageSelect<true>;
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    'email-settings': EmailSettingsSelect<false> | EmailSettingsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -1078,6 +1080,40 @@ export interface SiteSetting {
   createdAt?: string | null;
 }
 /**
+ * Where website form submissions are emailed, and the mailbox (SMTP) that sends them. Save, then use “Send test email”.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "email-settings".
+ */
+export interface EmailSetting {
+  id: number;
+  /**
+   * Off = submissions are only saved in the dashboard Inbox.
+   */
+  enabled?: boolean | null;
+  recipients?:
+    | {
+        email: string;
+        id?: string | null;
+      }[]
+    | null;
+  notifyMessages?: boolean | null;
+  notifySubscribers?: boolean | null;
+  autoReply?: boolean | null;
+  fromName?: string | null;
+  /**
+   * Must be the SMTP mailbox (or an alias of it).
+   */
+  fromEmail?: string | null;
+  host?: string | null;
+  port?: number | null;
+  secure?: boolean | null;
+  username?: string | null;
+  password?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "home-page_select".
  */
@@ -1229,6 +1265,32 @@ export interface SiteSettingsSelect<T extends boolean = true> {
   announcementEnabled?: T;
   announcementText?: T;
   announcementLink?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "email-settings_select".
+ */
+export interface EmailSettingsSelect<T extends boolean = true> {
+  enabled?: T;
+  recipients?:
+    | T
+    | {
+        email?: T;
+        id?: T;
+      };
+  notifyMessages?: T;
+  notifySubscribers?: T;
+  autoReply?: T;
+  fromName?: T;
+  fromEmail?: T;
+  host?: T;
+  port?: T;
+  secure?: T;
+  username?: T;
+  password?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

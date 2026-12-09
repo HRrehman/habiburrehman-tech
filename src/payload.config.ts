@@ -15,6 +15,8 @@ import { Tools } from './collections/Tools'
 import { Testimonials } from './collections/Testimonials'
 import { Messages, Subscribers } from './collections/Inbox'
 import { AboutPage, HomePage, MentorshipPage, SiteSettings } from './globals'
+import { EmailSettings } from './globals/EmailSettings'
+import { sendTestEmail } from './lib/email'
 import { seed } from './seed'
 import { migrations } from './migrations'
 
@@ -45,7 +47,22 @@ export default buildConfig({
     },
   },
   collections: [Posts, Projects, Services, Tools, Testimonials, Media, Messages, Subscribers, Users],
-  globals: [HomePage, AboutPage, MentorshipPage, SiteSettings],
+  globals: [HomePage, AboutPage, MentorshipPage, SiteSettings, EmailSettings],
+  endpoints: [
+    {
+      path: '/email/test',
+      method: 'post',
+      handler: async (req) => {
+        if (!req.user) return Response.json({ message: 'Please sign in.' }, { status: 401 })
+        try {
+          const to = await sendTestEmail(req.payload)
+          return Response.json({ message: `Sent! Check ${to.join(' and ')}.` })
+        } catch (err) {
+          return Response.json({ message: `Failed: ${(err as Error).message}` }, { status: 500 })
+        }
+      },
+    },
+  ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {

@@ -2,6 +2,7 @@
 
 import config from '@payload-config'
 import { getPayload } from 'payload'
+import { notifyMessage, notifySubscriber } from '@/lib/email'
 
 export type FormState = { ok: boolean; message: string } | null
 
@@ -22,6 +23,10 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
   })
   if (!existing.totalDocs) {
     await payload.create({ collection: 'subscribers', data: { email, source }, overrideAccess: true })
+    await notifySubscriber(payload, email, source)
+  } else if (source === 'toolkit') {
+    // Already subscribed but asked for the toolkit again: just resend it.
+    await notifySubscriber(payload, email, source)
   }
 
   return {
@@ -50,11 +55,12 @@ export async function sendMessage(_prev: FormState, formData: FormData): Promise
   if (message.length < 10) return { ok: false, message: 'Please share a few more details (10+ characters).' }
 
   const payload = await getPayload({ config })
-  await payload.create({
+  const doc = await payload.create({
     collection: 'messages',
     data: { name, email, message, type, budget: get('budget'), service: get('service') },
     overrideAccess: true,
   })
+  await notifyMessage(payload, { id: doc.id, name, email, message, type, budget: get('budget'), service: get('service') })
 
   return { ok: true, message: `Thanks ${name.split(' ')[0]}! I’ll reply within 24 hours.` }
 }
