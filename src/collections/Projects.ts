@@ -9,6 +9,9 @@ export const PROJECT_CATEGORIES = [
   'Landing Page',
   'Custom Plugin',
   'Redesign',
+  'Shopify',
+  'Web App',
+  'AI Automation',
 ] as const
 
 export const Projects: CollectionConfig = {

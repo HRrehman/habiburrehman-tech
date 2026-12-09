@@ -9,6 +9,7 @@ export const TOOL_CATEGORIES = [
   'Performance',
   'Design',
   'Workflow',
+  'AI & Automation',
 ] as const
 
 export const Tools: CollectionConfig = {

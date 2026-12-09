@@ -284,7 +284,19 @@ export interface Project {
    * URL part, auto-generated from the title if left empty.
    */
   slug?: string | null;
-  category?: ('WordPress' | 'WooCommerce' | 'LMS' | 'Landing Page' | 'Custom Plugin' | 'Redesign') | null;
+  category?:
+    | (
+        | 'WordPress'
+        | 'WooCommerce'
+        | 'LMS'
+        | 'Landing Page'
+        | 'Custom Plugin'
+        | 'Redesign'
+        | 'Shopify'
+        | 'Web App'
+        | 'AI Automation'
+      )
+    | null;
   /**
    * Card colour when there is no cover image.
    */
@@ -375,8 +387,21 @@ export interface Service {
   /**
    * Portfolio category shown on the service page.
    */
-  relatedCategory?: ('WordPress' | 'WooCommerce' | 'LMS' | 'Landing Page' | 'Custom Plugin' | 'Redesign') | null;
-  icon?: ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench') | null;
+  relatedCategory?:
+    | (
+        | 'WordPress'
+        | 'WooCommerce'
+        | 'LMS'
+        | 'Landing Page'
+        | 'Custom Plugin'
+        | 'Redesign'
+        | 'Shopify'
+        | 'Web App'
+        | 'AI Automation'
+      )
+    | null;
+  icon?:
+    ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench' | 'app' | 'ai') | null;
   /**
    * Lower numbers show first.
    */
@@ -397,7 +422,7 @@ export interface Tool {
   icon?: string | null;
   description?: string | null;
   url?: string | null;
-  category?: ('Core' | 'Builders' | 'eCommerce' | 'Performance' | 'Design' | 'Workflow') | null;
+  category?: ('Core' | 'Builders' | 'eCommerce' | 'Performance' | 'Design' | 'Workflow' | 'AI & Automation') | null;
   /**
    * Show in the homepage logo strip
    */
@@ -423,6 +448,18 @@ export interface Testimonial {
   quote: string;
   rating?: number | null;
   avatar?: (number | null) | Media;
+  /**
+   * Upload the client’s MP4. Under ~50 MB is best (compress long videos first).
+   */
+  videoFile?: (number | null) | Media;
+  /**
+   * Used when no file is uploaded. YouTube Shorts links work too.
+   */
+  videoUrl?: string | null;
+  /**
+   * Optional thumbnail. YouTube links get one automatically.
+   */
+  poster?: (number | null) | Media;
   /**
    * Lower numbers show first.
    */
@@ -718,6 +755,9 @@ export interface TestimonialsSelect<T extends boolean = true> {
   quote?: T;
   rating?: T;
   avatar?: T;
+  videoFile?: T;
+  videoUrl?: T;
+  poster?: T;
   order?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -875,6 +915,15 @@ export interface HomePage {
    * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
    */
   heroHeadline?: string | null;
+  /**
+   * Shown in place of {rotate} in the headline, one after another.
+   */
+  heroRotatingWords?:
+    | {
+        word: string;
+        id?: string | null;
+      }[]
+    | null;
   heroSubheading?: string | null;
   heroProof?: string | null;
   /**
@@ -916,6 +965,18 @@ export interface HomePage {
    */
   servicesHeadline?: string | null;
   servicesBlurb?: string | null;
+  processEyebrow?: string | null;
+  /**
+   * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
+   */
+  processHeadline?: string | null;
+  processSteps?:
+    | {
+        title: string;
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
   /**
    * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
    */
@@ -926,6 +987,10 @@ export interface HomePage {
    * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
    */
   testimonialsHeadline?: string | null;
+  /**
+   * Wrap the highlight word in *asterisks* (shown in orange/gold). Press Enter for a line break.
+   */
+  videoReviewsHeadline?: string | null;
   toolkit?: {
     eyebrow?: string | null;
     title?: string | null;
@@ -982,7 +1047,9 @@ export interface AboutPage {
   builderRight?: string | null;
   focus?:
     | {
-        icon?: ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench') | null;
+        icon?:
+          | ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench' | 'app' | 'ai')
+          | null;
         title: string;
         text: string;
         id?: string | null;
@@ -1119,6 +1186,12 @@ export interface EmailSetting {
  */
 export interface HomePageSelect<T extends boolean = true> {
   heroHeadline?: T;
+  heroRotatingWords?:
+    | T
+    | {
+        word?: T;
+        id?: T;
+      };
   heroSubheading?: T;
   heroProof?: T;
   proofAvatars?: T;
@@ -1145,10 +1218,20 @@ export interface HomePageSelect<T extends boolean = true> {
   servicesEyebrow?: T;
   servicesHeadline?: T;
   servicesBlurb?: T;
+  processEyebrow?: T;
+  processHeadline?: T;
+  processSteps?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        id?: T;
+      };
   workHeadline?: T;
   workProof?: T;
   workBlurb?: T;
   testimonialsHeadline?: T;
+  videoReviewsHeadline?: T;
   toolkit?:
     | T
     | {

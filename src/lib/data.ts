@@ -2,7 +2,7 @@ import 'server-only'
 import config from '@payload-config'
 import { getPayload } from 'payload'
 import { cache } from 'react'
-import type { Media } from '@/payload-types'
+import type { Media, Testimonial } from '@/payload-types'
 
 export const payload = cache(() => getPayload({ config }))
 
@@ -106,3 +106,33 @@ export const formatDate = (date?: string | null) =>
   date
     ? new Date(date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
     : ''
+
+/** YouTube / Vimeo page URL → embeddable player URL (+ YouTube thumbnail). */
+export function videoEmbed(url?: string | null): { embed: string; thumb?: string } | null {
+  if (!url) return null
+  const yt = url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/)
+  if (yt) return { embed: `https://www.youtube-nocookie.com/embed/${yt[1]}?autoplay=1&rel=0`, thumb: `https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg` }
+  const vimeo = url.match(/vimeo\.com\/(?:video\/)?(\d+)/)
+  if (vimeo) return { embed: `https://player.vimeo.com/video/${vimeo[1]}?autoplay=1` }
+  return null
+}
+
+/** Testimonials that have a video (file or link), shaped for <VideoReviews>. */
+export function videoReviews(testimonials: Testimonial[]) {
+  return testimonials
+    .map((t) => {
+      const src = typeof t.videoFile === 'object' && t.videoFile ? t.videoFile.url : null
+      const ext = src ? null : videoEmbed(t.videoUrl)
+      if (!src && !ext) return null
+      return {
+        id: t.id,
+        name: t.name,
+        role: t.role,
+        quote: t.quote,
+        src,
+        embed: ext?.embed ?? null,
+        poster: mediaUrl(t.poster, 'card') ?? ext?.thumb ?? null,
+      }
+    })
+    .filter((v): v is NonNullable<typeof v> => v !== null)
+}

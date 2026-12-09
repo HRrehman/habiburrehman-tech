@@ -82,6 +82,8 @@ export default buildConfig({
     vercelBlobStorage({
       enabled: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
       alwaysInsertFields: true,
+      // Browser uploads straight to Blob, so large video reviews skip the 4.5 MB function limit.
+      clientUploads: true,
       collections: { media: { disablePayloadAccessControl: true } },
       token: process.env.BLOB_READ_WRITE_TOKEN,
     }),

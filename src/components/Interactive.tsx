@@ -1,0 +1,159 @@
+'use client'
+
+import { useEffect, useRef, useState } from 'react'
+import { Icon } from './Icon'
+
+const reduced = () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/* ---------- Hero: words that swap in place ---------- */
+export function RotatingWords({ words, interval = 2200 }: { words: string[]; interval?: number }) {
+  const [i, setI] = useState(0)
+  useEffect(() => {
+    if (words.length < 2 || reduced()) return
+    const id = setInterval(() => setI((n) => (n + 1) % words.length), interval)
+    return () => clearInterval(id)
+  }, [words.length, interval])
+
+  return (
+    <span className="rotator" aria-live="polite">
+      {/* Longest word reserves the width so the line never jumps. */}
+      <span className="rotator-sizer" aria-hidden="true">
+        {words.reduce((a, b) => (b.length > a.length ? b : a), '')}
+      </span>
+      {words.map((w, n) => (
+        <span key={w} className={`rotator-word${n === i ? ' on' : ''}`} aria-hidden={n !== i}>
+          {w}
+        </span>
+      ))}
+    </span>
+  )
+}
+
+/* ---------- Stats: count up once visible ("2K+", "6+", "1.5K+") ---------- */
+export function CountUp({ value }: { value: string }) {
+  const m = value.match(/^([^\d]*)([\d.,]+)(.*)$/)
+  const target = m ? parseFloat(m[2].replace(/,/g, '')) : NaN
+  const decimals = m && m[2].includes('.') ? m[2].split('.')[1].length : 0
+  const [n, setN] = useState<number | null>(null)
+  const ref = useRef<HTMLSpanElement>(null)
+
+  useEffect(() => {
+    if (!m || Number.isNaN(target) || reduced()) return
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return
+        io.disconnect()
+        const t0 = performance.now()
+        const dur = 1400
+        const tick = (now: number) => {
+          const f = Math.min(1, (now - t0) / dur)
+          setN(target * (1 - Math.pow(1 - f, 3)))
+          if (f < 1) requestAnimationFrame(tick)
+        }
+        setN(0)
+        requestAnimationFrame(tick)
+      },
+      { threshold: 0.4 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [value])
+
+  if (!m || n === null) return <span ref={ref}>{value}</span>
+  return (
+    <span ref={ref}>
+      {m[1]}
+      {n.toFixed(decimals)}
+      {m[3]}
+    </span>
+  )
+}
+
+/* ---------- Video reviews ---------- */
+export type VideoReview = {
+  id: string | number
+  name: string
+  role?: string | null
+  quote?: string | null
+  src?: string | null // MP4 file
+  embed?: string | null // YouTube / Vimeo embed URL
+  poster?: string | null
+}
+
+export function VideoReviews({ items }: { items: VideoReview[] }) {
+  const [open, setOpen] = useState<VideoReview | null>(null)
+
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(null)
+    document.addEventListener('keydown', onKey)
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.body.style.overflow = ''
+    }
+  }, [open])
+
+  return (
+    <>
+      <div className="vreviews">
+        {items.map((v, i) => (
+          <button
+            key={v.id}
+            type="button"
+            className="vcard"
+            data-reveal
+            style={{ '--d': `${(i % 4) * 0.06}s` } as React.CSSProperties}
+            onClick={() => setOpen(v)}
+            aria-label={`Play video review from ${v.name}`}
+          >
+            {v.poster ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={v.poster} alt="" loading="lazy" />
+            ) : v.src ? (
+              <video src={`${v.src}#t=0.5`} muted playsInline preload="metadata" />
+            ) : (
+              <span className="vcard-blank" />
+            )}
+            <span className="vcard-shade" />
+            <span className="vcard-play">
+              <Icon name="play" />
+            </span>
+            <span className="vcard-meta">
+              <strong>{v.name}</strong>
+              {v.role && <small>{v.role}</small>}
+            </span>
+          </button>
+        ))}
+      </div>
+
+      {open && (
+        <div className="vmodal" role="dialog" aria-modal="true" aria-label={`Video review from ${open.name}`} onClick={() => setOpen(null)}>
+          <div className="vmodal-box" onClick={(e) => e.stopPropagation()}>
+            <button type="button" className="vmodal-close" onClick={() => setOpen(null)} aria-label="Close video">
+              <Icon name="close" />
+            </button>
+            {open.src ? (
+              <video src={open.src} controls autoPlay playsInline poster={open.poster ?? undefined} />
+            ) : open.embed ? (
+              <iframe
+                src={open.embed}
+                title={`Video review from ${open.name}`}
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+              />
+            ) : null}
+            <div className="vmodal-cap">
+              <strong>{open.name}</strong>
+              {open.role && <span>{open.role}</span>}
+              {open.quote && <p>“{open.quote}”</p>}
+            </div>
+          </div>
+        </div>
+      )}
+    </>
+  )
+}

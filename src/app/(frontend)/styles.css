@@ -2701,3 +2701,318 @@ button.pill:hover {
     padding: calc(var(--header-h) + 60px) 0 90px;
   }
 }
+
+/* ==========================================================================
+   Positioning refresh: rotating hero words, count-up stats, process, video reviews
+   ========================================================================== */
+
+.h1-line {
+  display: block;
+}
+.rotator {
+  position: relative;
+  display: inline-grid;
+  vertical-align: bottom;
+  color: var(--orange);
+}
+.rotator > * {
+  grid-area: 1 / 1;
+}
+.rotator-sizer {
+  visibility: hidden;
+}
+.rotator-word {
+  justify-self: center;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(0.45em);
+  filter: blur(6px);
+  transition:
+    opacity 0.5s var(--ease),
+    transform 0.6s var(--ease),
+    filter 0.5s var(--ease);
+}
+.rotator-word.on {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+.rotator-word.on::after {
+  content: '';
+  display: inline-block;
+  width: 0.14em;
+  height: 0.14em;
+  margin-left: 0.04em;
+  border-radius: 50%;
+  background: var(--orange);
+  animation: dot-pop 2.2s var(--ease) infinite;
+}
+@keyframes dot-pop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  12% {
+    transform: translateY(-0.35em) scale(1.15);
+  }
+  24% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Process ---------- */
+.process {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  counter-reset: step;
+  position: relative;
+}
+.process::before {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: 28px;
+  right: calc((100% - 72px) / 5 - 28px);
+  height: 2px;
+  background: repeating-linear-gradient(90deg, var(--line-light) 0 8px, transparent 8px 16px);
+}
+.process li {
+  position: relative;
+  padding: 0 4px;
+}
+.process-n {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--deep);
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  box-shadow: 0 0 0 8px var(--cream);
+  transition:
+    background 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
+.process li:hover .process-n {
+  background: var(--orange);
+  transform: translateY(-4px);
+}
+.process h3 {
+  margin: 22px 0 8px;
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--deep);
+}
+.process p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--muted-light);
+}
+
+/* ---------- Video reviews ---------- */
+.vreviews {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.vcard {
+  position: relative;
+  aspect-ratio: 9 / 14;
+  border: 0;
+  padding: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--deep);
+  color: var(--cream);
+  text-align: left;
+  font: inherit;
+}
+.vcard img,
+.vcard video,
+.vcard-blank {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.vcard-blank {
+  background: radial-gradient(circle at 30% 20%, var(--pine-2), var(--forest));
+}
+.vcard:hover img,
+.vcard:hover video {
+  transform: scale(1.05);
+}
+.vcard-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 36, 26, 0) 45%, rgba(15, 36, 26, 0.92));
+}
+.vcard-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 66px;
+  height: 66px;
+  margin: -33px 0 0 -33px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--orange);
+  color: #fff;
+  box-shadow: 0 0 0 0 rgba(238, 96, 24, 0.55);
+  animation: play-pulse 2.4s infinite;
+  transition: transform 0.3s var(--ease);
+}
+.vcard:hover .vcard-play {
+  transform: scale(1.1);
+}
+.vcard-play svg {
+  width: 26px;
+  height: 26px;
+  margin-left: 3px;
+  fill: currentColor;
+}
+@keyframes play-pulse {
+  70% {
+    box-shadow: 0 0 0 18px rgba(238, 96, 24, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(238, 96, 24, 0);
+  }
+}
+.vcard-meta {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 16px;
+}
+.vcard-meta strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 19px;
+}
+.vcard-meta small {
+  font-size: 13px;
+  color: var(--muted-dark);
+}
+.vmodal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(10, 22, 16, 0.86);
+  backdrop-filter: blur(6px);
+  animation: fade-in 0.25s var(--ease);
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.vmodal-box {
+  position: relative;
+  width: min(960px, 100%);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--forest);
+}
+.vmodal-box video,
+.vmodal-box iframe {
+  width: 100%;
+  max-height: 72vh;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #000;
+  object-fit: contain;
+}
+.vmodal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(242, 240, 233, 0.92);
+  color: var(--forest);
+  cursor: pointer;
+}
+.vmodal-close svg {
+  width: 20px;
+  height: 20px;
+}
+.vmodal-cap {
+  padding: 18px 24px 22px;
+  color: var(--cream);
+}
+.vmodal-cap strong {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin-right: 10px;
+}
+.vmodal-cap span {
+  color: var(--muted-dark);
+  font-size: 14px;
+}
+.vmodal-cap p {
+  margin: 8px 0 0;
+  color: var(--muted-dark);
+}
+
+@media (max-width: 980px) {
+  .process {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .process::before {
+    top: 28px;
+    bottom: 28px;
+    left: 27px;
+    right: auto;
+    width: 2px;
+    height: auto;
+    background: repeating-linear-gradient(180deg, var(--line-light) 0 8px, transparent 8px 16px);
+  }
+  .process li {
+    padding-left: 80px;
+  }
+  .process-n {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  .process h3 {
+    margin-top: 10px;
+  }
+  .vreviews {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rotator-word,
+  .rotator-word.on::after,
+  .vcard-play {
+    animation: none;
+    transition: none;
+  }
+}
