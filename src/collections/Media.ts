@@ -16,7 +16,7 @@ export const Media: CollectionConfig = {
     },
   ],
   upload: {
-    mimeTypes: ['image/*'],
+    mimeTypes: ['image/*', 'video/mp4', 'video/webm', 'video/quicktime'],
     imageSizes: [
       { name: 'thumb', width: 480 },
       { name: 'card', width: 960 },

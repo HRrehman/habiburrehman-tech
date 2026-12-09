@@ -9,6 +9,7 @@ import {
   TestimonialCard,
 } from '@/components/Blocks'
 import { SubscribeForm } from '@/components/Forms'
+import { CountUp, RotatingWords, VideoReviews } from '@/components/Interactive'
 import { Asterisk, Icon } from '@/components/Icon'
 import { Avatars, BgMarquee, ButtonLink, Headline, Paragraphs, Stripes } from '@/components/ui'
 import {
@@ -21,6 +22,7 @@ import {
   mediaUrl,
   profilePhoto,
   proofAvatars,
+  videoReviews,
 } from '@/lib/data'
 
 export const revalidate = 3600
@@ -55,6 +57,9 @@ export default async function HomePage() {
   const half = Math.ceil(marqueeTools.length / 2)
   const toolRows = [marqueeTools.slice(0, half), marqueeTools.slice(half)]
   const projectRows = [projects.filter((_, i) => i % 2 === 0), projects.filter((_, i) => i % 2 === 1)]
+  const videos = videoReviews(testimonials)
+  const textReviews = testimonials.filter((t) => t.quote)
+  const rotating = (home.heroRotatingWords ?? []).map((w) => w.word).filter(Boolean)
   const roles = home.introRoles?.length ? home.introRoles : [{ label: 'Developer', id: 'd' }]
 
   return (
@@ -65,7 +70,23 @@ export default async function HomePage() {
         <div className="container">
           <div className="hero-copy">
             <h1 data-reveal>
-              <Headline text={home.heroHeadline} />
+              {home.heroHeadline?.includes('{rotate}') ? (
+                home.heroHeadline.split(/\n/).map((line, i) => (
+                  <span key={i} className="h1-line">
+                    {line.includes('{rotate}') ? (
+                      <>
+                        <Headline text={line.split('{rotate}')[0]} />
+                        <RotatingWords words={rotating.length ? rotating : ['websites']} />
+                        <Headline text={line.split('{rotate}')[1]} />
+                      </>
+                    ) : (
+                      <Headline text={line} />
+                    )}
+                  </span>
+                ))
+              ) : (
+                <Headline text={home.heroHeadline} />
+              )}
             </h1>
             <p className="hero-sub" data-reveal style={{ '--d': '0.08s' } as React.CSSProperties}>
               {home.heroSubheading}
@@ -187,7 +208,9 @@ export default async function HomePage() {
           <div className="stats">
             {home.stats?.map((s, i) => (
               <div className="stat" key={s.id ?? i} data-reveal style={{ '--d': `${i * 0.08}s` } as React.CSSProperties}>
-                <strong>{s.value}</strong>
+                <strong>
+                  <CountUp value={s.value} />
+                </strong>
                 <span>{s.label}</span>
               </div>
             ))}
@@ -217,6 +240,32 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ============ PROCESS ============ */}
+      {!!home.processSteps?.length && (
+        <section className="section on-light process-section" style={{ paddingTop: 0 }}>
+          <div className="container">
+            <div className="section-head" data-reveal>
+              {home.processEyebrow && <span className="eyebrow">{home.processEyebrow}</span>}
+              <h2>
+                <Headline text={home.processHeadline} />
+              </h2>
+            </div>
+            <ol className="process">
+              {home.processSteps.map((s, i) => (
+                <li key={s.id ?? i} data-reveal style={{ '--d': `${i * 0.08}s` } as React.CSSProperties}>
+                  <span className="process-n">{String(i + 1).padStart(2, '0')}</span>
+                  <h3>
+                    {s.title}
+                    <span className="hl">.</span>
+                  </h3>
+                  <p>{s.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
 
       <Stripes flip />
 
@@ -259,7 +308,21 @@ export default async function HomePage() {
       <Stripes />
 
       {/* ============ TESTIMONIALS ============ */}
-      {testimonials.length > 0 && (
+      {videos.length > 0 && (
+        <section className="section on-light" style={{ paddingBottom: 0 }}>
+          <div className="container">
+            <div className="section-head" data-reveal>
+              <span className="eyebrow">Video Reviews</span>
+              <h2>
+                <Headline text={home.videoReviewsHeadline || 'Hear it from my *clients.*'} />
+              </h2>
+            </div>
+            <VideoReviews items={videos} />
+          </div>
+        </section>
+      )}
+
+      {textReviews.length > 0 && (
         <section className="section on-light" style={{ paddingBottom: 40 }}>
           <div className="container">
             <div className="section-head" data-reveal>
@@ -269,7 +332,7 @@ export default async function HomePage() {
               </h2>
             </div>
             <div className="cards-3">
-              {testimonials.slice(0, 6).map((t, i) => (
+              {textReviews.slice(0, 6).map((t, i) => (
                 <TestimonialCard key={t.id} t={t} delay={(i % 3) * 0.08} />
               ))}
             </div>

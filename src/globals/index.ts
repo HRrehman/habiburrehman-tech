@@ -110,6 +110,13 @@ export const HomePage: GlobalConfig = {
           label: 'Hero',
           fields: [
             headline('heroHeadline', 'Headline'),
+            {
+              name: 'heroRotatingWords',
+              label: 'Rotating words',
+              type: 'array',
+              admin: { description: 'Shown in place of {rotate} in the headline, one after another.' },
+              fields: [{ name: 'word', type: 'text', required: true }],
+            },
             { name: 'heroSubheading', type: 'textarea', label: 'Sub-heading' },
             { name: 'heroProof', type: 'text', label: 'Social proof line' },
             {
@@ -163,6 +170,22 @@ export const HomePage: GlobalConfig = {
           ],
         },
         {
+          label: 'Process',
+          fields: [
+            { name: 'processEyebrow', type: 'text' },
+            headline('processHeadline', 'Headline'),
+            {
+              name: 'processSteps',
+              type: 'array',
+              maxRows: 6,
+              fields: [
+                { name: 'title', type: 'text', required: true },
+                { name: 'text', type: 'textarea', required: true },
+              ],
+            },
+          ],
+        },
+        {
           label: 'Work',
           fields: [
             headline('workHeadline', 'Headline'),
@@ -174,6 +197,7 @@ export const HomePage: GlobalConfig = {
           label: 'Offers',
           fields: [
             headline('testimonialsHeadline', 'Testimonials headline'),
+            headline('videoReviewsHeadline', 'Video reviews headline'),
             block('toolkit', 'Toolkit card', [
               { name: 'eyebrow', type: 'text' },
               { name: 'title', type: 'text' },
