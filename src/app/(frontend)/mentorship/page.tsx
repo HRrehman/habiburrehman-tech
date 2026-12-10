@@ -123,7 +123,7 @@ export default async function MentorshipPage() {
       <section className="section on-light">
         <div className="container">
           {testimonials.length > 0 && (
-            <div className="cards-3" style={{ marginBottom: 100 }}>
+            <div className="cards-3 swipe" style={{ marginBottom: 100 }}>
               {testimonials.slice(3, 6).map((t, i) => (
                 <TestimonialCard key={t.id} t={t} delay={i * 0.08} />
               ))}

@@ -183,7 +183,7 @@ export default async function ServicePage({ params }: Props) {
                   Projects like <span className="hl">this.</span>
                 </h2>
               </div>
-              <div className="grid-projects">
+              <div className="grid-projects swipe">
                 {shownProjects.map((p) => (
                   <article key={p.id} className="project-item" data-reveal>
                     <ProjectCard project={p} />
@@ -196,7 +196,7 @@ export default async function ServicePage({ params }: Props) {
           )}
 
           {testimonials.length > 0 && (
-            <div className="cards-3" style={{ marginTop: 90 }}>
+            <div className="cards-3 swipe" style={{ marginTop: 90 }}>
               {testimonials.slice(0, 3).map((t, i) => (
                 <TestimonialCard key={t.id} t={t} delay={i * 0.08} />
               ))}
@@ -222,7 +222,7 @@ export default async function ServicePage({ params }: Props) {
                   Other <span className="hl">services.</span>
                 </h2>
               </div>
-              <div className="cards-3">
+              <div className="cards-3 swipe">
                 {others.map((s, i) => (
                   <ServiceCard key={s.id} service={s} delay={i * 0.08} />
                 ))}

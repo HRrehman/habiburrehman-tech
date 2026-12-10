@@ -163,7 +163,7 @@ export default async function ProjectPage({ params }: Props) {
               More <span className="hl">projects.</span>
             </h2>
           </div>
-          <div className="grid-projects">
+          <div className="grid-projects swipe">
             {others.map((p) => (
               <article key={p.id} className="project-item">
                 <ProjectCard project={p} />

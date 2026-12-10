@@ -77,7 +77,7 @@ export default async function ServicesPage() {
                   <Headline text={home.testimonialsHeadline} />
                 </h2>
               </div>
-              <div className="cards-3" style={{ marginBottom: 90 }}>
+              <div className="cards-3 swipe" style={{ marginBottom: 90 }}>
                 {testimonials.slice(0, 3).map((t, i) => (
                   <TestimonialCard key={t.id} t={t} delay={i * 0.08} />
                 ))}

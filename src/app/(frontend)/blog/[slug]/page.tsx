@@ -124,7 +124,7 @@ export default async function PostPage({ params }: Props) {
                   Keep <span className="hl">reading.</span>
                 </h2>
               </div>
-              <div className="cards-3">
+              <div className="cards-3 swipe">
                 {related.map((p) => (
                   <PostCard key={p.id} post={p} />
                 ))}
