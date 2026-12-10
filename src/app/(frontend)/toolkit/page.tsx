@@ -3,24 +3,20 @@ import { BrandIcon } from '@/components/BrandIcon'
 import { Newsletter } from '@/components/Blocks'
 import { SubscribeForm } from '@/components/Forms'
 import { Icon } from '@/components/Icon'
+import { ToolkitGrid } from '@/components/ToolkitGrid'
 import { PageHero, Stripes } from '@/components/ui'
 import { TOOL_CATEGORIES } from '@/collections/Tools'
 import { getHome, getTools } from '@/lib/data'
+import { TOOLKIT } from '@/lib/toolkit'
 
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'Tools & Toolkit',
+  title: 'Free Developer Toolkit: Checklists, Templates & AI Prompts',
   description:
-    'The tools, plugins and platforms I use to build fast WordPress websites, plus the free Ultimate WordPress Power Toolkit.',
+    'Free website launch checklist, WordPress speed worksheet, client onboarding kit and 20 AI prompts for developers, plus the tools I use to build websites, web apps and automations.',
+  alternates: { canonical: '/toolkit' },
 }
-
-const INCLUDED = [
-  'My go-to plugin stack for speed, security & SEO',
-  'Pre-launch checklist for WordPress & WooCommerce',
-  'The 5-minute speed diagnosis worksheet',
-  'Client onboarding & proposal templates',
-]
 
 export default async function ToolkitPage() {
   const [tools, home] = await Promise.all([getTools(), getHome()])
@@ -32,33 +28,47 @@ export default async function ToolkitPage() {
     <>
       <PageHero
         word="Toolkit"
-        eyebrow="Tools & Plugins"
-        title="Crafted experiences with tools that power the *web.*"
-        lead="The exact stack behind 2,000+ projects, and a free toolkit so you can use it too."
+        eyebrow="Free Resources"
+        title="The builder’s toolkit, *free.*"
+        lead="The checklists, templates, AI prompts and tools behind 2,000+ projects. Pop in your email and everything unlocks instantly."
       />
 
       <Stripes />
 
-      <section className="section on-light">
+      <section className="section on-light" id="resources">
         <div className="container">
-          <div className="toolkit-box" data-reveal>
+          <div className="kit-unlock" id="unlock" data-reveal>
             <div>
-              <span className="eyebrow">Free Download</span>
-              <h2>{home.toolkit?.title || 'Ultimate WordPress Power Toolkit'}</h2>
+              <span className="eyebrow">Unlock everything</span>
+              <h2>{home.toolkit?.title || 'The Builder’s Toolkit'}</h2>
               <p>{home.toolkit?.description}</p>
-              <SubscribeForm source="toolkit" button="Send Me The Toolkit" left />
             </div>
-            <ul className="checks" style={{ fontSize: 16.5, gap: 14 }}>
-              {INCLUDED.map((t) => (
-                <li key={t}>
-                  <Icon name="check" />
-                  {t}
+            <div>
+              <SubscribeForm source="toolkit" button="Unlock The Toolkit" left />
+              <ul className="kit-perks">
+                <li>
+                  <Icon name="check" /> 4 resources, free forever
                 </li>
-              ))}
-            </ul>
+                <li>
+                  <Icon name="check" /> Save any of them as a PDF
+                </li>
+                <li>
+                  <Icon name="check" /> No spam, unsubscribe anytime
+                </li>
+              </ul>
+            </div>
           </div>
 
-          <div style={{ marginTop: 100 }}>
+          <ToolkitGrid items={TOOLKIT.map(({ slug, title, short, icon, format, tone }) => ({ slug, title, short, icon, format, tone }))} />
+
+          <div style={{ marginTop: 110 }}>
+            <div className="section-head" data-reveal>
+              <span className="eyebrow">My Stack</span>
+              <h2>
+                Tools I use <span className="hl">every day.</span>
+              </h2>
+              <p>The platforms, frameworks and AI tools behind my WordPress sites, web apps and automations.</p>
+            </div>
             {groups.map((g) => (
               <div className="tool-group" key={g.name}>
                 <h2 data-reveal>

@@ -1,6 +1,6 @@
 'use client'
 
-import { useActionState } from 'react'
+import { useActionState, useEffect } from 'react'
 import { sendMessage, subscribe, type FormState } from '@/app/(frontend)/actions'
 import { Icon } from './Icon'
 
@@ -20,6 +20,16 @@ export function SubscribeForm({
   left?: boolean
 }) {
   const [state, action, pending] = useActionState<FormState, FormData>(subscribe, null)
+
+  // Toolkit sign-ups unlock the resources on this device straight away.
+  useEffect(() => {
+    if (source === 'toolkit' && state?.ok) {
+      try {
+        localStorage.setItem('hur_toolkit', '1')
+      } catch {}
+      window.dispatchEvent(new Event('hur:toolkit-unlocked'))
+    }
+  }, [source, state])
 
   return (
     <div>

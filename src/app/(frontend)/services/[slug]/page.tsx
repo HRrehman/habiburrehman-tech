@@ -6,6 +6,7 @@ import { CtaBand, Newsletter, ProjectCard, ServiceCard, TestimonialCard } from '
 import { Icon } from '@/components/Icon'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
 import { getProjects, getService, getServices, getTestimonials, PROCESS } from '@/lib/data'
+import { JsonLd, PERSON_ID, SITE_URL, breadcrumbs, faqPage } from '@/components/JsonLd'
 
 export const revalidate = 3600
 
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: service.seo?.metaTitle || service.title,
     description: service.seo?.metaDescription || service.description,
+    alternates: { canonical: `/services/${service.slug}` },
   }
 }
 
@@ -47,6 +49,34 @@ export default async function ServicePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: service.title,
+            description: service.seo?.metaDescription || service.description,
+            url: `${SITE_URL}/services/${service.slug}`,
+            provider: { '@id': PERSON_ID },
+            areaServed: 'Worldwide',
+            ...(service.startingPrice?.match(/$([d,]+)/)
+              ? {
+                  offers: {
+                    '@type': 'Offer',
+                    priceCurrency: 'USD',
+                    price: service.startingPrice.match(/$([d,]+)/)![1].replace(/,/g, ''),
+                    description: service.startingPrice,
+                  },
+                }
+              : {}),
+          },
+          breadcrumbs([
+            ['Services', '/services'],
+            [service.title, `/services/${service.slug}`],
+          ]),
+          ...(service.faqs?.length ? [faqPage(service.faqs)] : []),
+        ]}
+      />
       <PageHero word={service.title} eyebrow="Service" title={highlightLast(service.title)} lead={service.description}>
         <div className="hero-actions" data-reveal style={{ '--d': '0.2s' } as React.CSSProperties}>
           <ButtonLink href={contactHref}>Start This Project</ButtonLink>

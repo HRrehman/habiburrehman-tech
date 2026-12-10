@@ -171,7 +171,18 @@ export interface Post {
    * URL part, auto-generated from the title if left empty.
    */
   slug?: string | null;
-  category?: ('WordPress' | 'WooCommerce' | 'Performance' | 'Freelancing' | 'Design' | 'Dil Ki Baat') | null;
+  category?:
+    | (
+        | 'WordPress'
+        | 'WooCommerce'
+        | 'Performance'
+        | 'Freelancing'
+        | 'Design'
+        | 'Dil Ki Baat'
+        | 'Web Apps'
+        | 'AI & Automation'
+      )
+    | null;
   publishedAt?: string | null;
   /**
    * Minutes (optional).
@@ -401,7 +412,22 @@ export interface Service {
       )
     | null;
   icon?:
-    ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench' | 'app' | 'ai') | null;
+    | (
+        | 'wordpress'
+        | 'cart'
+        | 'speed'
+        | 'plug'
+        | 'design'
+        | 'shield'
+        | 'graduation'
+        | 'wrench'
+        | 'app'
+        | 'ai'
+        | 'user'
+        | 'code'
+        | 'heart'
+      )
+    | null;
   /**
    * Lower numbers show first.
    */
@@ -1048,7 +1074,21 @@ export interface AboutPage {
   focus?:
     | {
         icon?:
-          | ('wordpress' | 'cart' | 'speed' | 'plug' | 'design' | 'shield' | 'graduation' | 'wrench' | 'app' | 'ai')
+          | (
+              | 'wordpress'
+              | 'cart'
+              | 'speed'
+              | 'plug'
+              | 'design'
+              | 'shield'
+              | 'graduation'
+              | 'wrench'
+              | 'app'
+              | 'ai'
+              | 'user'
+              | 'code'
+              | 'heart'
+            )
           | null;
         title: string;
         text: string;
@@ -1097,6 +1137,24 @@ export interface MentorshipPage {
   topics?:
     | {
         text: string;
+        icon?:
+          | (
+              | 'wordpress'
+              | 'cart'
+              | 'speed'
+              | 'plug'
+              | 'design'
+              | 'shield'
+              | 'graduation'
+              | 'wrench'
+              | 'app'
+              | 'ai'
+              | 'user'
+              | 'code'
+              | 'heart'
+            )
+          | null;
+        description?: string | null;
         id?: string | null;
       }[]
     | null;
@@ -1312,6 +1370,8 @@ export interface MentorshipPageSelect<T extends boolean = true> {
     | T
     | {
         text?: T;
+        icon?: T;
+        description?: T;
         id?: T;
       };
   faq?:

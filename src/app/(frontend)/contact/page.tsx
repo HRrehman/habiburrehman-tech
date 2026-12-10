@@ -6,8 +6,10 @@ import { PageHero, Stripes } from '@/components/ui'
 import { getServices, getSettings } from '@/lib/data'
 
 export const metadata: Metadata = {
-  title: 'Contact',
-  description: 'Start a WordPress project or book a mentorship call with Habib ur Rehman. Replies within 24 hours.',
+  title: 'Contact: Start a Project',
+  description:
+    'Start a WordPress, web app or AI automation project, or book a mentorship call with Habib ur Rehman. Replies within 24 hours.',
+  alternates: { canonical: '/contact' },
 }
 
 type Props = { searchParams: Promise<{ type?: string; service?: string }> }

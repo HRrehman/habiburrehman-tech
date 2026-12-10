@@ -220,15 +220,15 @@ export function welcomeEmail(source: keyof typeof SOURCE_LABEL) {
     label: toolkit ? 'Your toolkit' : 'Welcome',
     body: toolkit
       ? `${h1('Here’s your toolkit.')}
-        <p style="margin:0;">Thanks for grabbing it. Everything is on one page so it stays up to date: my plugin stack, launch checklists, speed worksheet, templates and the AI tools I use every day.</p>
-        ${button(`${SITE}/toolkit#resources`, 'Open the toolkit →')}
+        <p style="margin:0;">Thanks for grabbing it. Inside: the website launch checklist, the speed diagnosis worksheet, my client onboarding kit and 20 AI prompts I use every day. Each one opens in your browser and can be saved as a PDF.</p>
+        ${button(`${SITE}/toolkit?unlocked=1#resources`, 'Open the toolkit →')}
         <p style="margin:22px 0 0;color:${C.muted};">Stuck on something? Just reply to this email. It comes straight to me.</p>`
       : `${h1('Welcome aboard!')}
         <p style="margin:0;">Dil Ki Baat is where I share what I learn building websites, web apps and automations: honest stories, practical tips and the occasional mistake.</p>
         ${button(`${SITE}/blog`, 'Read the latest posts →')}
         <p style="margin:22px 0 0;color:${C.muted};">You can reply to any email. I read them all.</p>`,
   })
-  return { subject, html, text: toolkit ? `Your toolkit: ${SITE}/toolkit#resources` : `Welcome! Latest posts: ${SITE}/blog` }
+  return { subject, html, text: toolkit ? `Your toolkit: ${SITE}/toolkit?unlocked=1#resources` : `Welcome! Latest posts: ${SITE}/blog` }
 }
 
 /* ---------------------------------- sending --------------------------------- */

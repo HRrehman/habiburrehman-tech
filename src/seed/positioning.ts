@@ -234,7 +234,7 @@ export async function applyPositioning(payload: Payload, req?: PayloadRequest) {
     slug: 'home-page',
     ...ctx,
     data: {
-      heroHeadline: 'I build\n{rotate}\nthat grow businesses.',
+      heroHeadline: 'I build {rotate}\nthat grow businesses.',
       heroRotatingWords: [{ word: 'websites' }, { word: 'web apps' }, { word: 'dashboards' }, { word: 'AI automations' }],
       heroSubheading:
         'Full-stack web developer and WordPress expert. From fast WordPress and WooCommerce sites to custom React / Next.js apps and AI automations, built by someone who has shipped 2,000+ projects since 2020.',

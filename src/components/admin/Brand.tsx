@@ -25,8 +25,9 @@ export function NavBrand() {
     <div className="hur-navbrand">
       <a href="/admin" className="hur-navbrand-logo">
         hur<span>.</span>
-        <small>Dashboard</small>
+        <small>Site</small>
       </a>
+      <span className="hur-navbrand-sub">Habib ur Rehman · habiburrehman.tech</span>
       <a href="/admin" className="hur-navlink">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
           <rect x="3" y="3" width="7" height="9" rx="2" />

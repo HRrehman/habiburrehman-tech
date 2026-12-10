@@ -2,9 +2,11 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { RichText } from '@payloadcms/richtext-lexical/react'
-import { CtaBand, Newsletter, ProjectCard } from '@/components/Blocks'
+import { Newsletter, ProjectCard } from '@/components/Blocks'
+import { Icon } from '@/components/Icon'
 import { ButtonLink, PageHero, Stripes } from '@/components/ui'
 import { getProject, getProjects } from '@/lib/data'
+import { JsonLd, PERSON_ID, breadcrumbs } from '@/components/JsonLd'
 
 export const revalidate = 3600
 
@@ -20,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: project.seo?.metaTitle || project.title,
     description: project.seo?.metaDescription || project.summary,
+    alternates: { canonical: `/portfolio/${project.slug}` },
   }
 }
 
@@ -37,6 +40,23 @@ export default async function ProjectPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CreativeWork',
+            name: project.title,
+            description: project.summary,
+            creator: { '@id': PERSON_ID },
+            genre: project.category ?? undefined,
+            dateCreated: project.year ?? undefined,
+          },
+          breadcrumbs([
+            ['Portfolio', '/portfolio'],
+            [project.title, `/portfolio/${project.slug}`],
+          ]),
+        ]}
+      />
       <PageHero word={project.category ?? 'Project'} eyebrow="Case Study" title={project.title} lead={project.summary}>
         {project.liveUrl && (
           <div className="hero-actions" data-reveal>
@@ -92,6 +112,48 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       </section>
 
+      <Stripes flip />
+
+      {/* Dark break between the case study and more projects */}
+      <section className="section on-dark case-next">
+        <div className="container case-next-grid">
+          <div data-reveal>
+            <span className="eyebrow">Your project next?</span>
+            <h2>
+              Want results like <span className="hl gold">these?</span>
+            </h2>
+            <p>
+              Tell me what you’re building. Within 24 hours you’ll get my honest take, a rough plan and a fixed quote,
+              whether it’s a WordPress site, a store, a custom web app or an automation.
+            </p>
+            <div className="case-next-cta">
+              <Link href="/contact" className="btn">
+                Start a Project <Icon name="arrow" />
+              </Link>
+              <Link href="/services" className="btn ghost">
+                See Services
+              </Link>
+            </div>
+          </div>
+          <ol className="case-next-steps" data-reveal style={{ '--d': '0.1s' } as React.CSSProperties}>
+            {[
+              ['Discovery call', 'Your goal, audience and what success looks like.'],
+              ['Clear proposal', 'Scope, timeline and a fixed price. No surprises.'],
+              ['Build & updates', 'A live preview link and regular progress updates.'],
+              ['Launch & support', 'Go-live, training and 30 days of free support.'],
+            ].map(([t, d], i) => (
+              <li key={t}>
+                <span>{String(i + 1).padStart(2, '0')}</span>
+                <div>
+                  <strong>{t}</strong>
+                  <p>{d}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       <Stripes />
 
       <section className="section on-light" style={{ paddingTop: 80 }}>
@@ -114,9 +176,6 @@ export default async function ProjectPage({ params }: Props) {
               View All Projects
             </Link>
           </p>
-          <div style={{ marginTop: 90 }}>
-            <CtaBand />
-          </div>
         </div>
       </section>
 

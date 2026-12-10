@@ -14,6 +14,9 @@ export const SERVICE_ICONS = [
   'wrench',
   'app',
   'ai',
+  'user',
+  'code',
+  'heart',
 ] as const
 
 export const Services: CollectionConfig = {

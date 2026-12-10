@@ -54,6 +54,11 @@ export async function Dashboard({ payload, user }: Props) {
     ])
 
   const name = (user as { name?: string } | null)?.name?.split(' ')[0] || 'Habib'
+  const email = (await payload.findGlobal({ slug: 'email-settings', depth: 0, overrideAccess: true })) as {
+    enabled?: boolean | null
+    password?: string | null
+  }
+  const emailReady = Boolean(email.enabled !== false && email.password)
 
   const stats = [
     {
@@ -82,13 +87,12 @@ export async function Dashboard({ payload, user }: Props) {
 
   return (
     <Gutter className="hur-dash">
-      <section className="hur-hero">
-        <div style={{ position: 'relative', zIndex: 1 }}>
-          <small>hur. dashboard</small>
-          <h1>
+      <header className="hur-head">
+        <div>
+          <span className="hur-eyebrow">
             {greeting()}, {name}
-            <span>.</span>
-          </h1>
+          </span>
+          <h1>Overview</h1>
           <p>Here’s what’s happening on habiburrehman.tech today.</p>
         </div>
         <div className="hur-hero-actions">
@@ -102,7 +106,19 @@ export async function Dashboard({ payload, user }: Props) {
             <Icon name="external" /> View Site
           </a>
         </div>
-      </section>
+      </header>
+
+      {!emailReady && (
+        <div className="hur-banner">
+          <div>
+            <b>Turn on email notifications</b>
+            <p>Add your mailbox password so new enquiries reach habib@habiburrehman.tech and your Gmail.</p>
+          </div>
+          <a className="hur-btn" href={`${A}/globals/email-settings`}>
+            <Icon name="mail" /> Set up email
+          </a>
+        </div>
+      )}
 
       <div className="hur-stats">
         {stats.map((s) => (
@@ -154,7 +170,7 @@ export async function Dashboard({ payload, user }: Props) {
                 <span className="hur-row-main">
                   <b>{s.email}</b>
                   <p>
-                    {s.source === 'toolkit' ? 'WordPress Toolkit' : s.source === 'hero' ? 'Hero form' : 'Dil Ki Baat letter'}
+                    {s.source === 'toolkit' ? 'Builder’s Toolkit' : s.source === 'hero' ? 'Hero form' : 'Dil Ki Baat letter'}
                   </p>
                 </span>
                 <span className="hur-time">{ago(s.createdAt)}</span>
@@ -204,8 +220,8 @@ export async function Dashboard({ payload, user }: Props) {
       <div className="hur-tip">
         <Icon name="heart" width={20} height={20} style={{ color: 'var(--hur-orange)', flexShrink: 0 }} />
         <span>
-          <b>Tip:</b> in any headline, wrap one word in asterisks (<code>Turbocharge your *brand.*</code>) to show it
-          in orange on the site. Every save updates the live website automatically.
+          <b>Tip:</b> in any headline, wrap one word in asterisks (<code>From first call to *launch day.*</code>) to
+          show it in orange on the site. Every save updates the live website automatically.
         </span>
       </div>
     </Gutter>

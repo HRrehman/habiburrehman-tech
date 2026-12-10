@@ -5,26 +5,50 @@ import { Icon } from './Icon'
 
 const reduced = () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-/* ---------- Hero: words that swap in place ---------- */
-export function RotatingWords({ words, interval = 2200 }: { words: string[]; interval?: number }) {
-  const [i, setI] = useState(0)
+/* ---------- Hero: typewriter that types, pauses, deletes, next ---------- */
+export function Typewriter({ words, typeMs = 85, deleteMs = 45, holdMs = 1600 }: { words: string[]; typeMs?: number; deleteMs?: number; holdMs?: number }) {
+  const first = words[0] ?? ''
+  const [text, setText] = useState(first)
+  const state = useRef({ i: 0, deleting: false, started: false })
+
   useEffect(() => {
     if (words.length < 2 || reduced()) return
-    const id = setInterval(() => setI((n) => (n + 1) % words.length), interval)
-    return () => clearInterval(id)
-  }, [words.length, interval])
+    let t: ReturnType<typeof setTimeout>
+    const step = () => {
+      const st = state.current
+      const word = words[st.i]
+      setText((cur) => {
+        let next = cur
+        let delay = typeMs
+        if (!st.deleting) {
+          if (cur.length < word.length) next = word.slice(0, cur.length + 1)
+          else {
+            st.deleting = true
+            delay = holdMs
+          }
+        } else if (cur.length > 0) {
+          next = cur.slice(0, -1)
+          delay = deleteMs
+        } else {
+          st.deleting = false
+          st.i = (st.i + 1) % words.length
+          delay = 260
+        }
+        t = setTimeout(step, delay)
+        return next
+      })
+    }
+    // Start by holding the server-rendered first word, then delete it.
+    state.current.deleting = true
+    t = setTimeout(step, holdMs)
+    return () => clearTimeout(t)
+  }, [words, typeMs, deleteMs, holdMs])
 
   return (
-    <span className="rotator" aria-live="polite">
-      {/* Longest word reserves the width so the line never jumps. */}
-      <span className="rotator-sizer" aria-hidden="true">
-        {words.reduce((a, b) => (b.length > a.length ? b : a), '')}
-      </span>
-      {words.map((w, n) => (
-        <span key={w} className={`rotator-word${n === i ? ' on' : ''}`} aria-hidden={n !== i}>
-          {w}
-        </span>
-      ))}
+    <span className="typer">
+      <span className="sr-only">{words.join(', ')}</span>
+      <span aria-hidden="true">{text}</span>
+      <span className="typer-caret" aria-hidden="true" />
     </span>
   )
 }

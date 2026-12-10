@@ -6,9 +6,10 @@ import { getHome, getServices, getTestimonials, PROCESS } from '@/lib/data'
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'Services',
+  title: 'Web Development Services: WordPress, Web Apps & AI',
   description:
-    'Custom WordPress development, WooCommerce stores, speed optimisation, custom plugins, LMS platforms and website care.',
+    'WordPress websites, WooCommerce and Shopify stores, custom web apps and dashboards, AI automation, speed optimisation and website care. Fixed quotes, fast delivery.',
+  alternates: { canonical: '/services' },
 }
 
 export default async function ServicesPage() {

@@ -4,7 +4,7 @@ import { getSettings } from '@/lib/data'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = { title: 'Privacy & Terms' }
+export const metadata: Metadata = { title: 'Privacy & Terms', alternates: { canonical: '/privacy-terms' } }
 
 export default async function LegalPage() {
   const { email } = await getSettings()

@@ -9,8 +9,10 @@ import { formatDate, getPosts, mediaUrl } from '@/lib/data'
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'Blog',
-  description: 'Practical WordPress tutorials, WooCommerce tips, speed optimisation and honest freelancing lessons.',
+  title: 'Blog: WordPress, Web Apps, AI & Freelancing',
+  description:
+    'Practical guides on WordPress speed, WooCommerce, custom web apps, AI automation and freelancing, from a developer with 2,000+ projects.',
+  alternates: { canonical: '/blog' },
 }
 
 export default async function BlogPage() {
