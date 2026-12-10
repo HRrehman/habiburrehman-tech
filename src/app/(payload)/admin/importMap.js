@@ -21,11 +21,13 @@ import { StrikethroughFeatureClient as StrikethroughFeatureClient_e70f5e05f09f93
 import { UnderlineFeatureClient as UnderlineFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { BoldFeatureClient as BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { ItalicFeatureClient as ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
+import { MediaGrid as MediaGrid_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
 import { PasswordField as PasswordField_31cac58fa86dc1774c7f7fd0ac7beafa } from '../../../components/admin/EmailTools'
 import { SendTestEmail as SendTestEmail_31cac58fa86dc1774c7f7fd0ac7beafa } from '../../../components/admin/EmailTools'
 import { AdminIcon as AdminIcon_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
 import { AdminLogo as AdminLogo_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
 import { HeaderActions as HeaderActions_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
+import { NavAccount as NavAccount_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
 import { LoginWelcome as LoginWelcome_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
 import { NavBrand as NavBrand_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
 import { Dashboard as Dashboard_16b88e9b8c48e393fa86591406efd08f } from '../../../components/admin/Dashboard'
@@ -57,11 +59,13 @@ export const importMap = {
   "@payloadcms/richtext-lexical/client#UnderlineFeatureClient": UnderlineFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#BoldFeatureClient": BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#ItalicFeatureClient": ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
+  "/components/admin/NavExtras#MediaGrid": MediaGrid_fd61ce14885ed107a3ad7877f371f5d6,
   "/components/admin/EmailTools#PasswordField": PasswordField_31cac58fa86dc1774c7f7fd0ac7beafa,
   "/components/admin/EmailTools#SendTestEmail": SendTestEmail_31cac58fa86dc1774c7f7fd0ac7beafa,
   "/components/admin/Brand#AdminIcon": AdminIcon_81fda60f3e3709e861f40982a767707d,
   "/components/admin/Brand#AdminLogo": AdminLogo_81fda60f3e3709e861f40982a767707d,
   "/components/admin/NavExtras#HeaderActions": HeaderActions_fd61ce14885ed107a3ad7877f371f5d6,
+  "/components/admin/NavExtras#NavAccount": NavAccount_fd61ce14885ed107a3ad7877f371f5d6,
   "/components/admin/Brand#LoginWelcome": LoginWelcome_81fda60f3e3709e861f40982a767707d,
   "/components/admin/NavExtras#NavBrand": NavBrand_fd61ce14885ed107a3ad7877f371f5d6,
   "/components/admin/Dashboard#Dashboard": Dashboard_16b88e9b8c48e393fa86591406efd08f,

@@ -3,7 +3,11 @@ import { revalidateAfterChange, revalidateAfterDelete } from '../hooks/revalidat
 
 export const Media: CollectionConfig = {
   slug: 'media',
-  admin: { group: 'Content' },
+  admin: {
+    group: 'Content',
+    pagination: { defaultLimit: 30, limits: [30, 60, 120] },
+    components: { beforeListTable: ['/components/admin/NavExtras#MediaGrid'] },
+  },
   access: {
     read: () => true,
   },
