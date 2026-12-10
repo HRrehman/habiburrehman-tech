@@ -100,6 +100,14 @@ const paths: Record<string, React.ReactNode> = {
     </>
   ),
   play: <path d="M8 5.5v13l11-6.5-11-6.5Z" />,
+  flow: (
+    <>
+      <rect x="2.5" y="9.5" width="5" height="5" rx="1.4" />
+      <rect x="16.5" y="3" width="5" height="5" rx="1.4" />
+      <rect x="16.5" y="16" width="5" height="5" rx="1.4" />
+      <path d="M7.5 12H11M11 12c0-4.5 2-6.5 5.5-6.5M11 12c0 4.5 2 6.5 5.5 6.5" />
+    </>
+  ),
   wrench: (
     <path d="M14.5 6.5a4 4 0 0 0 5 5L21 13l-8 8a2.8 2.8 0 0 1-4-4l8-8-1.5-1.5a4 4 0 0 1-5-5l2.5 2.5 2-.5.5-2-2.5-2.5" />
   ),
