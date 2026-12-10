@@ -1775,3 +1775,70 @@ body.hur-media-grid .collection-list__no-results {
 .template-default__nav-toggler.nav-toggler--is-open {
   display: none !important;
 }
+
+/* ==========================================================================
+   v5: sidebar flush to the top/left, no sideways scroll, calmer group arrows
+   ========================================================================== */
+.nav {
+  --nav-padding-block-start: 0px !important;
+  --nav-padding-inline-start: 0px !important;
+  --nav-padding-inline-end: 0px !important;
+}
+.nav__scroll {
+  padding: 0 !important;
+  overflow-x: hidden !important;
+}
+.nav__wrap {
+  padding: 22px 14px 16px !important;
+  width: 100% !important;
+  max-width: var(--nav-width);
+  margin: 0 !important;
+}
+.hur-navbrand,
+.nav-group,
+.hur-account {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.hur-account {
+  padding: 12px 10px !important;
+  margin-top: auto;
+  border-radius: 16px;
+  background: rgba(242, 240, 233, 0.05);
+  border: 1px solid rgba(242, 240, 233, 0.08);
+}
+.hur-account::before {
+  display: none;
+}
+.nav-group__content,
+.nav-group {
+  overflow: hidden;
+}
+/* Group arrows: stay light on hover */
+.nav .nav-group__toggle,
+.nav .nav-group__toggle:hover,
+.nav .nav-group__toggle:focus-visible {
+  background: transparent !important;
+  color: rgba(242, 240, 233, 0.35) !important;
+}
+.nav .nav-group__toggle:hover {
+  color: rgba(242, 240, 233, 0.75) !important;
+}
+.nav .nav-group__toggle .nav-group__indicator,
+.nav .nav-group__toggle svg,
+.nav .nav-group__toggle svg * {
+  color: inherit !important;
+  stroke: currentColor !important;
+  fill: none;
+}
+.nav .nav-group__indicator {
+  background: transparent !important;
+}
+.nav__wrap > * {
+  flex-shrink: 0;
+}
+.nav-group,
+.nav-group__content {
+  overflow: visible;
+}

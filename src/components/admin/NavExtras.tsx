@@ -60,16 +60,17 @@ const Svg = ({ k, size = 18 }: { k: keyof typeof P; size?: number }) => (
 /* ------------------------------------------------------- sidebar: top */
 export function NavBrand() {
   const path = usePathname()
-  const { setNavOpen } = useNav()
+  const { setNavOpen, hydrated } = useNav()
   const onOverview = path === '/admin' || path === '/admin/'
 
-  // Like hur. HQ: the sidebar stays open on laptops and desktops (Payload closes it below 1440px).
+  // Like hur. HQ: the sidebar stays open on laptops and desktops. Payload closes it below 1440px
+  // once it has measured the window ("hydrated"), so re-open it right after that.
   useEffect(() => {
-    if (window.innerWidth >= 1024) {
-      const t = setTimeout(() => setNavOpen(true), 50)
+    if (hydrated && window.innerWidth >= 1024) {
+      const t = setTimeout(() => setNavOpen(true), 30)
       return () => clearTimeout(t)
     }
-  }, [setNavOpen])
+  }, [hydrated, setNavOpen])
 
   return (
     <div className="hur-navbrand">
