@@ -2517,7 +2517,7 @@ button.pill:hover {
   .nav {
     gap: 22px;
   }
-  .header-cta .btn.pine {
+  .header-cta.desktop .btn.pine {
     display: none;
   }
 }
@@ -4705,7 +4705,7 @@ h2,
 .swipe-hint { display: none; }
 @media (max-width: 760px) {
   /* Services + reviews: one swipeable row instead of a very long stack */
-  .cards-3.swipe {
+  .swipe {
     display: flex;
     gap: 14px;
     margin: 0 -16px;
@@ -4716,8 +4716,8 @@ h2,
     overscroll-behavior-x: contain;
     scrollbar-width: none;
   }
-  .cards-3.swipe::-webkit-scrollbar { display: none; }
-  .cards-3.swipe > * {
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * {
     flex: 0 0 86%;
     scroll-snap-align: start;
   }
@@ -4749,3 +4749,77 @@ h2,
   .proof:not(.left) { flex-direction: column; gap: 10px; text-align: center; }
   .proof { font-size: 14px; }
 }
+
+/* ===================== Inner pages: mobile polish ===================== */
+@media (max-width: 760px) {
+  /* swipe rows keep cards at full height and drop grid gaps */
+  .swipe.grid-projects { gap: 14px; }
+
+  /* page titles: a touch smaller so long titles stay at 2–3 lines */
+  .page-hero h1 { font-size: clamp(31px, 8.6vw, 40px); }
+
+  /* 4-step process: compact rows with the number beside the text */
+  .process { gap: 12px; }
+  .step {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    column-gap: 14px;
+    padding: 20px 18px;
+  }
+  .step::before { grid-row: span 2; font-size: 34px; }
+  .step h3 { margin-top: 2px; font-size: 20px; }
+  .step p { margin-top: 6px; font-size: 14.5px; }
+
+  /* "What you get": tight two-line rows */
+  .deliverables { gap: 10px; }
+  .deliverables > div {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    column-gap: 8px;
+    padding: 16px 18px;
+  }
+  .deliverables .num { grid-row: span 2; padding-top: 3px; }
+  .deliverables strong { margin-top: 0; font-size: 18px; }
+  .deliverables p { margin-top: 4px; font-size: 14.5px; }
+
+  /* portfolio filters: one swipeable line */
+  .filters {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    margin: 0 -16px 34px;
+    padding: 2px 16px 6px;
+    scrollbar-width: none;
+  }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters > * { flex: none; }
+
+  /* case-study results side by side */
+  .results { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 34px; }
+  .results div { padding: 20px 18px; }
+  .results strong { font-size: 32px; }
+  .results span { font-size: 14px; }
+
+  /* blog author box: photo above text */
+  .author-box { flex-direction: column; align-items: flex-start; gap: 14px; padding: 22px; }
+  .author-box img { width: 60px; height: 60px; }
+
+  /* toolkit stack: two compact columns */
+  .tool-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tool-card { flex-direction: column; gap: 10px; padding: 16px 14px; }
+  .tool-card .ic { width: 40px; height: 40px; border-radius: 10px; }
+  .tool-card .ic svg { width: 20px; height: 20px; }
+  .tool-card strong { font-size: 16px; }
+  .tool-card p { font-size: 13px; line-height: 1.45; }
+
+  /* mentorship: icon no longer sits on the heading */
+  .cover-feature { min-height: 0; padding: 26px 22px; justify-content: flex-start; }
+  .cover-feature-ic { position: relative; top: auto; left: auto; width: 52px; height: 52px; border-radius: 14px; }
+  .cover-feature-ic svg { width: 26px; height: 26px; }
+  .cover-card { padding: 22px 20px; }
+
+  /* contact form button full width */
+  .form-card > .btn { width: 100%; justify-content: center; }
+}
+.mobile-menu .header-cta .btn { justify-content: center; }
+.mobile-menu .header-cta .btn.pine { border: 1px solid var(--line-dark); }
