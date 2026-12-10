@@ -26,7 +26,7 @@ export default async function BlogPage() {
         word="Insights Hub"
         eyebrow="The Blog"
         title="Real tutorials, real numbers, real *lessons.*"
-        lead="WordPress, WooCommerce, speed and the freelancer life, everything I’ve learned from 2,000+ projects, shared without the sugar-coating."
+        lead="WordPress, web apps, AI automation and the freelancer life: everything I’ve learned from 2,000+ projects, shared without the sugar-coating."
       />
 
       <Stripes />

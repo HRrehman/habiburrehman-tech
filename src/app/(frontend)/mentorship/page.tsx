@@ -5,6 +5,7 @@ import { Icon } from '@/components/Icon'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
 import { getMentorship, getSettings, getTestimonials, profilePhoto } from '@/lib/data'
 import { JsonLd, faqPage } from '@/components/JsonLd'
+import { Faq } from '@/components/Faq'
 
 export const revalidate = 3600
 
@@ -136,14 +137,7 @@ export default async function MentorshipPage() {
                   Questions, <span className="hl">answered.</span>
                 </h2>
               </div>
-              <div className="faq">
-                {page.faq.map((f, i) => (
-                  <details key={f.id ?? i} open={i === 0}>
-                    <summary>{f.question}</summary>
-                    <p>{f.answer}</p>
-                  </details>
-                ))}
-              </div>
+              <Faq items={page.faq.map((x) => ({ question: x.question, answer: x.answer }))} />
             </>
           )}
         </div>

@@ -19,34 +19,6 @@ export function LoginWelcome() {
   )
 }
 
-/** Brand block + quick links at the top of the sidebar. */
-export function NavBrand() {
-  return (
-    <div className="hur-navbrand">
-      <a href="/admin" className="hur-navbrand-logo">
-        hur<span>.</span>
-        <small>Site</small>
-      </a>
-      <span className="hur-navbrand-sub">Habib ur Rehman · habiburrehman.tech</span>
-      <a href="/admin" className="hur-navlink">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-          <rect x="3" y="3" width="7" height="9" rx="2" />
-          <rect x="14" y="3" width="7" height="5" rx="2" />
-          <rect x="14" y="12" width="7" height="9" rx="2" />
-          <rect x="3" y="16" width="7" height="5" rx="2" />
-        </svg>
-        Overview
-      </a>
-      <a href="/" target="_blank" rel="noopener noreferrer" className="hur-navlink">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-          <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
-        </svg>
-        View website
-      </a>
-    </div>
-  )
-}
-
 export function AdminIcon() {
   return (
     <div
