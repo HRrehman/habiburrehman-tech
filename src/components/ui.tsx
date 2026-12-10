@@ -11,7 +11,12 @@ export function Headline({ text, gold = false }: { text?: string | null; gold?: 
     <>
       {text.split('\n').map((line, i) => (
         <Fragment key={i}>
-          {i > 0 && <br />}
+          {i > 0 && (
+            <>
+              {' '}
+              <br />
+            </>
+          )}
           {line.split(/(\*[^*]+\*)/g).map((part, j) =>
             part.startsWith('*') && part.endsWith('*') ? (
               <span key={j} className={gold ? 'hl gold' : 'hl'}>

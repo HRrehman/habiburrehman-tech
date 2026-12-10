@@ -131,6 +131,16 @@ export const HomePage: GlobalConfig = {
               },
             },
             { name: 'heroImage', type: 'upload', relationTo: 'media', admin: { description: 'Big centre photo (optional, default photo is used).' } },
+            {
+              name: 'heroVideo',
+              type: 'upload',
+              relationTo: 'media',
+              filterOptions: { mimeType: { contains: 'video' } },
+              admin: {
+                description:
+                  'Optional silent clip that replaces the big centre photo. MP4, 6–15 seconds, square or 4:5, under 8 MB. It plays muted on a loop; the photo above is shown while it loads.',
+              },
+            },
             { name: 'heroPortrait', type: 'upload', relationTo: 'media', admin: { description: 'Small portrait tile (optional).' } },
           ],
         },

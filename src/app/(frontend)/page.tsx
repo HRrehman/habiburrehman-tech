@@ -68,6 +68,10 @@ export default async function HomePage() {
   const textReviews = testimonials.filter((t) => t.quote)
   const rotating = (home.heroRotatingWords ?? []).map((w) => w.word).filter(Boolean)
   const roles = home.introRoles?.length ? home.introRoles : [{ label: 'Developer', id: 'd' }]
+  const heroVideo =
+    home.heroVideo && typeof home.heroVideo === 'object' && home.heroVideo.url && home.heroVideo.mimeType?.startsWith('video')
+      ? home.heroVideo
+      : null
 
   return (
     <>
@@ -114,24 +118,69 @@ export default async function HomePage() {
                 <div className="tile orange float">
                   <Pattern icon="code" lit={[6, 13]} />
                 </div>
-                <div className="tile mark">
-                  <div className="ghost-mark" aria-hidden="true">
-                    hur.
-                    <br />
-                    hur.
+                <div className="tile auto" aria-label="Example automation: a new lead gets an AI reply and lands in the CRM">
+                  <div className="auto-head">
+                    <span className="auto-live">
+                      <i /> Live
+                    </span>
+                    <span>Automation</span>
                   </div>
-                  <div className="small-mark">
-                    hur<span>.</span>
-                  </div>
+                  <ol className="auto-flow">
+                    <li className="auto-node n1">
+                      <span className="an-ic">
+                        <Icon name="mail" />
+                      </span>
+                      <span className="an-t">
+                        <b>New lead</b>
+                        <em>Website form</em>
+                      </span>
+                    </li>
+                    <li className="auto-link l1" aria-hidden="true" />
+                    <li className="auto-node n2">
+                      <span className="an-ic">
+                        <Icon name="ai" />
+                      </span>
+                      <span className="an-t">
+                        <b>AI drafts reply</b>
+                        <em>Claude · OpenAI</em>
+                      </span>
+                    </li>
+                    <li className="auto-link l2" aria-hidden="true" />
+                    <li className="auto-node n3">
+                      <span className="an-ic">
+                        <Icon name="check" />
+                      </span>
+                      <span className="an-t">
+                        <b>Sent + saved</b>
+                        <em>Email · CRM</em>
+                      </span>
+                    </li>
+                  </ol>
+                  <div className="auto-foot">Runs 24/7 · 0 manual work</div>
                 </div>
               </div>
-              <div className="tile photo">
-                <img
-                  className="cover"
-                  src={mediaUrl(home.heroImage, 'large', '/images/hero-work.webp')}
-                  alt="Habib ur Rehman working on a client website"
-                  fetchPriority="high"
-                />
+              <div className={`tile photo${heroVideo ? ' has-video' : ''}`}>
+                {heroVideo ? (
+                  <video
+                    className="cover"
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    preload="metadata"
+                    poster={mediaUrl(home.heroImage, 'large', '/images/hero-work.webp')}
+                    aria-label="Habib ur Rehman talking about his work"
+                  >
+                    <source src={heroVideo.url ?? undefined} type={heroVideo.mimeType || 'video/mp4'} />
+                  </video>
+                ) : (
+                  <img
+                    className="cover"
+                    src={mediaUrl(home.heroImage, 'large', '/images/hero-work.webp')}
+                    alt="Habib ur Rehman working on a client website"
+                    fetchPriority="high"
+                  />
+                )}
               </div>
               <div className="bento-col">
                 <div className="tile green float d2">
@@ -235,11 +284,14 @@ export default async function HomePage() {
             </h2>
             {home.servicesBlurb && <p>{home.servicesBlurb}</p>}
           </div>
-          <div className="cards-3">
+          <div className="cards-3 swipe">
             {services.map((s, i) => (
               <ServiceCard key={s.id} service={s} delay={(i % 3) * 0.08} />
             ))}
           </div>
+          <p className="swipe-hint" aria-hidden="true">
+            Swipe for more <Icon name="arrow" />
+          </p>
           <div className="center-cta">
             <ButtonLink href="/services" variant="dark">
               Explore All Services
@@ -327,11 +379,14 @@ export default async function HomePage() {
                 <Headline text={home.testimonialsHeadline} />
               </h2>
             </div>
-            <div className="cards-3">
+            <div className="cards-3 swipe">
               {textReviews.slice(0, 6).map((t, i) => (
                 <TestimonialCard key={t.id} t={t} delay={(i % 3) * 0.08} />
               ))}
             </div>
+            <p className="swipe-hint" aria-hidden="true">
+              Swipe for more <Icon name="arrow" />
+            </p>
           </div>
         </section>
       )}

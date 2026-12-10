@@ -4,7 +4,7 @@ import config from '@payload-config'
 import { getPayload } from 'payload'
 import { notifyMessage, notifySubscriber } from '@/lib/email'
 
-export type FormState = { ok: boolean; message: string } | null
+export type FormState = { ok: boolean; message: string; email?: string } | null
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
@@ -31,6 +31,7 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
 
   return {
     ok: true,
+    email,
     message:
       source === 'toolkit'
         ? 'Unlocked! Open any resource below. A copy of the links is on its way to your inbox too.'
