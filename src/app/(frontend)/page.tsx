@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
 }
 
-const Pattern = ({ icon, lit }: { icon: 'user' | 'code'; lit: number[] }) => (
+const Pattern = ({ icon, lit }: { icon: 'user' | 'code' | 'flow'; lit: number[] }) => (
   <div className="pattern" aria-hidden="true">
     {Array.from({ length: 20 }).map((_, i) => (
       <Icon key={i} name={icon} className={lit.includes(i) ? 'lit' : undefined} />
@@ -118,45 +118,8 @@ export default async function HomePage() {
                 <div className="tile orange float">
                   <Pattern icon="code" lit={[6, 13]} />
                 </div>
-                <div className="tile auto" aria-label="Example automation: a new lead gets an AI reply and lands in the CRM">
-                  <div className="auto-head">
-                    <span className="auto-live">
-                      <i /> Live
-                    </span>
-                    <span>Automation</span>
-                  </div>
-                  <ol className="auto-flow">
-                    <li className="auto-node n1">
-                      <span className="an-ic">
-                        <Icon name="mail" />
-                      </span>
-                      <span className="an-t">
-                        <b>New lead</b>
-                        <em>Website form</em>
-                      </span>
-                    </li>
-                    <li className="auto-link l1" aria-hidden="true" />
-                    <li className="auto-node n2">
-                      <span className="an-ic">
-                        <Icon name="ai" />
-                      </span>
-                      <span className="an-t">
-                        <b>AI drafts reply</b>
-                        <em>Claude · OpenAI</em>
-                      </span>
-                    </li>
-                    <li className="auto-link l2" aria-hidden="true" />
-                    <li className="auto-node n3">
-                      <span className="an-ic">
-                        <Icon name="check" />
-                      </span>
-                      <span className="an-t">
-                        <b>Sent + saved</b>
-                        <em>Email · CRM</em>
-                      </span>
-                    </li>
-                  </ol>
-                  <div className="auto-foot">Runs 24/7 · 0 manual work</div>
+                <div className="tile mark">
+                  <Pattern icon="flow" lit={[8, 11]} />
                 </div>
               </div>
               <div className={`tile photo${heroVideo ? ' has-video' : ''}`}>
