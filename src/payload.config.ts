@@ -38,6 +38,7 @@ export default buildConfig({
       },
       beforeNavLinks: ['/components/admin/NavExtras#NavBrand'],
       actions: ['/components/admin/NavExtras#HeaderActions'],
+      afterNavLinks: ['/components/admin/NavExtras#NavAccount'],
       beforeLogin: ['/components/admin/Brand#LoginWelcome'],
       views: {
         dashboard: { Component: '/components/admin/Dashboard#Dashboard' },
