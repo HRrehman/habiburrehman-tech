@@ -188,6 +188,7 @@ export async function Footer() {
             <Link href="/blog">Blog</Link>
             <Link href="/mentorship">Mentorship</Link>
             <Link href="/contact">Contact</Link>
+            <Link href="/cv">CV</Link>
             <Link href="/privacy-terms">Privacy &amp; Terms</Link>
           </nav>
         </div>
