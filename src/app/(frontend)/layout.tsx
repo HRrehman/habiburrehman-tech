@@ -105,7 +105,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main>{children}</main>
         <Footer />
         <Reveal />
-        <WhatsAppButton number={s.whatsapp} />
+        <WhatsAppButton number={s.whatsapp} photo={profilePhoto(s, 'thumb')} />
       </body>
     </html>
   )

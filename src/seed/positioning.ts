@@ -258,7 +258,7 @@ export async function applyPositioning(payload: Payload, req?: PayloadRequest) {
       servicesBlurb:
         'Three things, done properly: WordPress & eCommerce sites, custom web apps, and AI automation. One developer from the first wireframe to launch and beyond.',
       processEyebrow: 'How I Work',
-      processHeadline: 'From first call to *launch day.*',
+      processHeadline: 'From first call to\n*launch day.*',
       processSteps: [
         { title: 'Discover', text: 'A short call to understand your business, your goal and what success looks like. You get a clear scope and a fixed quote.' },
         { title: 'Design', text: 'Wireframes and screens in your brand, so you see exactly what you’re getting before a line of code is written.' },

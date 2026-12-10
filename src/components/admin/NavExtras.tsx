@@ -77,7 +77,7 @@ export function NavBrand() {
       <div className="hur-brandrow">
         <a href="/admin" className="hur-navbrand-logo">
           hur<span>.</span>
-          <small>HQ</small>
+          <small>Dashboard</small>
         </a>
         <button type="button" className="hur-collapse" onClick={() => setNavOpen(false)} title="Hide sidebar" aria-label="Hide sidebar">
           <Svg k="collapse" size={18} />
