@@ -7,6 +7,7 @@ import { Newsletter, PostCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
 import { formatDate, getPost, getPosts, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
+import { JsonLd, PERSON_ID, SITE_URL, breadcrumbs } from '@/components/JsonLd'
 
 export const revalidate = 3600
 
@@ -23,7 +24,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: post.seo?.metaTitle || post.title,
     description: post.seo?.metaDescription || post.excerpt,
-    openGraph: { type: 'article', publishedTime: post.publishedAt ?? undefined, images: image ? [image] : undefined },
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      type: 'article',
+      title: post.seo?.metaTitle || post.title,
+      description: post.seo?.metaDescription || post.excerpt,
+      publishedTime: post.publishedAt ?? undefined,
+      modifiedTime: post.updatedAt,
+      authors: ['Habib ur Rehman'],
+      section: post.category ?? undefined,
+      images: image ? [{ url: image, width: 1600, height: 900, alt: post.title }] : undefined,
+    },
   }
 }
 
@@ -36,6 +47,28 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: post.seo?.metaTitle || post.title,
+            description: post.seo?.metaDescription || post.excerpt,
+            image: cover ? [cover] : undefined,
+            datePublished: post.publishedAt ?? post.createdAt,
+            dateModified: post.updatedAt,
+            author: { '@id': PERSON_ID, '@type': 'Person', name: 'Habib ur Rehman', url: SITE_URL },
+            publisher: { '@id': PERSON_ID },
+            mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
+            articleSection: post.category ?? undefined,
+            inLanguage: 'en',
+          },
+          breadcrumbs([
+            ['Blog', '/blog'],
+            [post.title, `/blog/${post.slug}`],
+          ]),
+        ]}
+      />
       <PageHero word={post.category ?? 'Blog'} title={post.title}>
         <div className="meta" style={{ justifyContent: 'center', marginTop: 26, position: 'relative' }} data-reveal>
           <span className="cat">{post.category}</span>
@@ -54,7 +87,7 @@ export default async function PostPage({ params }: Props) {
         <div className="container">
           {cover ? (
             <div className="article-cover">
-              <img src={cover} alt="" />
+              <img src={cover} alt={typeof post.coverImage === 'object' ? (post.coverImage?.alt ?? post.title) : post.title} width={1600} height={900} />
             </div>
           ) : (
             <div style={{ height: 70 }} />
@@ -68,8 +101,8 @@ export default async function PostPage({ params }: Props) {
             <div>
               <strong>Habib ur Rehman</strong>
               <p>
-                WordPress developer & mentor. 2K+ websites delivered for 1.5K+ clients worldwide. Writing about
-                building fast websites and a freelance career that lasts.
+                Full-stack web developer, WordPress expert and mentor. 2,000+ projects delivered for 1,500+
+                clients since 2020. Writing about websites, web apps, AI automation and a freelance career that lasts.
               </p>
             </div>
           </div>

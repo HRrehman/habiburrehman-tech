@@ -1,16 +1,27 @@
 import type { MetadataRoute } from 'next'
-import { getPosts, getProjects } from '@/lib/data'
+import { getPosts, getProjects, getServices } from '@/lib/data'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SERVER_URL || 'https://habiburrehman.tech'
+const SITE_URL = (process.env.NEXT_PUBLIC_SERVER_URL || 'https://habiburrehman.tech').replace(/\/$/, '')
 
 export const revalidate = 3600
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [posts, projects] = await Promise.all([getPosts(), getProjects()])
-  const pages = ['', '/about', '/services', '/portfolio', '/blog', '/mentorship', '/toolkit', '/contact', '/privacy-terms']
+  const [posts, projects, services] = await Promise.all([getPosts(), getProjects(), getServices()])
+  const pages: [string, number, MetadataRoute.Sitemap[number]['changeFrequency']][] = [
+    ['', 1, 'weekly'],
+    ['/services', 0.9, 'monthly'],
+    ['/portfolio', 0.8, 'weekly'],
+    ['/about', 0.7, 'monthly'],
+    ['/blog', 0.8, 'weekly'],
+    ['/toolkit', 0.7, 'monthly'],
+    ['/mentorship', 0.7, 'monthly'],
+    ['/contact', 0.6, 'yearly'],
+    ['/privacy-terms', 0.2, 'yearly'],
+  ]
   return [
-    ...pages.map((p) => ({ url: `${SITE_URL}${p}`, changeFrequency: 'weekly' as const })),
-    ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: p.updatedAt })),
-    ...projects.map((p) => ({ url: `${SITE_URL}/portfolio/${p.slug}`, lastModified: p.updatedAt })),
+    ...pages.map(([p, priority, changeFrequency]) => ({ url: `${SITE_URL}${p}`, priority, changeFrequency })),
+    ...services.map((s) => ({ url: `${SITE_URL}/services/${s.slug}`, lastModified: s.updatedAt, priority: 0.9 })),
+    ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: p.updatedAt, priority: 0.7 })),
+    ...projects.map((p) => ({ url: `${SITE_URL}/portfolio/${p.slug}`, lastModified: p.updatedAt, priority: 0.6 })),
   ]
 }

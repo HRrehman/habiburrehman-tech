@@ -33,7 +33,7 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
     ok: true,
     message:
       source === 'toolkit'
-        ? 'Done! The toolkit is on its way to your inbox.'
+        ? 'Unlocked! Open any resource below. A copy of the links is on its way to your inbox too.'
         : 'Welcome aboard! Check your inbox soon. 🧡',
   }
 }

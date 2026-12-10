@@ -9,9 +9,10 @@ import { getAbout, getHome, getSettings, mediaUrl, profilePhoto } from '@/lib/da
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'About',
+  title: 'About Habib ur Rehman, Full-Stack Web Developer',
   description:
-    'From a $30 website to 2,000+ projects, the story of Habib ur Rehman, WordPress developer, designer and mentor.',
+    'Since 2020: 2,000+ projects, 1,500+ clients and a journey from WordPress to full-stack web apps and AI automation. The story of Habib ur Rehman, developer and mentor.',
+  alternates: { canonical: '/about' },
 }
 
 const DEFAULT_GALLERY = [

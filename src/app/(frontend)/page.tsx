@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BrandIcon } from '@/components/BrandIcon'
 import {
@@ -9,7 +10,7 @@ import {
   TestimonialCard,
 } from '@/components/Blocks'
 import { SubscribeForm } from '@/components/Forms'
-import { CountUp, RotatingWords, VideoReviews } from '@/components/Interactive'
+import { CountUp, Typewriter, VideoReviews } from '@/components/Interactive'
 import { Asterisk, Icon } from '@/components/Icon'
 import { Avatars, BgMarquee, ButtonLink, Headline, Paragraphs, Stripes } from '@/components/ui'
 import {
@@ -26,6 +27,11 @@ import {
 } from '@/lib/data'
 
 export const revalidate = 3600
+
+export const metadata: Metadata = {
+  title: { absolute: 'Habib ur Rehman | Full-Stack Web Developer & WordPress Expert' },
+  alternates: { canonical: '/' },
+}
 
 const Pattern = ({ icon, lit }: { icon: 'user' | 'code'; lit: number[] }) => (
   <div className="pattern" aria-hidden="true">
@@ -76,7 +82,7 @@ export default async function HomePage() {
                     {line.includes('{rotate}') ? (
                       <>
                         <Headline text={line.split('{rotate}')[0]} />
-                        <RotatingWords words={rotating.length ? rotating : ['websites']} />
+                        <Typewriter words={rotating.length ? rotating : ['websites']} />
                         <Headline text={line.split('{rotate}')[1]} />
                       </>
                     ) : (
@@ -251,10 +257,10 @@ export default async function HomePage() {
                 <Headline text={home.processHeadline} />
               </h2>
             </div>
-            <ol className="process">
+            <ol className="flow">
               {home.processSteps.map((s, i) => (
                 <li key={s.id ?? i} data-reveal style={{ '--d': `${i * 0.08}s` } as React.CSSProperties}>
-                  <span className="process-n">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="flow-n">{String(i + 1).padStart(2, '0')}</span>
                   <h3>
                     {s.title}
                     <span className="hl">.</span>

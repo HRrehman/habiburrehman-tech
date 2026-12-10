@@ -8,8 +8,10 @@ import { getProjects } from '@/lib/data'
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'Portfolio',
-  description: 'Selected WordPress, WooCommerce, LMS and custom plugin projects by Habib ur Rehman.',
+  title: 'Portfolio: Websites, Stores & Web Apps',
+  description:
+    'Selected WordPress websites, WooCommerce stores, web apps and automation projects by Habib ur Rehman, with the results they delivered.',
+  alternates: { canonical: '/portfolio' },
 }
 
 export default async function PortfolioPage() {

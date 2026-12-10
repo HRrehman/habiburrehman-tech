@@ -9,6 +9,8 @@ export const POST_CATEGORIES = [
   'Freelancing',
   'Design',
   'Dil Ki Baat',
+  'Web Apps',
+  'AI & Automation',
 ] as const
 
 export const Posts: CollectionConfig = {

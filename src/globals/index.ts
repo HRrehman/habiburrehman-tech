@@ -311,7 +311,21 @@ export const MentorshipPage: GlobalConfig = {
       name: 'topics',
       label: 'What we can cover',
       type: 'array',
-      fields: [{ name: 'text', type: 'text', required: true }],
+      fields: [
+        {
+          type: 'row',
+          fields: [
+            { name: 'text', type: 'text', required: true, label: 'Topic' },
+            {
+              name: 'icon',
+              type: 'select',
+              options: SERVICE_ICONS.map((i) => ({ label: i, value: i })),
+              admin: { width: '30%' },
+            },
+          ],
+        },
+        { name: 'description', type: 'textarea', admin: { rows: 2 } },
+      ],
     },
     {
       name: 'faq',
