@@ -50,14 +50,20 @@ export function ToolkitGrid({ items }: { items: Card[] }) {
             </span>
           </>
         )
-        return unlocked ? (
-          <Link key={r.slug} href={`/toolkit/${r.slug}`} className="kit-card" data-reveal style={{ '--d': `${i * 0.06}s` } as React.CSSProperties}>
-            {inner}
-          </Link>
-        ) : (
-          <a key={r.slug} href="#unlock" className="kit-card locked" data-reveal style={{ '--d': `${i * 0.06}s` } as React.CSSProperties}>
-            {inner}
-          </a>
+        // The reveal wrapper stays mounted when a card swaps from locked to unlocked,
+        // so the scroll-reveal class is never lost (that made the cards vanish).
+        return (
+          <div key={r.slug} className="kit-cell" data-reveal style={{ '--d': `${i * 0.06}s` } as React.CSSProperties}>
+            {unlocked ? (
+              <Link href={`/toolkit/${r.slug}`} className="kit-card">
+                {inner}
+              </Link>
+            ) : (
+              <a href="#unlock" className="kit-card locked">
+                {inner}
+              </a>
+            )}
+          </div>
         )
       })}
     </div>

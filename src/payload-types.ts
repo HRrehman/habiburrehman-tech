@@ -961,6 +961,10 @@ export interface HomePage {
    */
   heroImage?: (number | null) | Media;
   /**
+   * Optional silent clip that replaces the big centre photo. MP4, 6–15 seconds, square or 4:5, under 8 MB. It plays muted on a loop; the photo above is shown while it loads.
+   */
+  heroVideo?: (number | null) | Media;
+  /**
    * Small portrait tile (optional).
    */
   heroPortrait?: (number | null) | Media;
@@ -1254,6 +1258,7 @@ export interface HomePageSelect<T extends boolean = true> {
   heroProof?: T;
   proofAvatars?: T;
   heroImage?: T;
+  heroVideo?: T;
   heroPortrait?: T;
   toolsHeadline?: T;
   toolsButton?: T;
