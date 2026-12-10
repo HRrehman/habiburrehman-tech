@@ -7,6 +7,7 @@ import { Icon } from '@/components/Icon'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
 import { getProjects, getService, getServices, getTestimonials, PROCESS } from '@/lib/data'
 import { JsonLd, PERSON_ID, SITE_URL, breadcrumbs, faqPage } from '@/components/JsonLd'
+import { Faq } from '@/components/Faq'
 
 export const revalidate = 3600
 
@@ -210,14 +211,7 @@ export default async function ServicePage({ params }: Props) {
                   Questions, <span className="hl">answered.</span>
                 </h2>
               </div>
-              <div className="faq">
-                {service.faqs.map((f, i) => (
-                  <details key={f.id ?? i} open={i === 0}>
-                    <summary>{f.question}</summary>
-                    <p>{f.answer}</p>
-                  </details>
-                ))}
-              </div>
+              <Faq items={service.faqs.map((x) => ({ question: x.question, answer: x.answer }))} />
             </div>
           )}
 

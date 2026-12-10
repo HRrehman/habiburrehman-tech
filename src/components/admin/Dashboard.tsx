@@ -89,11 +89,14 @@ export async function Dashboard({ payload, user }: Props) {
     <Gutter className="hur-dash">
       <header className="hur-head">
         <div>
-          <span className="hur-eyebrow">
-            {greeting()}, {name}
-          </span>
-          <h1>Overview</h1>
-          <p>Here’s what’s happening on habiburrehman.tech today.</p>
+          <span className="hur-eyebrow">Your website HQ</span>
+          <h1>
+            {greeting()}, <em>{name}</em>
+          </h1>
+          <p>
+            {newMessages.totalDocs} new message{newMessages.totalDocs === 1 ? '' : 's'} · {subscribers.totalDocs}{' '}
+            subscriber{subscribers.totalDocs === 1 ? '' : 's'} · {posts.totalDocs} published posts
+          </p>
         </div>
         <div className="hur-hero-actions">
           <a className="hur-btn" href={`${A}/collections/posts/create`}>

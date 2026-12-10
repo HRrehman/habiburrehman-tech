@@ -25,8 +25,9 @@ import { PasswordField as PasswordField_31cac58fa86dc1774c7f7fd0ac7beafa } from 
 import { SendTestEmail as SendTestEmail_31cac58fa86dc1774c7f7fd0ac7beafa } from '../../../components/admin/EmailTools'
 import { AdminIcon as AdminIcon_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
 import { AdminLogo as AdminLogo_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
+import { HeaderActions as HeaderActions_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
 import { LoginWelcome as LoginWelcome_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
-import { NavBrand as NavBrand_81fda60f3e3709e861f40982a767707d } from '../../../components/admin/Brand'
+import { NavBrand as NavBrand_fd61ce14885ed107a3ad7877f371f5d6 } from '../../../components/admin/NavExtras'
 import { Dashboard as Dashboard_16b88e9b8c48e393fa86591406efd08f } from '../../../components/admin/Dashboard'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
 import { VercelBlobClientUploadHandler as VercelBlobClientUploadHandler_16c82c5e25f430251a3e3ba57219ff4e } from '@payloadcms/storage-vercel-blob/client'
@@ -60,8 +61,9 @@ export const importMap = {
   "/components/admin/EmailTools#SendTestEmail": SendTestEmail_31cac58fa86dc1774c7f7fd0ac7beafa,
   "/components/admin/Brand#AdminIcon": AdminIcon_81fda60f3e3709e861f40982a767707d,
   "/components/admin/Brand#AdminLogo": AdminLogo_81fda60f3e3709e861f40982a767707d,
+  "/components/admin/NavExtras#HeaderActions": HeaderActions_fd61ce14885ed107a3ad7877f371f5d6,
   "/components/admin/Brand#LoginWelcome": LoginWelcome_81fda60f3e3709e861f40982a767707d,
-  "/components/admin/Brand#NavBrand": NavBrand_81fda60f3e3709e861f40982a767707d,
+  "/components/admin/NavExtras#NavBrand": NavBrand_fd61ce14885ed107a3ad7877f371f5d6,
   "/components/admin/Dashboard#Dashboard": Dashboard_16b88e9b8c48e393fa86591406efd08f,
   "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1,
   "@payloadcms/storage-vercel-blob/client#VercelBlobClientUploadHandler": VercelBlobClientUploadHandler_16c82c5e25f430251a3e3ba57219ff4e
