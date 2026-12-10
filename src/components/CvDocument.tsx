@@ -202,15 +202,23 @@ export function CvDocument() {
               ))}
             </ol>
 
-            <H>What I build</H>
-            <div className="cv-build">
-              {CV.build.map((b, i) => (
-                <div key={b.title}>
-                  <span className="cv-n">0{i + 1}</span>
-                  <strong>{b.title}</strong>
-                  <p>{b.text}</p>
+            <H>Featured product</H>
+            <div className="cv-product">
+              <div className="cv-product-head">
+                <div>
+                  <strong>{CV.product.name}</strong>
+                  <a href={`https://${CV.product.link}`}>{CV.product.link}</a>
                 </div>
-              ))}
+                <span>{CV.product.role}</span>
+              </div>
+              <p>{CV.product.tagline}</p>
+              <ul>
+                {CV.product.features.map((f) => (
+                  <li key={f}>
+                    <Icon name="check" /> {f}
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <H>Community &amp; highlights</H>

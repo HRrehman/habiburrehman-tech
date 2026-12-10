@@ -19,7 +19,7 @@ export const CV = {
     location: 'Lahore, Pakistan · Remote worldwide',
   },
   profile:
-    'Full-stack web developer with 6+ years of professional experience and 2,000+ delivered projects for 1,500+ clients across the US, UK, Europe and Asia. I grew up in WordPress and WooCommerce, led development work at Pixelpk Technologies for nearly six years, and now build end to end as an independent developer: fast business websites, custom React, Next.js and Node.js web apps and dashboards, and AI automations that take repetitive work off a team’s plate. Known for clean code, clear communication and shipping on time.',
+    'Full-stack web developer with 6+ years of professional experience and 2,000+ delivered projects for 1,500+ clients across the US, UK, Europe and Asia. I grew up in WordPress and WooCommerce, led development work at Pixelpk Technologies for nearly six years, and now build end to end as an independent developer: fast business websites, custom React, Next.js and Node.js web apps and dashboards, and AI automations that take repetitive work off a team’s plate. I also built and run LeadsFyndr, my own AI lead-generation SaaS. Known for clean code, clear communication and shipping on time.',
   stats: [
     { value: '6+', label: 'Years experience' },
     { value: '2,000+', label: 'Projects delivered' },
@@ -66,7 +66,7 @@ export const CV = {
     },
   ],
   skills: [
-    { group: 'WordPress & eCommerce', items: ['WordPress', 'WooCommerce', 'Elementor Pro', 'Custom themes', 'Custom plugins', 'LMS & membership', 'Shopify'] },
+    { group: 'WordPress & eCommerce', items: ['WordPress', 'WooCommerce', 'Elementor Pro', 'Shopify', 'Custom themes', 'Plugins', 'LMS & membership'] },
     { group: 'Front-end', items: ['HTML & CSS', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Tailwind CSS'] },
     { group: 'Back-end', items: ['PHP', 'Node.js', 'MySQL', 'REST APIs', 'Payload CMS'] },
     { group: 'AI & Automation', items: ['OpenAI', 'Claude', 'n8n', 'Make', 'Zapier'] },
@@ -74,6 +74,18 @@ export const CV = {
     { group: 'Tools', items: ['Git & GitHub', 'Figma', 'Vercel', 'cPanel', 'Hostinger'] },
   ],
   strengths: ['Client communication', 'Project leadership', 'Problem solving & debugging', 'Mentoring & teaching', 'On-time delivery'],
+  product: {
+    name: 'LeadsFyndr',
+    link: 'leadsfyndr.com',
+    role: 'Founder & developer · 2026 – Present',
+    tagline: 'AI lead generation and website audit SaaS for agencies and freelancers, live with paying plans.',
+    features: [
+      'Google Maps lead search for any niche and city, with HOT / Medium / Low scoring',
+      'AI website audits (performance, SEO, accessibility) in about a minute, exported as branded PDF reports',
+      'AI-written email and WhatsApp outreach based on each prospect’s real website problems',
+      'Subscription plans, usage tracking and Excel / JSON export to any CRM',
+    ],
+  },
   build: [
     { title: 'WordPress & eCommerce', text: 'Fast, secure business sites and WooCommerce or Shopify stores your team can edit with ease.' },
     { title: 'Custom web apps', text: 'Client portals, admin dashboards, booking and order systems, SaaS MVPs.' },
@@ -83,21 +95,21 @@ export const CV = {
     'Active in the WordPress developer community since 2019: answering forum questions, sharing knowledge and helping fellow developers.',
     'Mentored dozens of young developers into their first paid WordPress and freelance work.',
     'Creator of the free Builder’s Toolkit (launch checklist, speed worksheet, onboarding kit, AI prompts) and the Dil Ki Baat letter for developers.',
-    'Consistent positive client feedback for responsive, on-brand websites that support real business goals.',
   ],
   timeline: [
     { year: '2019', text: 'First developer role at Red Panda Network' },
     { year: '2020', text: 'Senior WordPress Developer at Pixelpk Technologies' },
     { year: '2021', text: 'BS Computer Science, Virtual University of Pakistan' },
+    { year: '2022', text: 'Started the hur. brand and mentoring developers' },
     { year: '2023', text: '1,000+ clients served worldwide' },
     { year: '2024', text: '2,000+ projects delivered' },
     { year: '2025', text: 'Full-stack: React, Next.js, Node.js and AI' },
-    { year: '2026', text: 'Independent studio hur. and 1:1 mentorship' },
+    { year: '2026', text: 'Went independent and launched LeadsFyndr' },
   ],
   online: [
     { label: 'Website', value: 'habiburrehman.tech' },
     { label: 'Portfolio', value: 'habiburrehman.tech/portfolio' },
-    { label: 'Free toolkit', value: 'habiburrehman.tech/toolkit' },
+    { label: 'My product', value: 'leadsfyndr.com' },
     { label: 'LinkedIn', value: 'linkedin.com/in/habibrrehman' },
   ],
   education: [
