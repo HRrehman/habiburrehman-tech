@@ -3,6 +3,7 @@ import React from 'react'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Blocks'
 import { Reveal } from '@/components/Reveal'
+import { WhatsAppButton } from '@/components/WhatsAppButton'
 import { BUSINESS_ID, JsonLd, PERSON_ID } from '@/components/JsonLd'
 import { getSettings, profilePhoto } from '@/lib/data'
 import './styles.css'
@@ -104,6 +105,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main>{children}</main>
         <Footer />
         <Reveal />
+        <WhatsAppButton number={s.whatsapp} />
       </body>
     </html>
   )

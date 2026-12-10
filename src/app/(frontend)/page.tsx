@@ -257,7 +257,7 @@ export default async function HomePage() {
                 <Headline text={home.processHeadline} />
               </h2>
             </div>
-            <ol className="flow">
+            <ol className="flow" data-reveal>
               {home.processSteps.map((s, i) => (
                 <li key={s.id ?? i} data-reveal style={{ '--d': `${i * 0.08}s` } as React.CSSProperties}>
                   <span className="flow-n">{String(i + 1).padStart(2, '0')}</span>
