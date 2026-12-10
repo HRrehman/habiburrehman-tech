@@ -1,3 +1,4 @@
+import * as migration_20261210_120000_process_headline from './20261210_120000_process_headline';
 import * as migration_20261209_180000_content_refresh_dec from './20261209_180000_content_refresh_dec';
 import * as migration_20261021_191134_initial from './20261021_191134_initial';
 import * as migration_20261021_204420_profile_photos from './20261021_204420_profile_photos';
@@ -41,5 +42,10 @@ export const migrations = [
     up: migration_20261209_180000_content_refresh_dec.up,
     down: migration_20261209_180000_content_refresh_dec.down,
     name: '20261209_180000_content_refresh_dec'
+  },
+  {
+    up: migration_20261210_120000_process_headline.up,
+    down: migration_20261210_120000_process_headline.down,
+    name: '20261210_120000_process_headline'
   },
 ];

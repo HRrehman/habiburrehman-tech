@@ -11,6 +11,7 @@ import {
 } from '@/components/Blocks'
 import { SubscribeForm } from '@/components/Forms'
 import { CountUp, Typewriter, VideoReviews } from '@/components/Interactive'
+import { ProcessJourney } from '@/components/ProcessJourney'
 import { Asterisk, Icon } from '@/components/Icon'
 import { Avatars, BgMarquee, ButtonLink, Headline, Paragraphs, Stripes } from '@/components/ui'
 import {
@@ -257,18 +258,7 @@ export default async function HomePage() {
                 <Headline text={home.processHeadline} />
               </h2>
             </div>
-            <ol className="flow" data-reveal>
-              {home.processSteps.map((s, i) => (
-                <li key={s.id ?? i} data-reveal style={{ '--d': `${i * 0.08}s` } as React.CSSProperties}>
-                  <span className="flow-n">{String(i + 1).padStart(2, '0')}</span>
-                  <h3>
-                    {s.title}
-                    <span className="hl">.</span>
-                  </h3>
-                  <p>{s.text}</p>
-                </li>
-              ))}
-            </ol>
+            <ProcessJourney steps={home.processSteps.map((s) => ({ title: s.title, text: s.text }))} />
           </div>
         </section>
       )}
