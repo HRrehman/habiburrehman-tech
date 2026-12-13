@@ -4,6 +4,7 @@ import { RichText } from '@payloadcms/richtext-lexical/react'
 import { CtaBand, Newsletter } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { Headline, PageHero, Stripes } from '@/components/ui'
+import { CV } from '@/lib/cv'
 import { getAbout, getHome, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
 
 export const revalidate = 3600
@@ -11,7 +12,7 @@ export const revalidate = 3600
 export const metadata: Metadata = {
   title: 'About Habib ur Rehman, Full-Stack Web Developer',
   description:
-    'Since 2020: 2,000+ projects, 1,500+ clients and a journey from WordPress to full-stack web apps and AI automation. The story of Habib ur Rehman, developer and mentor.',
+    'Since 2019: 2,000+ projects, 1,500+ clients and a journey from WordPress to full-stack web apps and AI automation. The story of Habib ur Rehman, developer and mentor.',
   alternates: { canonical: '/about' },
 }
 
@@ -104,6 +105,69 @@ export default async function AboutPage() {
       </section>
 
       <Stripes />
+
+      {/* ============ PRODUCT: LeadsFyndr ============ */}
+      <section className="section on-light">
+        <div className="container">
+          <div className="lf-card" data-reveal>
+            <div className="lf-copy">
+              <span className="eyebrow">My product</span>
+              <h2>
+                I also built <span className="hl">LeadsFyndr.</span>
+              </h2>
+              <p className="lf-lead">{CV.product.tagline}</p>
+              <ul className="lf-list">
+                {CV.product.features.map((f) => (
+                  <li key={f}>
+                    <Icon name="check" /> {f}
+                  </li>
+                ))}
+              </ul>
+              <div className="lf-actions">
+                <a className="btn" href={`https://${CV.product.link}`} target="_blank" rel="noopener">
+                  Visit {CV.product.link} <Icon name="arrowUpRight" />
+                </a>
+                <span>Founder &amp; developer · 2026</span>
+              </div>
+            </div>
+            <div className="lf-mock" aria-hidden="true">
+              <div className="lf-win">
+                <div className="lf-bar">
+                  <i />
+                  <i />
+                  <i />
+                  <em>leadsfyndr.com/find-leads</em>
+                </div>
+                <div className="lf-search">
+                  <span>Dentists</span>
+                  <span>Lahore, PK</span>
+                  <b>Generate AI Leads</b>
+                </div>
+                {[
+                  ['Elite Dental Care', 'HOT', 'hot'],
+                  ['Bright Smile Studio', 'Medium', 'med'],
+                  ['City Dental Point', 'Low', 'low'],
+                ].map(([n, p, c]) => (
+                  <div className="lf-row" key={n}>
+                    <span className="lf-av">{n.charAt(0)}</span>
+                    <span className="lf-name">{n}</span>
+                    <span className={`lf-badge ${c}`}>{p}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="lf-audit">
+                <div className="lf-ring">
+                  <strong>83</strong>
+                </div>
+                <div>
+                  <b>AI website audit</b>
+                  <span>Perf 57 · SEO 100 · A11y 93</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {!!about.timeline?.length && (
         <section className="section on-light">
