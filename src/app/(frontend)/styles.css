@@ -5171,3 +5171,55 @@ main > * + * { margin-top: -1px; }
   .lf-mock { padding: 0 0 78px; }
   .lf-audit { right: 8px; }
 }
+
+/* ===================== habiburrehman.cv: the CV as a full-bleed page ===================== */
+body.cv-site { background: #fbfaf6; margin: 0; }
+.cv-site-main { display: block; }
+.cv-site .cv-doc { display: block; gap: 0; }
+.cv-site .cv-page {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  box-shadow: none;
+  border-radius: 0;
+}
+/* one continuous document: drop the print-only page furniture */
+.cv-site .cv-page .cv-foot,
+.cv-site .cv-top2 { display: none; }
+.cv-site .cv-page:first-child .cv-body { flex: none; }
+.cv-site .cv-page:first-child .cv-main { padding-bottom: 8px; }
+.cv-site .cv-page:nth-child(2) .cv-main,
+.cv-site .cv-page:nth-child(2) .cv-side { padding-top: 14px; }
+.cv-site .cv-cta { margin-bottom: 40px; }
+.cv-site .cv-side { padding-left: 40px; }
+@media screen and (min-width: 1100px) { .cv-site .cv-doc { zoom: 1.15; } }
+@media screen and (min-width: 1400px) { .cv-site .cv-doc { zoom: 1.3; } }
+@media screen and (min-width: 1800px) { .cv-site .cv-doc { zoom: 1.5; } }
+.cv-site-dl {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 99px;
+  background: var(--orange);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 14px 30px -12px rgba(15, 36, 26, 0.55);
+}
+.cv-site-dl svg { width: 16px; height: 16px; transform: rotate(90deg); }
+@media screen and (max-width: 860px) {
+  .cv-site .cv-doc { gap: 0; }
+  .cv-site .cv-page { border-radius: 0; }
+  .cv-site .cv-side { padding-left: 20px; }
+  .cv-site-dl { right: 14px; bottom: 14px; padding: 11px 16px; font-size: 14px; }
+}
+@media print { .cv-site-dl { display: none !important; } }
+.cv-site .cv-page:nth-child(2) .cv-main > .cv-h:first-child { display: none; }
