@@ -102,7 +102,7 @@ export default async function PostPage({ params }: Props) {
               <strong>Habib ur Rehman</strong>
               <p>
                 Full-stack web developer, WordPress expert and mentor. 2,000+ projects delivered for 1,500+
-                clients since 2020. Writing about websites, web apps, AI automation and a freelance career that lasts.
+                clients since 2019. Writing about websites, web apps, AI automation and a freelance career that lasts.
               </p>
             </div>
           </div>
