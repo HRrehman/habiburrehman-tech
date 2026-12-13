@@ -18,7 +18,7 @@ export function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl
   if (host.startsWith('www.')) return NextResponse.redirect(`https://${CV_HOST}${pathname}${search}`, 308)
 
-  if (pathname === '/') return NextResponse.rewrite(new URL(`/cv${search}`, req.url))
+  if (pathname === '/') return NextResponse.rewrite(new URL(`/cv-site${search}`, req.url))
   if (pathname === '/pdf' || pathname === '/download') return NextResponse.rewrite(new URL(PDF, req.url))
   if (pathname === '/cv') return NextResponse.redirect(`https://${CV_HOST}/`, 308)
   if (pathname.startsWith('/_next') || /\.[a-z0-9]{2,5}$/i.test(pathname)) return NextResponse.next()
