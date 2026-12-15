@@ -1,0 +1,104 @@
+// Builds the Content Hub data from Social/<Platform>/PLAN.md + posts/ and copies the assets into public/hub/.
+// Run: node scripts/build-hub.mjs
+import fs from 'fs'
+import path from 'path'
+
+const ROOT = path.resolve('..')
+const OUT_JSON = path.resolve('src/content/hub.json')
+const PUBLIC = path.resolve('public/hub')
+const PLATFORMS = [{ key: 'linkedin', name: 'LinkedIn', dir: path.join(ROOT, 'Social/LinkedIn') }]
+
+const copy = (from, to) => {
+  fs.mkdirSync(path.dirname(to), { recursive: true })
+  if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size) fs.copyFileSync(from, to)
+}
+
+function parse(platform) {
+  const md = fs.readFileSync(path.join(platform.dir, 'PLAN.md'), 'utf8')
+  const lines = md.split(/\r?\n/)
+  const posts = []
+  let week = ''
+  let cur = null
+  let inCode = false
+  let code = []
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i]
+    if (l.startsWith('## 4.')) break
+    const wk = l.match(/^### (WEEK \d+)/)
+    if (wk) week = wk[1].replace('WEEK', 'Week')
+    const h = l.startsWith('#### ') ? l.slice(5).split(' · ') : null
+    if (h && /^\d+$/.test(h[0])) {
+      const [n, dd, time, ...rest] = h
+      const [day, ...date] = dd.split(' ')
+      const format = rest.length > 1 ? rest[0] : rest[0].split(' (')[0]
+      const title = rest.length > 1 ? rest.slice(1).join(' · ') : rest[0]
+      cur = { n: +n, week, day, date: date.join(' '), time, format, title, caption: '', comment: '', notes: [], docTitle: '', poll: '', assets: {} }
+      posts.push(cur)
+      continue
+    }
+    if (!cur) continue
+    if (l.startsWith('```')) {
+      if (inCode) {
+        if (!cur.caption) cur.caption = code.join('\n')
+        inCode = false
+        code = []
+      } else inCode = true
+      continue
+    }
+    if (inCode) { code.push(l); continue }
+    const fc = l.match(/^\*\*First comment:\*\* `([^`]+)`/)
+    if (fc) cur.comment = fc[1]
+    const dt = l.match(/Document title: \*([^*]+)\*/)
+    if (dt) cur.docTitle = dt[1]
+    const asset = l.match(/`posts\/([^/`]+)\//)
+    if (asset && !cur.assets.dir) cur.assets.dir = asset[1]
+    const poll = l.match(/^\*\*Poll options:\*\* (.+)$/)
+    if (poll) cur.poll = poll[1].replace(/`/g, '')
+    const note = l.match(/^\*\*(Note|After posting|Why):\*\* (.+)$/)
+    if (note) cur.notes.push(note[2])
+  }
+
+  // assets → public/hub/<platform>/<dir>/
+  for (const p of posts) {
+    const dir = p.assets.dir
+    if (!dir) continue
+    const src = path.join(platform.dir, 'posts', dir)
+    if (!fs.existsSync(src)) continue
+    const files = fs.readdirSync(src).sort()
+    const url = (f) => `/hub/${platform.key}/${dir}/${f}`
+    for (const f of files) copy(path.join(src, f), path.join(PUBLIC, platform.key, dir, f))
+    const pngs = files.filter((f) => f.endsWith('.png'))
+    p.assets = {
+      dir,
+      images: pngs.filter((f) => !f.includes('-cover')).map(url),
+      cover: pngs.filter((f) => f.includes('-cover')).map(url)[0] || '',
+      pdf: files.filter((f) => f.endsWith('.pdf')).map(url)[0] || '',
+      video: files.filter((f) => f.endsWith('.mp4')).map(url)[0] || '',
+    }
+  }
+
+  // video scripts (section 4)
+  const scripts = []
+  const s4 = md.split('## 4. Video scripts')[1]?.split('\n## 5.')[0] || ''
+  for (const block of s4.split('\n### ').slice(1)) {
+    const [titleLine, ...rest] = block.split('\n')
+    if (titleLine.startsWith('Ideas bank')) {
+      scripts.push({ title: titleLine.trim(), ideas: rest.filter((r) => /^\d+\./.test(r)).map((r) => r.replace(/^\d+\.\s*/, '')) })
+      continue
+    }
+    const rows = rest.filter((r) => r.startsWith('|') && !/^\|\s*-/.test(r)).map((r) => r.split('|').slice(1, -1).map((c) => c.trim()))
+    const meta = rest.find((r) => r.startsWith('**Type:**')) || ''
+    const tips = rest.find((r) => r.startsWith('**Tips:**')) || ''
+    scripts.push({ title: titleLine.trim(), meta: meta.replace(/\*\*/g, ''), head: rows[0] || [], rows: rows.slice(1), tips: tips.replace(/\*\*/g, '') })
+  }
+
+  // banner + plan
+  const banner = path.join(platform.dir, 'assets', `${platform.key}-banner.png`)
+  if (fs.existsSync(banner)) copy(banner, path.join(PUBLIC, platform.key, `${platform.key}-banner.png`))
+  return { key: platform.key, name: platform.name, banner: fs.existsSync(banner) ? `/hub/${platform.key}/${platform.key}-banner.png` : '', posts, scripts }
+}
+
+const data = { updated: new Date().toISOString().slice(0, 10), platforms: PLATFORMS.map(parse) }
+fs.mkdirSync(path.dirname(OUT_JSON), { recursive: true })
+fs.writeFileSync(OUT_JSON, JSON.stringify(data, null, 2))
+for (const p of data.platforms) console.log(p.name, p.posts.length, 'posts,', p.scripts.length, 'script blocks')
