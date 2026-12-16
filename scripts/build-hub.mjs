@@ -6,11 +6,48 @@ import path from 'path'
 const ROOT = path.resolve('..')
 const OUT_JSON = path.resolve('src/content/hub.json')
 const PUBLIC = path.resolve('public/hub')
-const PLATFORMS = [{ key: 'linkedin', name: 'LinkedIn', dir: path.join(ROOT, 'Social/LinkedIn') }]
+const PLATFORMS = [
+  {
+    key: 'linkedin',
+    name: 'LinkedIn',
+    dir: path.join(ROOT, 'Social/LinkedIn'),
+    meta: {
+      range: '21 Dec 2026 – 16 Jan 2027',
+      handle: 'linkedin.com/in/habibrrehman',
+      rhythm: [
+        ['Monday', '6:30 PM', 'Carousel'],
+        ['Wednesday', '6:30 PM', 'Story or video'],
+        ['Thursday', '6:30 PM', 'Video'],
+        ['Saturday', '1:00 PM', 'Roman Urdu'],
+      ],
+      tip: 'Link goes in the first comment, never the post. Reply to every comment in the first hour. 3–5 hashtags max.',
+      carousel: 'pdf',
+    },
+  },
+  {
+    key: 'instagram',
+    name: 'Instagram',
+    dir: path.join(ROOT, 'Social/Instagram'),
+    shared: { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
+    meta: {
+      range: '17 Dec 2026 – 16 Jan 2027',
+      handle: '@habiburrehman.tech',
+      rhythm: [
+        ['Monday', '8:00 PM', 'Carousel'],
+        ['Wednesday', '8:00 PM', 'Image or Reel'],
+        ['Thursday', '8:00 PM', 'Reel'],
+        ['Saturday', '2:00 PM', 'Roman Urdu'],
+      ],
+      tip: 'Links in captions don’t work: say “link in bio” or “DM WEBSITE”. Carousels = upload all slide images in order. Share every post to your Story.',
+      carousel: 'images',
+    },
+  },
+]
 
 const copy = (from, to) => {
   fs.mkdirSync(path.dirname(to), { recursive: true })
-  if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size) fs.copyFileSync(from, to)
+  if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size)
+    fs.copyFileSync(from, to)
 }
 
 function parse(platform) {
@@ -24,15 +61,29 @@ function parse(platform) {
   for (let i = 0; i < lines.length; i++) {
     const l = lines[i]
     if (l.startsWith('## 4.')) break
-    const wk = l.match(/^### (WEEK \d+)/)
-    if (wk) week = wk[1].replace('WEEK', 'Week')
+    const wk = l.match(/^### (WEEK \d+|LAUNCH)$/)
+    if (wk) week = wk[1] === 'LAUNCH' ? 'Launch' : wk[1].replace('WEEK', 'Week')
     const h = l.startsWith('#### ') ? l.slice(5).split(' · ') : null
     if (h && /^\d+$/.test(h[0])) {
       const [n, dd, time, ...rest] = h
       const [day, ...date] = dd.split(' ')
       const format = rest.length > 1 ? rest[0] : rest[0].split(' (')[0]
       const title = rest.length > 1 ? rest.slice(1).join(' · ') : rest[0]
-      cur = { n: +n, week, day, date: date.join(' '), time, format, title, caption: '', comment: '', notes: [], docTitle: '', poll: '', assets: {} }
+      cur = {
+        n: +n,
+        week,
+        day,
+        date: date.join(' '),
+        time,
+        format,
+        title,
+        caption: '',
+        comment: '',
+        notes: [],
+        docTitle: '',
+        poll: '',
+        assets: {},
+      }
       posts.push(cur)
       continue
     }
@@ -45,7 +96,10 @@ function parse(platform) {
       } else inCode = true
       continue
     }
-    if (inCode) { code.push(l); continue }
+    if (inCode) {
+      code.push(l)
+      continue
+    }
     const fc = l.match(/^\*\*First comment:\*\* `([^`]+)`/)
     if (fc) cur.comment = fc[1]
     const dt = l.match(/Document title: \*([^*]+)\*/)
@@ -62,17 +116,26 @@ function parse(platform) {
   for (const p of posts) {
     const dir = p.assets.dir
     if (!dir) continue
-    const src = path.join(platform.dir, 'posts', dir)
+    // a post can reuse another platform's assets (e.g. Instagram reuses LinkedIn designs)
+    let src = path.join(platform.dir, 'posts', dir)
+    let key = platform.key
+    if (!fs.existsSync(src) && platform.shared) {
+      src = path.join(platform.shared.dir, 'posts', dir)
+      key = platform.shared.key
+    }
     if (!fs.existsSync(src)) continue
     const files = fs.readdirSync(src).sort()
-    const url = (f) => `/hub/${platform.key}/${dir}/${f}`
-    for (const f of files) copy(path.join(src, f), path.join(PUBLIC, platform.key, dir, f))
+    const url = (f) => `/hub/${key}/${dir}/${f}`
+    for (const f of files) copy(path.join(src, f), path.join(PUBLIC, key, dir, f))
     const pngs = files.filter((f) => f.endsWith('.png'))
     p.assets = {
       dir,
       images: pngs.filter((f) => !f.includes('-cover')).map(url),
       cover: pngs.filter((f) => f.includes('-cover')).map(url)[0] || '',
-      pdf: files.filter((f) => f.endsWith('.pdf')).map(url)[0] || '',
+      pdf:
+        platform.meta.carousel === 'pdf'
+          ? files.filter((f) => f.endsWith('.pdf')).map(url)[0] || ''
+          : '',
       video: files.filter((f) => f.endsWith('.mp4')).map(url)[0] || '',
     }
   }
@@ -83,22 +146,47 @@ function parse(platform) {
   for (const block of s4.split('\n### ').slice(1)) {
     const [titleLine, ...rest] = block.split('\n')
     if (titleLine.startsWith('Ideas bank')) {
-      scripts.push({ title: titleLine.trim(), ideas: rest.filter((r) => /^\d+\./.test(r)).map((r) => r.replace(/^\d+\.\s*/, '')) })
+      scripts.push({
+        title: titleLine.trim(),
+        ideas: rest.filter((r) => /^\d+\./.test(r)).map((r) => r.replace(/^\d+\.\s*/, '')),
+      })
       continue
     }
-    const rows = rest.filter((r) => r.startsWith('|') && !/^\|\s*-/.test(r)).map((r) => r.split('|').slice(1, -1).map((c) => c.trim()))
+    const rows = rest
+      .filter((r) => r.startsWith('|') && !/^\|\s*-/.test(r))
+      .map((r) =>
+        r
+          .split('|')
+          .slice(1, -1)
+          .map((c) => c.trim()),
+      )
     const meta = rest.find((r) => r.startsWith('**Type:**')) || ''
     const tips = rest.find((r) => r.startsWith('**Tips:**')) || ''
-    scripts.push({ title: titleLine.trim(), meta: meta.replace(/\*\*/g, ''), head: rows[0] || [], rows: rows.slice(1), tips: tips.replace(/\*\*/g, '') })
+    scripts.push({
+      title: titleLine.trim(),
+      meta: meta.replace(/\*\*/g, ''),
+      head: rows[0] || [],
+      rows: rows.slice(1),
+      tips: tips.replace(/\*\*/g, ''),
+    })
   }
 
   // banner + plan
   const banner = path.join(platform.dir, 'assets', `${platform.key}-banner.png`)
-  if (fs.existsSync(banner)) copy(banner, path.join(PUBLIC, platform.key, `${platform.key}-banner.png`))
-  return { key: platform.key, name: platform.name, banner: fs.existsSync(banner) ? `/hub/${platform.key}/${platform.key}-banner.png` : '', posts, scripts }
+  if (fs.existsSync(banner))
+    copy(banner, path.join(PUBLIC, platform.key, `${platform.key}-banner.png`))
+  return {
+    key: platform.key,
+    name: platform.name,
+    meta: platform.meta,
+    banner: fs.existsSync(banner) ? `/hub/${platform.key}/${platform.key}-banner.png` : '',
+    posts,
+    scripts,
+  }
 }
 
 const data = { updated: new Date().toISOString().slice(0, 10), platforms: PLATFORMS.map(parse) }
 fs.mkdirSync(path.dirname(OUT_JSON), { recursive: true })
 fs.writeFileSync(OUT_JSON, JSON.stringify(data, null, 2))
-for (const p of data.platforms) console.log(p.name, p.posts.length, 'posts,', p.scripts.length, 'script blocks')
+for (const p of data.platforms)
+  console.log(p.name, p.posts.length, 'posts,', p.scripts.length, 'script blocks')

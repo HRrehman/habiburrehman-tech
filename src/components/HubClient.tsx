@@ -18,11 +18,26 @@ type Post = {
   poll: string
   assets: Assets
 }
-type Script = { title: string; meta?: string; head?: string[]; rows?: string[][]; tips?: string; ideas?: string[] }
-type Platform = { key: string; name: string; banner: string; posts: Post[]; scripts: Script[] }
+type Script = {
+  title: string
+  meta?: string
+  head?: string[]
+  rows?: string[][]
+  tips?: string
+  ideas?: string[]
+}
+type Meta = { range: string; handle: string; rhythm: string[][]; tip: string; carousel: string }
+type Platform = {
+  key: string
+  name: string
+  meta: Meta
+  banner: string
+  posts: Post[]
+  scripts: Script[]
+}
 export type HubData = { updated: string; platforms: Platform[] }
 
-const SOON = ['Instagram', 'Facebook', 'X', 'TikTok', 'YouTube', 'GitHub', 'WhatsApp']
+const SOON = ['Facebook', 'X', 'TikTok', 'YouTube', 'GitHub', 'WhatsApp']
 const MONTHS: Record<string, number> = { Dec: 11, Jan: 0, Feb: 1, Mar: 2 }
 const dateOf = (p: Post) => {
   const [d, m] = p.date.split(' ')
@@ -71,19 +86,33 @@ function Media({ p }: { p: Post }) {
       <div className="hb-media car">
         <img src={a.images[i]} alt={`${p.title}, slide ${i + 1}`} loading="lazy" />
         <div className="hb-nav">
-          <button type="button" onClick={() => setI((i - 1 + a.images!.length) % a.images!.length)} aria-label="Previous slide">
+          <button
+            type="button"
+            onClick={() => setI((i - 1 + a.images!.length) % a.images!.length)}
+            aria-label="Previous slide"
+          >
             ←
           </button>
           <span>
             {i + 1} / {a.images.length}
           </span>
-          <button type="button" onClick={() => setI((i + 1) % a.images!.length)} aria-label="Next slide">
+          <button
+            type="button"
+            onClick={() => setI((i + 1) % a.images!.length)}
+            aria-label="Next slide"
+          >
             →
           </button>
         </div>
         <div className="hb-thumbs">
           {a.images.map((src, k) => (
-            <button type="button" key={src} className={k === i ? 'on' : ''} onClick={() => setI(k)} aria-label={`Slide ${k + 1}`}>
+            <button
+              type="button"
+              key={src}
+              className={k === i ? 'on' : ''}
+              onClick={() => setI(k)}
+              aria-label={`Slide ${k + 1}`}
+            >
               <img src={src} alt="" loading="lazy" />
             </button>
           ))}
@@ -100,7 +129,7 @@ function Media({ p }: { p: Post }) {
     return (
       <div className="hb-media vid todo">
         <img src={a.cover} alt={`${p.title} cover`} loading="lazy" />
-        <span className="hb-flag">Video to record · script below</span>
+        <span className="hb-flag">Video to record · see Video scripts</span>
       </div>
     )
   return (
@@ -116,7 +145,17 @@ function Media({ p }: { p: Post }) {
   )
 }
 
-function Card({ p, done, toggle, next }: { p: Post; done: boolean; toggle: () => void; next: boolean }) {
+function Card({
+  p,
+  done,
+  toggle,
+  next,
+}: {
+  p: Post
+  done: boolean
+  toggle: () => void
+  next: boolean
+}) {
   const a = p.assets
   const downloads = [
     ...(a.pdf ? [[a.pdf, 'PDF carousel']] : []),
@@ -224,10 +263,15 @@ export function HubClient({ data }: { data: HubData }) {
   const weeks = useMemo(() => ['All', ...Array.from(new Set(pf.posts.map((p) => p.week)))], [pf])
   const today = new Date()
   today.setHours(0, 0, 0, 0)
-  const nextPost = pf.posts.find((p) => !done[`${pf.key}-${p.n}`] && dateOf(p) >= today) || pf.posts.find((p) => !done[`${pf.key}-${p.n}`])
+  const nextPost =
+    pf.posts.find((p) => !done[`${pf.key}-${p.n}`] && dateOf(p) >= today) ||
+    pf.posts.find((p) => !done[`${pf.key}-${p.n}`])
   const posted = pf.posts.filter((p) => done[`${pf.key}-${p.n}`]).length
   const shown = pf.posts.filter((p) => week === 'All' || p.week === week)
-  const counts = pf.posts.reduce<Record<string, number>>((m, p) => ((m[p.format.split(' ')[0]] = (m[p.format.split(' ')[0]] || 0) + 1), m), {})
+  const counts = pf.posts.reduce<Record<string, number>>(
+    (m, p) => ((m[p.format.split(' ')[0]] = (m[p.format.split(' ')[0]] || 0) + 1), m),
+    {},
+  )
 
   return (
     <div className="hb">
@@ -241,7 +285,15 @@ export function HubClient({ data }: { data: HubData }) {
           </div>
           <nav className="hb-tabs" aria-label="Platforms">
             {data.platforms.map((p) => (
-              <button key={p.key} type="button" className={p.key === pf.key ? 'on' : ''} onClick={() => setTab(p.key)}>
+              <button
+                key={p.key}
+                type="button"
+                className={p.key === pf.key ? 'on' : ''}
+                onClick={() => {
+                  setTab(p.key)
+                  setWeek('All')
+                }}
+              >
                 {p.name}
               </button>
             ))}
@@ -260,12 +312,13 @@ export function HubClient({ data }: { data: HubData }) {
       <section className="hb-hero">
         <div className="hb-wrap hb-herogrid">
           <div>
-            <p className="hb-k">{pf.name} · 21 Dec 2026 – 16 Jan 2027</p>
-            <h1>
-              {pf.posts.length} posts, ready to copy, download and publish.
-            </h1>
+            <p className="hb-k">
+              {pf.name} · {pf.meta.handle} · {pf.meta.range}
+            </p>
+            <h1>{pf.posts.length} posts, ready to copy, download and publish.</h1>
             <p className="hb-lead">
-              Every caption, first comment and asset in one place. Tick a post when it’s live and the next one moves to the top.
+              Every caption, first comment and asset in one place. Tick a post when it’s live and
+              the next one moves to the top.
             </p>
             <div className="hb-stats">
               <div>
@@ -277,7 +330,10 @@ export function HubClient({ data }: { data: HubData }) {
               {Object.entries(counts).map(([k, v]) => (
                 <div key={k}>
                   <b>{v}</b>
-                  <span>{k.toLowerCase()}{v === 1 ? '' : 's'}</span>
+                  <span>
+                    {k.toLowerCase()}
+                    {v === 1 ? '' : 's'}
+                  </span>
                 </div>
               ))}
             </div>
@@ -300,12 +356,7 @@ export function HubClient({ data }: { data: HubData }) {
 
       <div className="hb-wrap">
         <section className="hb-rhythm">
-          {[
-            ['Monday', '6:30 PM', 'Carousel'],
-            ['Wednesday', '6:30 PM', 'Story or video'],
-            ['Thursday', '6:30 PM', 'Video'],
-            ['Saturday', '1:00 PM', 'Roman Urdu'],
-          ].map(([d, t, f]) => (
+          {pf.meta.rhythm.map(([d, t, f]) => (
             <div key={d}>
               <b>{d}</b>
               <span>
@@ -313,9 +364,7 @@ export function HubClient({ data }: { data: HubData }) {
               </span>
             </div>
           ))}
-          <p>
-            Link goes in the first comment, never the post. Reply to every comment in the first hour. 3–5 hashtags max.
-          </p>
+          <p>{pf.meta.tip}</p>
         </section>
 
         {pf.banner && (
@@ -329,7 +378,12 @@ export function HubClient({ data }: { data: HubData }) {
 
         <div className="hb-filter" role="tablist" aria-label="Weeks">
           {weeks.map((w) => (
-            <button key={w} type="button" className={w === week ? 'on' : ''} onClick={() => setWeek(w)}>
+            <button
+              key={w}
+              type="button"
+              className={w === week ? 'on' : ''}
+              onClick={() => setWeek(w)}
+            >
               {w}
             </button>
           ))}
@@ -343,49 +397,63 @@ export function HubClient({ data }: { data: HubData }) {
               {shown
                 .filter((p) => p.week === w)
                 .map((p) => (
-                  <Card key={p.n} p={p} done={!!done[`${pf.key}-${p.n}`]} toggle={() => toggle(`${pf.key}-${p.n}`)} next={nextPost?.n === p.n} />
+                  <Card
+                    key={p.n}
+                    p={p}
+                    done={!!done[`${pf.key}-${p.n}`]}
+                    toggle={() => toggle(`${pf.key}-${p.n}`)}
+                    next={nextPost?.n === p.n}
+                  />
                 ))}
             </section>
           ))}
 
-        <section className="hb-scripts">
-          <h2>Video scripts</h2>
-          {pf.scripts.map((s) =>
-            s.ideas ? (
-              <div className="hb-script" key={s.title}>
-                <h3>{s.title}</h3>
-                <ol>
-                  {s.ideas.map((i) => (
-                    <li key={i}>{i}</li>
-                  ))}
-                </ol>
-              </div>
-            ) : (
-              <div className="hb-script" key={s.title}>
-                <div className="hb-bh">
+        {pf.scripts.length > 0 && (
+          <section className="hb-scripts">
+            <h2>Video scripts</h2>
+            {pf.scripts.map((s) =>
+              s.ideas ? (
+                <div className="hb-script" key={s.title}>
                   <h3>{s.title}</h3>
-                  <Copy text={[s.title, s.meta, ...(s.rows || []).map((r) => r.join(' — '))].filter(Boolean).join('\n')} label="Copy script" />
+                  <ol>
+                    {s.ideas.map((i) => (
+                      <li key={i}>{i}</li>
+                    ))}
+                  </ol>
                 </div>
-                {s.meta && <p className="hb-note">{s.meta}</p>}
-                <div className="hb-table">
-                  {(s.rows || []).map((r) => (
-                    <div key={r.join()} className="hb-row">
-                      {r.map((c, k) => (
-                        <span key={k} data-l={s.head?.[k]}>
-                          {c.replace(/“|”/g, '"')}
-                        </span>
-                      ))}
-                    </div>
-                  ))}
+              ) : (
+                <div className="hb-script" key={s.title}>
+                  <div className="hb-bh">
+                    <h3>{s.title}</h3>
+                    <Copy
+                      text={[s.title, s.meta, ...(s.rows || []).map((r) => r.join(' — '))]
+                        .filter(Boolean)
+                        .join('\n')}
+                      label="Copy script"
+                    />
+                  </div>
+                  {s.meta && <p className="hb-note">{s.meta}</p>}
+                  <div className="hb-table">
+                    {(s.rows || []).map((r) => (
+                      <div key={r.join()} className="hb-row">
+                        {r.map((c, k) => (
+                          <span key={k} data-l={s.head?.[k]}>
+                            {c.replace(/“|”/g, '"')}
+                          </span>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                  {s.tips && <p className="hb-note">{s.tips}</p>}
                 </div>
-                {s.tips && <p className="hb-note">{s.tips}</p>}
-              </div>
-            ),
-          )}
-        </section>
+              ),
+            )}
+          </section>
+        )}
 
         <footer className="hb-end">
-          Updated {data.updated} · Private page, not indexed · <a href="https://habiburrehman.tech">habiburrehman.tech</a>
+          Updated {data.updated} · Private page, not indexed ·{' '}
+          <a href="https://habiburrehman.tech">habiburrehman.tech</a>
         </footer>
       </div>
     </div>
