@@ -532,7 +532,7 @@
       "key": "instagram",
       "name": "Instagram",
       "meta": {
-        "range": "17 Dec 2026 – 16 Jan 2027",
+        "range": "21 Dec 2026 – 16 Jan 2027",
         "handle": "@habiburrehman.tech",
         "rhythm": [
           [
@@ -563,9 +563,9 @@
       "posts": [
         {
           "n": 1,
-          "week": "Launch",
-          "day": "Thu",
-          "date": "17 Dec",
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
           "time": "1:00 PM",
           "format": "Image",
           "title": "Hi, I’m Habib",
@@ -588,9 +588,32 @@
         },
         {
           "n": 2,
-          "week": "Launch",
-          "day": "Thu",
-          "date": "17 Dec",
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "After 6 years, I went independent",
+          "caption": "After 6 years, I went independent.\n\nIn May I left Pixelpk Technologies after nearly six years of leading WordPress projects for clients worldwide. Grateful for every project and every person on that team.\n\nSince June I work for myself, and the work has grown:\n→ Fast WordPress & WooCommerce sites\n→ Custom web apps with React, Next.js and Node.js\n→ AI automations for small teams\n→ 1:1 mentorship for developers\n\nI also built LeadsFyndr, my own AI lead-generation tool.\n\nHave a project in mind? DM me, or tap the link in bio.\n\n#freelancer #webdeveloper #fullstackdeveloper #wordpress #aiautomation #pakistan #newchapter",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-mon",
+            "images": [
+              "/hub/linkedin/w1-mon/w1-mon-independent.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 3,
+          "week": "Week 1",
+          "day": "Tue",
+          "date": "22 Dec",
           "time": "8:00 PM",
           "format": "Carousel",
           "title": "What I can build for your business",
@@ -617,53 +640,7 @@
           }
         },
         {
-          "n": 3,
-          "week": "Launch",
-          "day": "Sat",
-          "date": "19 Dec",
-          "time": "2:00 PM",
-          "format": "Video",
-          "title": "31-second intro (Reel 1)",
-          "caption": "6 years. 2,000+ projects. 31 seconds 🎬\n\nThis is who I am and what I build: websites, web apps and AI automations that grow businesses.\n\nWhat should my next Reel be about? Tell me in the comments 👇\n\n#webdeveloper #reels #wordpress #nextjs #ai #developerlife #personalbrand",
-          "comment": "",
-          "notes": [
-            "upload as a Reel, choose the thumbnail as the cover, and keep \"Also share to feed\" on."
-          ],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w1-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w1-thu/w1-thu-reel1-cover.png",
-            "pdf": "",
-            "video": "/hub/linkedin/w1-thu/w1-thu-reel1.mp4"
-          }
-        },
-        {
           "n": 4,
-          "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
-          "time": "8:00 PM",
-          "format": "Image",
-          "title": "After 6 years, I went independent",
-          "caption": "After 6 years, I went independent.\n\nIn May I left Pixelpk Technologies after nearly six years of leading WordPress projects for clients worldwide. Grateful for every project and every person on that team.\n\nSince June I work for myself, and the work has grown:\n→ Fast WordPress & WooCommerce sites\n→ Custom web apps with React, Next.js and Node.js\n→ AI automations for small teams\n→ 1:1 mentorship for developers\n\nI also built LeadsFyndr, my own AI lead-generation tool.\n\nHave a project in mind? DM me, or tap the link in bio.\n\n#freelancer #webdeveloper #fullstackdeveloper #wordpress #aiautomation #pakistan #newchapter",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w1-mon",
-            "images": [
-              "/hub/linkedin/w1-mon/w1-mon-independent.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 5,
           "week": "Week 1",
           "day": "Wed",
           "date": "23 Dec",
@@ -690,6 +667,29 @@
             "cover": "",
             "pdf": "",
             "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 1",
+          "day": "Thu",
+          "date": "24 Dec",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "31-second intro (Reel 1)",
+          "caption": "6 years. 2,000+ projects. 31 seconds 🎬\n\nThis is who I am and what I build: websites, web apps and AI automations that grow businesses.\n\nWhat should my next Reel be about? Tell me in the comments 👇\n\n#webdeveloper #reels #wordpress #nextjs #ai #developerlife #personalbrand",
+          "comment": "",
+          "notes": [
+            "upload as a Reel, choose the thumbnail as the cover, and keep \"Also share to feed\" on."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w1-thu/w1-thu-reel1-cover.png",
+            "pdf": "",
+            "video": "/hub/linkedin/w1-thu/w1-thu-reel1.mp4"
           }
         },
         {

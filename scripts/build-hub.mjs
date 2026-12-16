@@ -30,7 +30,7 @@ const PLATFORMS = [
     dir: path.join(ROOT, 'Social/Instagram'),
     shared: { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
     meta: {
-      range: '17 Dec 2026 – 16 Jan 2027',
+      range: '21 Dec 2026 – 16 Jan 2027',
       handle: '@habiburrehman.tech',
       rhythm: [
         ['Monday', '8:00 PM', 'Carousel'],
