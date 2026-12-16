@@ -250,6 +250,9 @@ export function HubClient({ data }: { data: HubData }) {
                 {s}
               </span>
             ))}
+            <a href="/sales-playbook" className="hb-sales">
+              Sales playbook →
+            </a>
           </nav>
         </div>
       </header>
