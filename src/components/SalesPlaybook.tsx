@@ -290,7 +290,7 @@ export function SalesPlaybook() {
       <section className="hb-hero">
         <div className="hb-wrap">
           <p className="hb-k">1-month plan · LinkedIn Sales Navigator</p>
-          <h1>From 600 requests to 3–5&nbsp;paid projects</h1>
+          <h1>From 600 requests to <span style={{ whiteSpace: 'nowrap' }}>3–5 paid</span> projects</h1>
           <p className="hb-lead">
             Sales Navigator is a LinkedIn search tool that finds the exact people who can hire you: agency owners, store owners, local businesses and
             founders who are hiring. Every day you pick 20 of them, get noticed, connect, and start a real conversation.
