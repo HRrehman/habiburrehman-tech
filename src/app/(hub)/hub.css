@@ -129,3 +129,4 @@ h1, h2, h3 { font-family: 'Chillax', sans-serif; font-weight: 600; margin: 0; le
   .hb-row span::before { content: attr(data-l); display: block; font-size: 11px; font-weight: 700; color: var(--muted); }
   .hb-row span:first-child::before { display: none; }
 }
+.hb-tabs a.hb-sales { flex: none; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--gold); color: var(--gold); font-size: 14px; font-weight: 600; text-decoration: none; }
