@@ -58,6 +58,22 @@ const PLATFORMS = [
       carousel: 'images',
     },
   },
+  {
+    key: 'x',
+    name: 'X',
+    dir: path.join(ROOT, 'Social/X'),
+    shared: [
+      { key: 'instagram', dir: path.join(ROOT, 'Social/Instagram') },
+      { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
+    ],
+    meta: {
+      range: '21 Dec 2026 – 16 Jan 2027',
+      handle: 'x.com/habib_ur_rehmen',
+      rhythm: [['Monday', '7:00 PM', 'Thread'], ['Wednesday', '7:00 PM', 'Post + image'], ['Thursday', '7:00 PM', 'Video'], ['Saturday', '1:00 PM', 'Roman Urdu']],
+      tip: 'Every --- line in a caption starts a new post in the thread. Links go in a reply to your own post. Reply to 10 founders or devs a day.',
+      carousel: 'images',
+    },
+  },
 ]
 
 const copy = (from, to) => {

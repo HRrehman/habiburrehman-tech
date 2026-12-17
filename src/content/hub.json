@@ -1491,6 +1491,484 @@
         }
       ],
       "scripts": []
+    },
+    {
+      "key": "x",
+      "name": "X",
+      "meta": {
+        "range": "21 Dec 2026 – 16 Jan 2027",
+        "handle": "x.com/habib_ur_rehmen",
+        "rhythm": [
+          [
+            "Monday",
+            "7:00 PM",
+            "Thread"
+          ],
+          [
+            "Wednesday",
+            "7:00 PM",
+            "Post + image"
+          ],
+          [
+            "Thursday",
+            "7:00 PM",
+            "Video"
+          ],
+          [
+            "Saturday",
+            "1:00 PM",
+            "Roman Urdu"
+          ]
+        ],
+        "tip": "Every --- line in a caption starts a new post in the thread. Links go in a reply to your own post. Reply to 10 founders or devs a day.",
+        "carousel": "images"
+      },
+      "banner": "",
+      "posts": [
+        {
+          "n": 1,
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Hi, I’m Habib",
+          "caption": "Hi X 👋 I’m Habib, a full-stack web developer from Lahore.\n\n6+ years. 2,000+ projects. WordPress, Next.js, Shopify and AI automations.\n\nI’ll post what I build, what breaks and what I learn. Every week.\n\nIf you build for the web too, say hi below.",
+          "comment": "Portfolio: habiburrehman.tech",
+          "notes": [
+            "pin this post to your profile."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "l1-hello",
+            "images": [
+              "/hub/instagram/l1-hello/l1-hello.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 2,
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "After 6 years, I went independent",
+          "caption": "After 6 years at an agency, I went independent.\n\nSince June:\n→ WordPress & WooCommerce builds\n→ Next.js web apps\n→ AI automations for small teams\n→ 1:1 mentoring for devs\n\nScariest decision I’ve made. Best one too.",
+          "comment": "habiburrehman.tech · CV: habiburrehman.cv",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-mon",
+            "images": [
+              "/hub/linkedin/w1-mon/w1-mon-independent.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 3,
+          "week": "Week 1",
+          "day": "Tue",
+          "date": "22 Dec",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "What I can build for your business",
+          "caption": "5 things I can build for a small business, and what each one actually does for you 🧵\n---\n1. A business website\nFast, mobile-first, editable by you.\nResult: more enquiries, fewer bounces.\n---\n2. An online store\nShopify or WooCommerce.\nResult: fewer abandoned carts.\n---\n3. A custom web app\nDashboards, portals, bookings.\nResult: your team stops living in spreadsheets.\n---\n4. AI automations\nInstant lead replies, reminders, reports.\nResult: hours back every week.\n---\n5. Speed & SEO fixes\nResult: better Google rankings.\n\nNeed one? DM me \"WEBSITE\" for a free audit.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "l2-what-i-build",
+            "images": [
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-01.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-02.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-03.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-04.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-05.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-06.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-07.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 4,
+          "week": "Week 1",
+          "day": "Wed",
+          "date": "23 Dec",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "WordPress or a custom web app?",
+          "caption": "WordPress or a custom web app?\n\nMost businesses pick wrong because nobody asked the right questions. Here’s my rule 🧵\n---\nMostly content (pages, blog, services)? → WordPress.\n---\nMostly logic (logins, dashboards, workflows)? → Custom app.\n---\nNot sure yet? → Validate on WordPress first, build the app once you know what users actually do.\n---\nPicking the tool before the problem is the most expensive mistake I see.",
+          "comment": "Full breakdown: habiburrehman.tech/blog/wordpress-or-custom-web-app",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-wed",
+            "images": [
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-01.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-02.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-03.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-04.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-05.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-06.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-07.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 1",
+          "day": "Thu",
+          "date": "24 Dec",
+          "time": "7:00 PM",
+          "format": "Video",
+          "title": "31-second intro (Reel 1)",
+          "caption": "6 years. 2,000+ projects. 31 seconds.\n\nThis is what I build 👇",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w1-thu/w1-thu-reel1-cover.png",
+            "pdf": "",
+            "video": "/hub/linkedin/w1-thu/w1-thu-reel1.mp4"
+          }
+        },
+        {
+          "n": 6,
+          "week": "Week 1",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha:\n\nMay: Pixelpk ko alvida\nJune: Independent\nOctober: LeadsFyndr launch\nDecember: Nayi website + CV\n\nSabaq: darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 7,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "Slow WooCommerce store",
+          "caption": "A slow WooCommerce store loses sales every day.\n\nMy fix order when a store comes to me 🧵\n---\n1. Measure first (PageSpeed + real-user data). Never guess.\n---\n2. Fix the server. Cheap shared hosting caps everything else.\n---\n3. Cache everything except cart and checkout.\n---\n4. Images: WebP/AVIF, correct sizes, lazy-load below the fold.\n---\n5. Delay third-party scripts until interaction.\n---\n6. Clean the database: old revisions, transients, sessions.\n\nSteps 2 and 4 alone fix most stores.",
+          "comment": "Free speed worksheet: habiburrehman.tech/toolkit",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-mon",
+            "images": [
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-01.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-02.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-03.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-04.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-05.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-06.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-07.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 8,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
+          "time": "7:00 PM",
+          "format": "Video",
+          "title": "Problems I solve (Reel 2)",
+          "caption": "24 website problems in 30 seconds.\n\nWhich one is costing your business the most right now?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-wed",
+            "images": [],
+            "cover": "/hub/linkedin/w2-wed/w2-wed-reel2-cover.png",
+            "pdf": "",
+            "video": "/hub/linkedin/w2-wed/w2-wed-reel2.mp4"
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s yours?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-thu",
+            "images": [
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 10,
+          "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka asal masla kaam nahi, client dhundna hai.\n\nMera 3-step system:\n1. Find: Google Maps se niche + city\n2. Audit: speed, SEO, mobile 60 second mein\n3. Outreach: unki asal problem ke saath message\n\n\"Hi, I'm a web developer\" ka reply nahi aata.",
+          "comment": "Yeh system LeadsFyndr se chalta hai: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
+          "day": "Mon",
+          "date": "4 Jan",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate.\n\n7 automations I set up for small businesses 🧵\n---\n1. Instant reply to every new lead, 24/7\n---\n2. A chatbot trained on your own website and FAQs\n---\n3. Appointment reminders by WhatsApp and email\n---\n4. Automatic review requests after each job\n---\n5. Inbox triage: sort, tag, draft replies\n---\n6. A weekly report written for you\n---\n7. One blog post → 5 social posts\n\nStart with one. Measure hours saved. Add the next.",
+          "comment": "How each one works: habiburrehman.tech/blog/ai-automations-for-small-business",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 12,
+          "week": "Week 3",
+          "day": "Wed",
+          "date": "6 Jan",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients don’t pay for typing anymore. They pay for:\n→ knowing what to build\n→ catching the 20% AI gets wrong\n→ being there when it breaks at 2 AM\n\nAgree?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 13,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
+          "time": "7:00 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a real business website in 60 seconds ⏱️\n\nThis is how I find clients now.",
+          "comment": "Try it free: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 3",
+          "day": "Sat",
+          "date": "9 Jan",
+          "time": "1:00 PM",
+          "format": "Thread",
+          "title": "Pricing ki 5 ghaltiyan (Roman Urdu)",
+          "caption": "Shuru ke saalon mein kaam zyada, kamai kam thi. Wajah? Pricing. 5 ghaltiyan 🧵\n---\n1. Ghante ke hisaab se charge karna\n---\n2. Sab se sasta ban kar jeetna\n---\n3. Scope likh kar na dena\n---\n4. Advance na lena\n---\n5. Rates kabhi na barhana\n\nAap kaunsi abhi bhi kar rahe ho?",
+          "comment": "1:1 mentorship: habiburrehman.tech/mentorship",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-sat",
+            "images": [
+              "/hub/linkedin/w3-sat/w3-sat-pricing-01.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-02.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-03.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-04.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-05.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-06.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-07.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 4",
+          "day": "Mon",
+          "date": "11 Jan",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "Launch checklist",
+          "caption": "The #1 WordPress launch mistake: leaving \"Discourage search engines\" ON. Google never sees the site.\n\nThe 12 checks I run before any launch 🧵\n---\nContent: no lorem ipsum, real favicon, 404 page works.\n---\nForms: every form sends, emails don’t land in spam.\n---\nSpeed & SEO: indexing ON, sitemap submitted, titles + meta set.\n---\nSecurity & legal: SSL, backups, updates, privacy policy.\n\nReply \"CHECKLIST\" for the full 40-point PDF.",
+          "comment": "Free 40-point checklist: habiburrehman.tech/toolkit",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-mon",
+            "images": [
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-01.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-02.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-03.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-04.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-05.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-06.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress.\n\nNext.js 16 + Payload CMS + Turso + Vercel.\n\nNot because WordPress is bad. Because it wasn’t the right tool for this job.\n\nDevs: what’s your portfolio stack?",
+          "comment": "Live: habiburrehman.tech",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 17,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "7:00 PM",
+          "format": "Video",
+          "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
+          "caption": "3 signs your business has outgrown WordPress:\n\n1. Your team works in spreadsheets around the site\n2. 15 plugins fighting each other\n3. Customers want logins and dashboards\n\nTwo of three? Time for a custom app.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w4-thu/w4-thu-outgrown-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 18,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "1:00 PM",
+          "format": "Poll",
+          "title": "Poll",
+          "caption": "Developers, 2027 mein sab se zyada kya seekhna hai?",
+          "comment": "",
+          "notes": [
+            "X has native polls (the chart icon in the composer). The answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "assets": {}
+        }
+      ],
+      "scripts": []
     }
   ]
 }
