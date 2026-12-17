@@ -28,7 +28,7 @@ const PLATFORMS = [
     key: 'instagram',
     name: 'Instagram',
     dir: path.join(ROOT, 'Social/Instagram'),
-    shared: { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
+    shared: [{ key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') }],
     meta: {
       range: '21 Dec 2026 – 16 Jan 2027',
       handle: '@habiburrehman.tech',
@@ -39,6 +39,22 @@ const PLATFORMS = [
         ['Saturday', '2:00 PM', 'Roman Urdu'],
       ],
       tip: 'Links in captions don’t work: say “link in bio” or “DM WEBSITE”. Carousels = upload all slide images in order. Share every post to your Story.',
+      carousel: 'images',
+    },
+  },
+  {
+    key: 'facebook',
+    name: 'Facebook',
+    dir: path.join(ROOT, 'Social/Facebook'),
+    shared: [
+      { key: 'instagram', dir: path.join(ROOT, 'Social/Instagram') },
+      { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
+    ],
+    meta: {
+      range: '21 Dec 2026 – 16 Jan 2027',
+      handle: 'facebook.com/habiburrehman.tech',
+      rhythm: [['Monday', '7:30 PM', 'Multi-photo'], ['Wednesday', '7:30 PM', 'Image or Reel'], ['Thursday', '7:30 PM', 'Reel'], ['Saturday', '1:30 PM', 'Roman Urdu']],
+      tip: 'Post as the Page. Link in the first comment. Carousels = one post with all slide images in order. 2–3 hashtags.',
       carousel: 'images',
     },
   },
@@ -119,9 +135,10 @@ function parse(platform) {
     // a post can reuse another platform's assets (e.g. Instagram reuses LinkedIn designs)
     let src = path.join(platform.dir, 'posts', dir)
     let key = platform.key
-    if (!fs.existsSync(src) && platform.shared) {
-      src = path.join(platform.shared.dir, 'posts', dir)
-      key = platform.shared.key
+    for (const sh of platform.shared || []) {
+      if (fs.existsSync(src)) break
+      src = path.join(sh.dir, 'posts', dir)
+      key = sh.key
     }
     if (!fs.existsSync(src)) continue
     const files = fs.readdirSync(src).sort()

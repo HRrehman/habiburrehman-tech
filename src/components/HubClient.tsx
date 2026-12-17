@@ -37,7 +37,7 @@ type Platform = {
 }
 export type HubData = { updated: string; platforms: Platform[] }
 
-const SOON = ['Facebook', 'X', 'TikTok', 'YouTube', 'GitHub', 'WhatsApp']
+const SOON = ['X', 'TikTok', 'YouTube', 'GitHub', 'WhatsApp']
 const MONTHS: Record<string, number> = { Dec: 11, Jan: 0, Feb: 1, Mar: 2 }
 const dateOf = (p: Post) => {
   const [d, m] = p.date.split(' ')
