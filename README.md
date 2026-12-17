@@ -1,59 +1,65 @@
-# hur. — habiburrehman.tech
+# hur. · habiburrehman.tech
 
-Personal brand website of **Habib ur Rehman** — Next.js 16 frontend + **Payload CMS** dashboard (WordPress-jaisa admin) in one app.
+[![Live site](https://img.shields.io/badge/Live-habiburrehman.tech-ee6018?style=flat-square&labelColor=0f241a)](https://habiburrehman.tech)
+[![CV](https://img.shields.io/badge/CV-habiburrehman.cv-ee6018?style=flat-square&labelColor=0f241a)](https://habiburrehman.cv)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-14361f?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0f241a)
+![Payload CMS](https://img.shields.io/badge/Payload-CMS-14361f?style=flat-square&logo=payloadcms&logoColor=white&labelColor=0f241a)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-14361f?style=flat-square&logo=typescript&logoColor=white&labelColor=0f241a)
 
-- **Frontend:** Next.js App Router, static pages (super fast), Chillax + Plus Jakarta Sans, brand colours from the guidelines.
-- **Dashboard:** `/admin` — posts, portfolio, services, tools, testimonials, media library, inbox (messages + subscribers) and editable page content.
-- **Database:** SQLite (`hur.db`) locally. Production can use the same file on a VPS, or Turso.
+[![habiburrehman.tech](public/og.png)](https://habiburrehman.tech)
+
+The portfolio, blog and CV of **Habib ur Rehman**, a full-stack web developer. One Next.js 16 app serves the public site and a Payload CMS admin, so every page, post and price can be edited without touching code.
+
+## Highlights
+
+- **Next.js 16 App Router** with statically generated pages, self-hosted fonts and WebP media for fast Core Web Vitals
+- **Payload CMS 3** admin at `/admin`: blog, portfolio, services, tools, testimonials, media library and fully editable page content
+- **Inbox**: contact-form messages and newsletter subscribers, with branded SMTP email notifications
+- **Two domains, one app**: host-based routing in `src/proxy.ts` serves the full-bleed CV on [habiburrehman.cv](https://habiburrehman.cv)
+- **Branded CV PDF** generated with Playwright (`scripts/cv-pdf.ts`)
+- **Technical SEO**: metadata, Open Graph images, sitemap, robots and JSON-LD schema
+- **Content data migrations**: content changes ship through Payload migrations, so production stays in sync with the code
+- **Private workspace pages** (Content Hub, sales playbook) built from Markdown plans by `scripts/build-hub.mjs`
+
+## Stack
+
+| Layer | Tech |
+|---|---|
+| Framework | Next.js 16 (App Router), React, TypeScript |
+| CMS | Payload CMS 3 |
+| Database | SQLite locally, [Turso](https://turso.tech) (libSQL) in production |
+| Media | Vercel Blob storage |
+| Hosting | Vercel |
+| Email | SMTP with branded templates |
 
 ## Run locally
 
 ```bash
 npm install
+cp .env.example .env   # then set PAYLOAD_SECRET to a long random string
 npm run dev
 ```
 
-Open http://localhost:3000 — the first start fills the database with starter content.
-Then open http://localhost:3000/admin and create your admin account.
+Open http://localhost:3000. The first start seeds the database with starter content. Create an admin account at http://localhost:3000/admin.
 
-## Dashboard map (WordPress equivalents)
+## Project structure
 
-| Dashboard | What it controls | WordPress equivalent |
-| --- | --- | --- |
-| Content → Blog Posts | `/blog` articles (drafts + publish) | Posts |
-| Content → Portfolio | `/portfolio` case studies, homepage project strip | Custom post type |
-| Content → Services | Service cards on Home + `/services` | — |
-| Content → Tools & Plugins | Logo strip + `/toolkit` page | — |
-| Content → Testimonials | Client reviews | — |
-| Content → Media | All uploaded images (auto-converted to WebP) | Media Library |
-| Pages → Home / About / Mentorship | Every heading, paragraph, stat and price on those pages | Page editor |
-| Inbox → Messages / Subscribers | Contact-form submissions & newsletter emails | Form plugin entries |
-| Settings → Site Settings | Email, WhatsApp, socials, booking link, announcement bar, SEO | Settings → General |
-
-**Headline tip:** wrap the highlight word in `*asterisks*` → it shows in orange (or gold on dark sections). Example: `Turbocharge your *brand.*`
-
-Saving anything in the dashboard refreshes the live site automatically.
-
-## Images & fonts
-
-- Photos: `public/images` (converted from `../Images`). Replace via the dashboard upload fields (Home → Hero image, etc.).
-- Fonts: `public/fonts` (Chillax + Plus Jakarta Sans, self-hosted).
+```
+src/
+  app/(frontend)   public site
+  app/(payload)    Payload admin and API
+  app/(cvsite)     habiburrehman.cv
+  app/(hub)        private workspace pages
+  collections/     Payload collections
+  components/      shared React components
+  lib/cv.ts        CV content
+scripts/           CV PDF, OG images, hub builder
+```
 
 ## Deploy
 
-**Option A — VPS / Hostinger VPS / Railway / Render (simplest):**
+Deployed on Vercel. Production uses a Turso database (`DATABASE_URL=libsql://…` + `DATABASE_AUTH_TOKEN`) and Vercel Blob for media uploads.
 
-```bash
-npm run build
-npm start
-```
+---
 
-Keep `hur.db` and the `media/` folder on a persistent disk. Set `PAYLOAD_SECRET` to a long random value and `NEXT_PUBLIC_SERVER_URL=https://habiburrehman.tech`.
-
-**Option B — Vercel:** serverless has no persistent disk, so use
-- a [Turso](https://turso.tech) database: `DATABASE_URL=libsql://…` + `DATABASE_AUTH_TOKEN=…`
-- `@payloadcms/storage-vercel-blob` for media uploads.
-
-## Before launch — replace the samples
-
-The portfolio projects and testimonials are **sample content** so the design looks complete. Replace them with real projects and real client reviews in the dashboard. Also confirm the email address in Site Settings and add your social links.
+Built by [Habib ur Rehman](https://habiburrehman.tech) · [LinkedIn](https://linkedin.com/in/habibrrehman) · [GitHub](https://github.com/HRrehman)
