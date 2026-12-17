@@ -2572,6 +2572,293 @@
         }
       ],
       "scripts": []
+    },
+    {
+      "key": "whatsapp",
+      "name": "WhatsApp",
+      "meta": {
+        "range": "21 Dec 2026 – 16 Jan 2027",
+        "handle": "WhatsApp channel · Habib ur Rehman | Web Dev & Freelancing",
+        "rhythm": [
+          [
+            "Monday",
+            "9:00 PM",
+            "Tip + image"
+          ],
+          [
+            "Wednesday",
+            "9:00 PM",
+            "Poll"
+          ],
+          [
+            "Saturday",
+            "3:00 PM",
+            "Roman Urdu"
+          ],
+          [
+            "Weekly",
+            "Status",
+            "Share link"
+          ]
+        ],
+        "tip": "Roman Urdu, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.",
+        "carousel": "images"
+      },
+      "banner": "",
+      "posts": [
+        {
+          "n": 1,
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "9:00 PM",
+          "format": "Image",
+          "title": "Welcome",
+          "caption": "Assalam o Alaikum! 👋\n\nIs channel par main har hafte share karunga:\n✅ Clients kaise dhundein (Pakistan se international)\n✅ Pricing aur proposals jo kaam karti hain\n✅ WordPress, Next.js aur AI tools ki practical tips\n\n6 saal aur 2,000+ projects ka seekha hua, seedha aap tak.\n\nAap abhi freelancing mein kahan ho? Neeche react karein:\n👍 shuru kar raha/rahi hun · ❤️ kaam mil raha hai · 🔥 full-time freelancer",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "l1-hello",
+            "images": [
+              "/hub/instagram/l1-hello/l1-hello.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 2,
+          "week": "Week 1",
+          "day": "Wed",
+          "date": "23 Dec",
+          "time": "9:00 PM",
+          "format": "Poll",
+          "title": "Sab se bara masla",
+          "caption": "Freelancing mein aap ka sab se bara masla kya hai?",
+          "comment": "",
+          "notes": [
+            "the answers decide the next month of channel content."
+          ],
+          "docTitle": "",
+          "poll": "Clients nahi milte · Pricing samajh nahi aati · Skills kam hain · Payment / Payoneer issues",
+          "assets": {}
+        },
+        {
+          "n": 3,
+          "week": "Week 1",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "3:00 PM",
+          "format": "Image",
+          "title": "Mera 2026",
+          "caption": "2026 mere liye sab se bara saal tha 🙌\n\nMay: Pixelpk ko alvida, 6 saal baad\nJune: Independent ho gaya\nOctober: LeadsFyndr launch kiya\nDecember: Nayi website aur CV\n\nSabaq: darr ke saath bhi faisla karna parta hai.\n\nAap ka 2026 ka sab se bara moment? Reply nahi ho sakta, lekin react zaroor karein 😄",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 4,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
+          "time": "9:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system",
+          "caption": "Clients dhundne ka mera 3-step system 👇\n\n1️⃣ Find: Google Maps par apna niche + city (e.g. \"dentist Dubai\")\n2️⃣ Audit: unki website ki speed, SEO aur mobile check karein\n3️⃣ Outreach: unki ASAL problem ke saath message bhejein\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Problem dikhao, reply aata hai.\n\nYe sab main LeadsFyndr se 5 minute mein karta hun: https://leadsfyndr.com",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
+          "time": "9:00 PM",
+          "format": "Poll",
+          "title": "2027 goal",
+          "caption": "2027 mein aap ka goal kya hai?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "Pehla international client · Monthly $1,000+ · Full-time freelancing · Apni agency",
+          "assets": {}
+        },
+        {
+          "n": 6,
+          "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "3:00 PM",
+          "format": "Text",
+          "title": "Pehla client kaise mila",
+          "caption": "Mera pehla international client kaise mila? 🤔\n\nNa Fiverr, na Upwork. Ek forum par kisi ka WordPress masla free mein hal kiya. 2 din baad usne poocha: \"Can you build my full site?\"\n\nSabaq: pehle value do, pitch baad mein.\n\nAaj ek kaam karein: kisi Facebook group ya forum mein 1 sawal ka achha jawab dein. Bas.",
+          "comment": "",
+          "notes": [
+            "edit the story to match how your first client actually came. Keep it true."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        },
+        {
+          "n": 7,
+          "week": "Week 3",
+          "day": "Mon",
+          "date": "4 Jan",
+          "time": "9:00 PM",
+          "format": "Image",
+          "title": "7 AI automations",
+          "caption": "Clients ko AI automation bechna seekhein 🤖\n\n7 automations jo har small business ko chahiye:\n1. New lead ko turant reply\n2. Website chatbot\n3. Appointment reminders\n4. Review requests\n5. Inbox sorting\n6. Weekly reports\n7. 1 post → 5 social posts\n\nEk seekh lein, har client ko $200–500 extra bech sakte hain.\nDetail: https://habiburrehman.tech/blog/ai-automations-for-small-business",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 8,
+          "week": "Week 3",
+          "day": "Wed",
+          "date": "6 Jan",
+          "time": "9:00 PM",
+          "format": "Poll",
+          "title": "AI tools",
+          "caption": "Aap kaam mein kaunsa AI tool sab se zyada use karte ho?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "ChatGPT · Claude · Gemini · Abhi koi nahi",
+          "assets": {}
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
+          "day": "Sat",
+          "date": "9 Jan",
+          "time": "3:00 PM",
+          "format": "Image",
+          "title": "Pricing ki 5 ghaltiyan",
+          "caption": "Pricing ki 5 ghaltiyan jo main bhi karta tha 💸\n\n1. Ghante ke hisaab se charge karna\n2. Sab se sasta ban kar jeetna\n3. Scope likh kar na dena\n4. Advance na lena\n5. Rates kabhi na barhana\n\nInhein theek kiya to kaam kam aur kamai zyada hui.\n\n1:1 mentorship (pricing, portfolio, international clients): https://habiburrehman.tech/mentorship",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-sat",
+            "images": [
+              "/hub/linkedin/w3-sat/w3-sat-pricing-01.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-02.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-03.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-04.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-05.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-06.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-07.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 10,
+          "week": "Week 4",
+          "day": "Mon",
+          "date": "11 Jan",
+          "time": "9:00 PM",
+          "format": "Image",
+          "title": "Launch checklist",
+          "caption": "Website launch se pehle ye 4 cheezein ZAROOR check karein ✅\n\n1. WordPress mein \"Discourage search engines\" OFF hai?\n2. Har form email bhej raha hai?\n3. Mobile par speed 3 second se kam?\n4. SSL aur backup on hain?\n\nPehli wali ghalti se Google site ko dekhta hi nahi 😬\n\nPoori 40-point checklist free: https://habiburrehman.tech/toolkit",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-mon",
+            "images": [
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-01.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-02.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-03.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-04.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-05.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-06.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "9:00 PM",
+          "format": "Poll",
+          "title": "Next topic",
+          "caption": "Agle mahine channel par kis cheez par zyada content chahiye?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "Client hunting · Pricing & proposals · AI automation · Next.js / React",
+          "assets": {}
+        },
+        {
+          "n": 12,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "3:00 PM",
+          "format": "Text",
+          "title": "Ek mahina, shukriya",
+          "caption": "Is channel ka pehla mahina mukammal 🎉\n\nShukriya har us bande ka jo yahan hai. Agle mahine:\n📌 Har hafte 1 client-hunting tip\n📌 Har mahine 1 live Q&A\n📌 Free templates (proposal, pricing sheet)\n\nKisi dost ko freelancing shuru karni hai? Ye link bhej dein:\nhttps://whatsapp.com/channel/0029Vb418qNKWEKnPlLsSc2L",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        }
+      ],
+      "scripts": []
     }
   ]
 }
