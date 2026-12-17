@@ -2593,7 +2593,7 @@
           [
             "Saturday",
             "3:00 PM",
-            "Roman Urdu"
+            "Story or checklist"
           ],
           [
             "Weekly",
@@ -2601,7 +2601,7 @@
             "Share link"
           ]
         ],
-        "tip": "Roman Urdu, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.",
+        "tip": "English, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.",
         "carousel": "images"
       },
       "banner": "",
@@ -2614,7 +2614,7 @@
           "time": "9:00 PM",
           "format": "Image",
           "title": "Welcome",
-          "caption": "Assalam o Alaikum! 👋\n\nIs channel par main har hafte share karunga:\n✅ Clients kaise dhundein (Pakistan se international)\n✅ Pricing aur proposals jo kaam karti hain\n✅ WordPress, Next.js aur AI tools ki practical tips\n\n6 saal aur 2,000+ projects ka seekha hua, seedha aap tak.\n\nAap abhi freelancing mein kahan ho? Neeche react karein:\n👍 shuru kar raha/rahi hun · ❤️ kaam mil raha hai · 🔥 full-time freelancer",
+          "caption": "Hi everyone 👋 Welcome to the channel.\n\nEvery week I’ll share:\n✅ How to find better clients (from Pakistan to the world)\n✅ Pricing and proposals that actually work\n✅ Practical WordPress, Next.js and AI tips\n\n6 years and 2,000+ projects of lessons, straight to your WhatsApp.\n\nWhere are you right now? React below:\n👍 just starting · ❤️ getting work · 🔥 full-time freelancer",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2636,14 +2636,14 @@
           "date": "23 Dec",
           "time": "9:00 PM",
           "format": "Poll",
-          "title": "Sab se bara masla",
-          "caption": "Freelancing mein aap ka sab se bara masla kya hai?",
+          "title": "Biggest challenge",
+          "caption": "What’s your biggest challenge in freelancing right now?",
           "comment": "",
           "notes": [
-            "the answers decide the next month of channel content."
+            "the answers decide next month’s channel content."
           ],
           "docTitle": "",
-          "poll": "Clients nahi milte · Pricing samajh nahi aati · Skills kam hain · Payment / Payoneer issues",
+          "poll": "Finding clients · Pricing my work · Improving my skills · Getting paid (Payoneer etc.)",
           "assets": {}
         },
         {
@@ -2653,8 +2653,8 @@
           "date": "26 Dec",
           "time": "3:00 PM",
           "format": "Image",
-          "title": "Mera 2026",
-          "caption": "2026 mere liye sab se bara saal tha 🙌\n\nMay: Pixelpk ko alvida, 6 saal baad\nJune: Independent ho gaya\nOctober: LeadsFyndr launch kiya\nDecember: Nayi website aur CV\n\nSabaq: darr ke saath bhi faisla karna parta hai.\n\nAap ka 2026 ka sab se bara moment? Reply nahi ho sakta, lekin react zaroor karein 😄",
+          "title": "My 2026",
+          "caption": "2026 was my biggest year yet 🙌\n\nMay: left Pixelpk after almost 6 years\nJune: went independent\nOctober: launched LeadsFyndr\nDecember: new website and CV\n\nThe lesson: you have to decide even when you’re scared. The perfect time never comes.\n\nWhat was your biggest moment of 2026? React 🔥 if it was a big year for you too.",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2676,8 +2676,8 @@
           "date": "28 Dec",
           "time": "9:00 PM",
           "format": "Image",
-          "title": "Clients dhundne ka system",
-          "caption": "Clients dhundne ka mera 3-step system 👇\n\n1️⃣ Find: Google Maps par apna niche + city (e.g. \"dentist Dubai\")\n2️⃣ Audit: unki website ki speed, SEO aur mobile check karein\n3️⃣ Outreach: unki ASAL problem ke saath message bhejein\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Problem dikhao, reply aata hai.\n\nYe sab main LeadsFyndr se 5 minute mein karta hun: https://leadsfyndr.com",
+          "title": "My client-finding system",
+          "caption": "My 3-step system for finding clients 👇\n\n1️⃣ Find: search Google Maps for your niche + city (e.g. \"dentist Dubai\")\n2️⃣ Audit: check their website’s speed, SEO and mobile view\n3️⃣ Outreach: message them about their REAL problem\n\n\"Hi, I’m a web developer\" gets no replies. Showing their problem does.\n\nI run this whole system in 5 minutes with LeadsFyndr: https://leadsfyndr.com",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2700,11 +2700,11 @@
           "time": "9:00 PM",
           "format": "Poll",
           "title": "2027 goal",
-          "caption": "2027 mein aap ka goal kya hai?",
+          "caption": "What’s your main goal for 2027?",
           "comment": "",
           "notes": [],
           "docTitle": "",
-          "poll": "Pehla international client · Monthly $1,000+ · Full-time freelancing · Apni agency",
+          "poll": "First international client · $1,000+ a month · Go full-time freelance · Start my own agency",
           "assets": {}
         },
         {
@@ -2714,11 +2714,11 @@
           "date": "2 Jan",
           "time": "3:00 PM",
           "format": "Text",
-          "title": "Pehla client kaise mila",
-          "caption": "Mera pehla international client kaise mila? 🤔\n\nNa Fiverr, na Upwork. Ek forum par kisi ka WordPress masla free mein hal kiya. 2 din baad usne poocha: \"Can you build my full site?\"\n\nSabaq: pehle value do, pitch baad mein.\n\nAaj ek kaam karein: kisi Facebook group ya forum mein 1 sawal ka achha jawab dein. Bas.",
+          "title": "How I got my first client",
+          "caption": "How I got my first international client 🤔\n\nNot Fiverr. Not Upwork. I solved someone’s WordPress problem for free on a forum. Two days later they asked: \"Can you build my whole site?\"\n\nThe lesson: give value first, pitch later.\n\nTry it today: answer one question well in a Facebook group or forum. That’s it.",
           "comment": "",
           "notes": [
-            "edit the story to match how your first client actually came. Keep it true."
+            "this is an example story. Change it to how your first client really came, and keep it true."
           ],
           "docTitle": "",
           "poll": "",
@@ -2732,7 +2732,7 @@
           "time": "9:00 PM",
           "format": "Image",
           "title": "7 AI automations",
-          "caption": "Clients ko AI automation bechna seekhein 🤖\n\n7 automations jo har small business ko chahiye:\n1. New lead ko turant reply\n2. Website chatbot\n3. Appointment reminders\n4. Review requests\n5. Inbox sorting\n6. Weekly reports\n7. 1 post → 5 social posts\n\nEk seekh lein, har client ko $200–500 extra bech sakte hain.\nDetail: https://habiburrehman.tech/blog/ai-automations-for-small-business",
+          "caption": "Learn to sell AI automation to your clients 🤖\n\n7 automations every small business needs:\n1. Instant reply to new leads\n2. A website chatbot\n3. Appointment reminders\n4. Review requests\n5. Inbox sorting\n6. Weekly reports\n7. One post → five social posts\n\nLearn one and you can add $200–500 to every project.\nDetails: https://habiburrehman.tech/blog/ai-automations-for-small-business",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2763,11 +2763,11 @@
           "time": "9:00 PM",
           "format": "Poll",
           "title": "AI tools",
-          "caption": "Aap kaam mein kaunsa AI tool sab se zyada use karte ho?",
+          "caption": "Which AI tool do you use most for work?",
           "comment": "",
           "notes": [],
           "docTitle": "",
-          "poll": "ChatGPT · Claude · Gemini · Abhi koi nahi",
+          "poll": "ChatGPT · Claude · Gemini · None yet",
           "assets": {}
         },
         {
@@ -2777,8 +2777,8 @@
           "date": "9 Jan",
           "time": "3:00 PM",
           "format": "Image",
-          "title": "Pricing ki 5 ghaltiyan",
-          "caption": "Pricing ki 5 ghaltiyan jo main bhi karta tha 💸\n\n1. Ghante ke hisaab se charge karna\n2. Sab se sasta ban kar jeetna\n3. Scope likh kar na dena\n4. Advance na lena\n5. Rates kabhi na barhana\n\nInhein theek kiya to kaam kam aur kamai zyada hui.\n\n1:1 mentorship (pricing, portfolio, international clients): https://habiburrehman.tech/mentorship",
+          "title": "5 pricing mistakes",
+          "caption": "5 pricing mistakes I used to make 💸\n\n1. Charging by the hour\n2. Winning by being the cheapest\n3. Not writing down the scope\n4. Starting without an advance\n5. Never raising my rates\n\nFixing these meant less work and more income.\n\n1:1 mentorship on pricing, portfolio and international clients: https://habiburrehman.tech/mentorship",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2807,7 +2807,7 @@
           "time": "9:00 PM",
           "format": "Image",
           "title": "Launch checklist",
-          "caption": "Website launch se pehle ye 4 cheezein ZAROOR check karein ✅\n\n1. WordPress mein \"Discourage search engines\" OFF hai?\n2. Har form email bhej raha hai?\n3. Mobile par speed 3 second se kam?\n4. SSL aur backup on hain?\n\nPehli wali ghalti se Google site ko dekhta hi nahi 😬\n\nPoori 40-point checklist free: https://habiburrehman.tech/toolkit",
+          "caption": "Check these 4 things before any website goes live ✅\n\n1. Is \"Discourage search engines\" OFF in WordPress?\n2. Does every form actually send an email?\n3. Does it load in under 3 seconds on mobile?\n4. Are SSL and backups switched on?\n\nMiss the first one and Google never sees the site 😬\n\nFull 40-point checklist, free: https://habiburrehman.tech/toolkit",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2834,12 +2834,12 @@
           "date": "13 Jan",
           "time": "9:00 PM",
           "format": "Poll",
-          "title": "Next topic",
-          "caption": "Agle mahine channel par kis cheez par zyada content chahiye?",
+          "title": "Next month",
+          "caption": "What should this channel cover more next month?",
           "comment": "",
           "notes": [],
           "docTitle": "",
-          "poll": "Client hunting · Pricing & proposals · AI automation · Next.js / React",
+          "poll": "Finding clients · Pricing & proposals · AI automation · Next.js / React",
           "assets": {}
         },
         {
@@ -2849,8 +2849,8 @@
           "date": "16 Jan",
           "time": "3:00 PM",
           "format": "Text",
-          "title": "Ek mahina, shukriya",
-          "caption": "Is channel ka pehla mahina mukammal 🎉\n\nShukriya har us bande ka jo yahan hai. Agle mahine:\n📌 Har hafte 1 client-hunting tip\n📌 Har mahine 1 live Q&A\n📌 Free templates (proposal, pricing sheet)\n\nKisi dost ko freelancing shuru karni hai? Ye link bhej dein:\nhttps://whatsapp.com/channel/0029Vb418qNKWEKnPlLsSc2L",
+          "title": "One month in",
+          "caption": "One month of this channel 🎉\n\nThank you for being here. Coming next month:\n📌 One client-finding tip every week\n📌 One live Q&A every month\n📌 Free templates (proposal, pricing sheet)\n\nKnow someone starting freelancing? Send them this link:\nhttps://whatsapp.com/channel/0029Vb418qNKWEKnPlLsSc2L",
           "comment": "",
           "notes": [],
           "docTitle": "",
