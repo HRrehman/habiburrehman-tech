@@ -2067,6 +2067,511 @@
         }
       ],
       "scripts": []
+    },
+    {
+      "key": "tiktok",
+      "name": "TikTok",
+      "meta": {
+        "range": "21 Dec 2026 – 16 Jan 2027",
+        "handle": "tiktok.com/@habib_r_rehman",
+        "rhythm": [
+          [
+            "Monday",
+            "8:00 PM",
+            "Photo post"
+          ],
+          [
+            "Wednesday",
+            "8:00 PM",
+            "Image or video"
+          ],
+          [
+            "Thursday",
+            "8:00 PM",
+            "Video"
+          ],
+          [
+            "Saturday",
+            "2:00 PM",
+            "Roman Urdu"
+          ]
+        ],
+        "tip": "Hook in the first 2 seconds. Add a trending sound to every post, photo posts too. 3–5 hashtags, \"link in bio\". Stay 15 minutes after posting and reply to every comment.",
+        "carousel": "images"
+      },
+      "banner": "",
+      "posts": [
+        {
+          "n": 1,
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Hi, I’m Habib",
+          "caption": "Hi, I’m Habib 👋\n\nI’m a full-stack web developer from Lahore. For 6+ years I’ve built websites, online stores and web apps for businesses around the world: 2,000+ projects so far.\n\nWhat I do:\n→ Business websites on WordPress and Next.js\n→ Shopify and WooCommerce stores\n→ Custom web apps and dashboards\n→ AI automations that save hours every week\n\nOn this page I’ll share what I build, quick tips for your website, and real before/after work.\n\nIf your website isn’t bringing you clients, DM me \"WEBSITE\" and I’ll send you a free audit.\n\n#webdeveloper #wordpressdeveloper #nextjs #webdesign #smallbusiness",
+          "comment": "",
+          "notes": [
+            "pin it to the top of your profile (··· → Pin)."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "l1-hello",
+            "images": [
+              "/hub/instagram/l1-hello/l1-hello.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 2,
+          "week": "Week 1",
+          "day": "Mon",
+          "date": "21 Dec",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "After 6 years, I went independent",
+          "caption": "After 6 years, I went independent.\n\nIn May I left Pixelpk Technologies after nearly six years of leading WordPress projects for clients worldwide. Grateful for every project and every person on that team.\n\nSince June I work for myself, and the work has grown:\n→ Fast WordPress & WooCommerce sites\n→ Custom web apps with React, Next.js and Node.js\n→ AI automations for small teams\n→ 1:1 mentorship for developers\n\nI also built LeadsFyndr, my own AI lead-generation tool.\n\nHave a project in mind? DM me, or tap the link in bio.\n\n#freelancer #webdeveloper #fullstackdeveloper #wordpress #aiautomation",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-mon",
+            "images": [
+              "/hub/linkedin/w1-mon/w1-mon-independent.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 3,
+          "week": "Week 1",
+          "day": "Tue",
+          "date": "22 Dec",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "What I can build for your business",
+          "caption": "5 things I can build for your business, and what each one actually does for you 👇\n\n1. Business websites: more enquiries\n2. Online stores: fewer abandoned carts\n3. Custom web apps: no more spreadsheets\n4. AI automations: hours back every week\n5. Speed & SEO fixes: better Google rankings\n\nEvery project starts with a free 15-minute call, then a clear written quote. No surprises.\n\nSave this for when you need it, and DM me \"WEBSITE\" for a free audit of your current site.\n\n#webdevelopment #ecommerce #shopify #woocommerce #aiautomation",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "l2-what-i-build",
+            "images": [
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-01.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-02.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-03.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-04.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-05.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-06.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-07.png",
+              "/hub/instagram/l2-what-i-build/l2-what-i-build-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 4,
+          "week": "Week 1",
+          "day": "Wed",
+          "date": "23 Dec",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "WordPress or a custom web app?",
+          "caption": "WordPress or a custom web app? 🤔\n\nMost businesses pick the wrong one because nobody asked them the right questions first. I ask these 6 before every project.\n\nShort version:\n→ Mostly content? WordPress.\n→ Logins, logic and workflows? Custom app.\n→ Not sure yet? Start on WordPress, build the app later.\n\nSwipe through all 6 and save it for your next project 📌\n\n#wordpress #webapp #nextjs #smallbusiness #webdevelopment",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-wed",
+            "images": [
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-01.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-02.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-03.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-04.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-05.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-06.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-07.png",
+              "/hub/linkedin/w1-wed/w1-wed-wp-vs-app-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 1",
+          "day": "Thu",
+          "date": "24 Dec",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "31-second intro (Reel 1)",
+          "caption": "6 years. 2,000+ projects. 31 seconds 🎬\n\nThis is who I am and what I build: websites, web apps and AI automations that grow businesses.\n\nWhat should my next Reel be about? Tell me in the comments 👇\n\n#webdeveloper #reels #wordpress #nextjs #ai",
+          "comment": "",
+          "notes": [
+            "upload the MP4, pick the thumbnail image as the cover, add a trending sound at low volume under the voice."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w1-thu/w1-thu-reel1-cover.png",
+            "pdf": "",
+            "video": "/hub/linkedin/w1-thu/w1-thu-reel1.mp4"
+          }
+        },
+        {
+          "n": 6,
+          "week": "Week 1",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper #2026recap #lahore",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 7,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "Slow WooCommerce store",
+          "caption": "A slow store loses sales every single day 🐢💸\n\nWhen a WooCommerce store comes to me for speed work, I follow this order:\n\n1. Measure first\n2. Fix the server\n3. Cache (never cart & checkout)\n4. Images\n5. Delay scripts\n6. Clean the database\n\nMost stores get the biggest win from steps 2 and 4 alone.\n\nSave this for your next sale season 📌 Want me to check your store? DM \"SPEED\".\n\n#woocommerce #ecommerce #shopify #pagespeed #onlinestore",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-mon",
+            "images": [
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-01.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-02.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-03.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-04.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-05.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-06.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-07.png",
+              "/hub/linkedin/w2-mon/w2-mon-woo-speed-08.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 8,
+          "week": "Week 2",
+          "day": "Tue",
+          "date": "29 Dec",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Website = jaal, traffic = paani (Reel 3, Roman Urdu)",
+          "caption": "Website bana li… phir bhi customer nahi aa rahe? 🤔\n\nWebsite jaal hai. Traffic paani. Jaal achha ho to machli khud aati hai 🎣\n\nAap ki website kis cheez mein kamzor hai? Comment karein, free mein bataunga 👇\n\n#webdesign #pakistanibusiness #websitedesign #lahore #smallbusiness",
+          "comment": "",
+          "notes": [
+            "best one for the Pakistani audience. Reply to every comment with a short tip."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "reel3",
+            "images": [],
+            "cover": "/hub/tiktok/reel3/tiktok-reel3-cover.png",
+            "pdf": "",
+            "video": "/hub/tiktok/reel3/tiktok-reel3.mp4"
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Problems I solve (Reel 2)",
+          "caption": "Every website is a puzzle to solve 🧩\n\nSlow pages. Broken checkouts. Plugin conflicts. Manual work. Missed leads.\n\n24 problems in 30 seconds. Which one is costing your business the most right now? 👇\n\n#webdevelopment #wordpress #automation #smallbusiness #reels",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-wed",
+            "images": [],
+            "cover": "/hub/linkedin/w2-wed/w2-wed-reel2-cover.png",
+            "pdf": "",
+            "video": "/hub/linkedin/w2-wed/w2-wed-reel2.mp4"
+          }
+        },
+        {
+          "n": 10,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer #webdeveloper #buildinpublic",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-thu",
+            "images": [
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link bio mein)\n\n#freelancingpakistan #clienthunting #leadgeneration #fiverr #upwork",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 12,
+          "week": "Week 3",
+          "day": "Mon",
+          "date": "4 Jan",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity #chatgpt #n8n",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 13,
+          "week": "Week 3",
+          "day": "Wed",
+          "date": "6 Jan",
+          "time": "8:00 PM",
+          "format": "Image + opinion",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork #developers #programming",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial: link in bio.\n\n#leadgeneration #freelancer #ai #webdesign #reels",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 3",
+          "day": "Sat",
+          "date": "9 Jan",
+          "time": "2:00 PM",
+          "format": "Photo post",
+          "title": "Pricing ki 5 ghaltiyan (Roman Urdu)",
+          "caption": "Shuru ke saalon mein kaam zyada aur kamai kam thi. Wajah? Pricing.\n\n5 ghaltiyan jo main bhi karta tha:\n1. Ghante ke hisaab se charge karna\n2. Sab se sasta ban kar jeetna\n3. Scope likh kar na dena\n4. Advance na lena\n5. Rates kabhi na barhana\n\nInhein theek kiya to kaam kam aur kamai zyada hui.\n\nAap kaunsi ghalti abhi bhi kar rahe ho? 👇 Save karein 📌\n\n#freelancingpakistan #pricing #fiverr #upwork #freelancer",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-sat",
+            "images": [
+              "/hub/linkedin/w3-sat/w3-sat-pricing-01.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-02.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-03.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-04.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-05.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-06.png",
+              "/hub/linkedin/w3-sat/w3-sat-pricing-07.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Mon",
+          "date": "11 Jan",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "Launch checklist",
+          "caption": "The #1 WordPress launch mistake? Leaving “Discourage search engines” ON. Google never sees the site 😬\n\nBefore any site goes live I run a 40-point checklist. These 12 matter most:\n\n✓ Content & design\n✓ Forms & emails\n✓ Speed & SEO\n✓ Security & legal\n\nSave it for your next launch 📌 Comment \"CHECKLIST\" and I’ll DM you the full 40-point PDF.\n\n#webdesign #wordpress #websitelaunch #seo #webdeveloper",
+          "comment": "",
+          "notes": [
+            "DM the toolkit link (habiburrehman.tech/toolkit) to everyone who comments “CHECKLIST”."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-mon",
+            "images": [
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-01.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-02.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-03.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-04.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-05.png",
+              "/hub/linkedin/w4-mon/w4-mon-launch-checklist-06.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 17,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment #buildinpublic #developer",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 18,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
+          "caption": "3 signs your business has outgrown WordPress:\n\n1. Your team works in spreadsheets around your website\n2. You pay for 15 plugins that fight each other\n3. Customers ask for logins, dashboards or bookings\n\nTwo sound familiar? It’s time for a custom web app. DM me \"APP\" for a free 20-minute call.\n\n#wordpress #webapp #smallbusiness #nextjs #reels",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w4-thu/w4-thu-outgrown-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 19,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "2:00 PM",
+          "format": "Question video",
+          "title": "Question video",
+          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
+          "comment": "",
+          "notes": [
+            "TikTok has no feed polls. Record 15 seconds asking this question on camera and pin the best comment. The answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
+          "assets": {}
+        }
+      ],
+      "scripts": []
     }
   ]
 }

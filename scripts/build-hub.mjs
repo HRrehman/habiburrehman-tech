@@ -86,6 +86,22 @@ const PLATFORMS = [
       carousel: 'images',
     },
   },
+  {
+    key: 'tiktok',
+    name: 'TikTok',
+    dir: path.join(ROOT, 'Social/TikTok'),
+    shared: [
+      { key: 'instagram', dir: path.join(ROOT, 'Social/Instagram') },
+      { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
+    ],
+    meta: {
+      range: '21 Dec 2026 – 16 Jan 2027',
+      handle: 'tiktok.com/@habib_r_rehman',
+      rhythm: [['Monday', '8:00 PM', 'Photo post'], ['Wednesday', '8:00 PM', 'Image or video'], ['Thursday', '8:00 PM', 'Video'], ['Saturday', '2:00 PM', 'Roman Urdu']],
+      tip: 'Hook in the first 2 seconds. Add a trending sound to every post, photo posts too. 3–5 hashtags, "link in bio". Stay 15 minutes after posting and reply to every comment.',
+      carousel: 'images',
+    },
+  },
 ]
 
 const copy = (from, to) => {
