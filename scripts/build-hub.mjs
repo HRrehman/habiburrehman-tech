@@ -113,8 +113,8 @@ const PLATFORMS = [
     meta: {
       range: '21 Dec 2026 – 16 Jan 2027',
       handle: 'WhatsApp channel · Habib ur Rehman | Web Dev & Freelancing',
-      rhythm: [['Monday', '9:00 PM', 'Tip + image'], ['Wednesday', '9:00 PM', 'Poll'], ['Saturday', '3:00 PM', 'Roman Urdu'], ['Weekly', 'Status', 'Share link']],
-      tip: 'Roman Urdu, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.',
+      rhythm: [['Monday', '9:00 PM', 'Tip + image'], ['Wednesday', '9:00 PM', 'Poll'], ['Saturday', '3:00 PM', 'Story or checklist'], ['Weekly', 'Status', 'Share link']],
+      tip: 'English, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.',
       carousel: 'images',
     },
   },
