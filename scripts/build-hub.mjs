@@ -74,6 +74,18 @@ const PLATFORMS = [
       carousel: 'images',
     },
   },
+  {
+    key: 'github',
+    name: 'GitHub',
+    dir: path.join(ROOT, 'Social/GitHub'),
+    meta: {
+      range: '20 Dec 2026 – 16 Jan 2027',
+      handle: 'github.com/HRrehman',
+      rhythm: [['Sunday', '8:00 PM', 'Publish repo'], ['Monday', 'with post', 'Link it'], ['Any day', '15 min', 'Commit'], ['Weekly', '1x', 'Pin it']],
+      tip: 'One small useful public repo a week, tied to that week’s content. Clear README, MIT license, never commit keys or client names.',
+      carousel: 'images',
+    },
+  },
 ]
 
 const copy = (from, to) => {

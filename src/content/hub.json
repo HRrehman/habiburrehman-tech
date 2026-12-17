@@ -1969,6 +1969,104 @@
         }
       ],
       "scripts": []
+    },
+    {
+      "key": "github",
+      "name": "GitHub",
+      "meta": {
+        "range": "20 Dec 2026 – 16 Jan 2027",
+        "handle": "github.com/HRrehman",
+        "rhythm": [
+          [
+            "Sunday",
+            "8:00 PM",
+            "Publish repo"
+          ],
+          [
+            "Monday",
+            "with post",
+            "Link it"
+          ],
+          [
+            "Any day",
+            "15 min",
+            "Commit"
+          ],
+          [
+            "Weekly",
+            "1x",
+            "Pin it"
+          ]
+        ],
+        "tip": "One small useful public repo a week, tied to that week’s content. Clear README, MIT license, never commit keys or client names.",
+        "carousel": "images"
+      },
+      "banner": "",
+      "posts": [
+        {
+          "n": 1,
+          "week": "Week 1",
+          "day": "Sun",
+          "date": "20 Dec",
+          "time": "8:00 PM",
+          "format": "Repo",
+          "title": "wp-or-webapp: the decision checklist",
+          "caption": "Repo name: wp-or-webapp\nDescription: 6 questions to decide between WordPress and a custom web app, with real examples\n\nWhat goes in it:\n- README.md with the 6 questions, the decision table and 3 example projects\n- checklist.md you can copy into a client brief\n\nLinks from: LinkedIn post #2 (Wed 23 Dec), Instagram #4, X #4",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        },
+        {
+          "n": 2,
+          "week": "Week 2",
+          "day": "Sun",
+          "date": "27 Dec",
+          "time": "8:00 PM",
+          "format": "Repo",
+          "title": "woo-speed-kit: WooCommerce speed snippets",
+          "caption": "Repo name: woo-speed-kit\nDescription: Copy-paste snippets and a checklist to speed up WooCommerce stores\n\nWhat goes in it:\n- README.md with the 6-step order (measure, server, cache, images, scripts, database)\n- snippets/ with small PHP functions: disable cart fragments on non-shop pages, defer scripts, clean transients\n- before-after.md with a real PageSpeed screenshot (no client name)\n\nLinks from: LinkedIn #5 (Mon 28 Dec), Instagram #7, X #7",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        },
+        {
+          "n": 3,
+          "week": "Week 3",
+          "day": "Sun",
+          "date": "3 Jan",
+          "time": "8:00 PM",
+          "format": "Repo",
+          "title": "small-biz-automations: n8n workflows",
+          "caption": "Repo name: small-biz-automations\nDescription: 7 ready-to-import n8n workflows for small businesses: lead replies, reminders, review requests and more\n\nWhat goes in it:\n- workflows/*.json exported from n8n (remove credentials before export)\n- README.md with one line + one screenshot per workflow and setup steps\n\nLinks from: LinkedIn #9 (Mon 4 Jan), Instagram #11, X #11",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        },
+        {
+          "n": 4,
+          "week": "Week 4",
+          "day": "Sun",
+          "date": "10 Jan",
+          "time": "8:00 PM",
+          "format": "Repo",
+          "title": "website-launch-checklist",
+          "caption": "Repo name: website-launch-checklist\nDescription: The 40-point checklist I run before every website launch (WordPress and Next.js)\n\nWhat goes in it:\n- README.md with the full checklist as GitHub task lists (- [ ] item), grouped by Content, Forms, Speed & SEO, Security & legal\n- Encourage people to star it and open issues with extra checks\n\nLinks from: LinkedIn #13 (Mon 11 Jan), Instagram #15, X #15",
+          "comment": "",
+          "notes": [
+            "Claude can write each repo (README, snippets, workflows) the Saturday before. Just say “GitHub ka is hafte ka repo bana do”."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {}
+        }
+      ],
+      "scripts": []
     }
   ]
 }

@@ -37,7 +37,7 @@ type Platform = {
 }
 export type HubData = { updated: string; platforms: Platform[] }
 
-const SOON = ['TikTok', 'YouTube', 'GitHub', 'WhatsApp']
+const SOON = ['TikTok', 'YouTube', 'WhatsApp']
 const MONTHS: Record<string, number> = { Dec: 11, Jan: 0, Feb: 1, Mar: 2 }
 const dateOf = (p: Post) => {
   const [d, m] = p.date.split(' ')
@@ -130,6 +130,13 @@ function Media({ p }: { p: Post }) {
       <div className="hb-media vid todo">
         <img src={a.cover} alt={`${p.title} cover`} loading="lazy" />
         <span className="hb-flag">Video to record · see Video scripts</span>
+      </div>
+    )
+  if (!p.poll)
+    return (
+      <div className="hb-media poll">
+        <b>{p.format}</b>
+        <span>{p.title}</span>
       </div>
     )
   return (
