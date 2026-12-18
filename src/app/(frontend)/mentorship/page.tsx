@@ -19,6 +19,16 @@ export const metadata: Metadata = {
 export default async function MentorshipPage() {
   const [page, settings, testimonials] = await Promise.all([getMentorship(), getSettings(), getTestimonials()])
   const bookingUrl = settings.bookingUrl || '/contact?type=mentorship'
+  // With a Cal.com / Calendly profile link, each plan books its own event; otherwise everything goes to the form.
+  const isScheduler = /cal\.com|calendly\.com/.test(bookingUrl)
+  const eventUrl = (slug: string) => (isScheduler ? `${bookingUrl.replace(/\/$/, '')}/${slug}` : bookingUrl)
+  const planUrl = (name: string) => {
+    const n = name.toLowerCase()
+    if (n.includes('quick')) return eventUrl('quick-fix')
+    if (n.includes('deep')) return eventUrl('deep-dive')
+    if (n.includes('monthly')) return eventUrl('monthly-mentorship')
+    return bookingUrl
+  }
 
   return (
     <>
@@ -62,7 +72,7 @@ export default async function MentorshipPage() {
                     ))}
                   </ul>
                 )}
-                <ButtonLink href={bookingUrl} variant={plan.highlighted ? undefined : 'dark'}>
+                <ButtonLink href={planUrl(plan.name)} variant={plan.highlighted ? undefined : 'dark'}>
                   {plan.cta || 'Book Now'}
                 </ButtonLink>
               </div>
@@ -92,8 +102,8 @@ export default async function MentorshipPage() {
                   Bring your website, your code, your Fiverr profile or just a question. We’ll find what’s blocking you
                   and leave the call with a plan you can act on today.
                 </p>
-                <ButtonLink href={bookingUrl} variant="dark">
-                  Book a Call
+                <ButtonLink href={eventUrl('intro')} variant="dark">
+                  Book a Free Intro Call
                 </ButtonLink>
               </div>
               {page.topics.map((t, i) => (
