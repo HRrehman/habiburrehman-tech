@@ -8,6 +8,7 @@ import * as migration_20261209_180000_content_refresh_dec from './20261209_18000
 import * as migration_20261210_120000_process_headline from './20261210_120000_process_headline';
 import * as migration_20261210_142323_hero_video from './20261210_142323_hero_video';
 import * as migration_20261213_120000_about_refresh from './20261213_120000_about_refresh';
+import * as migration_20261218_120000_socials_refresh from './20261218_120000_socials_refresh';
 
 export const migrations = [
   {
@@ -59,5 +60,10 @@ export const migrations = [
     up: migration_20261213_120000_about_refresh.up,
     down: migration_20261213_120000_about_refresh.down,
     name: '20261213_120000_about_refresh',
+  },
+  {
+    up: migration_20261218_120000_socials_refresh.up,
+    down: migration_20261218_120000_socials_refresh.down,
+    name: '20261218_120000_socials_refresh',
   },
 ];

@@ -1,3 +1,4 @@
+import { SOCIALS } from './socialsRefresh'
 import path from 'path'
 import type { Payload } from 'payload'
 import { toLexical } from './lexical'
@@ -333,7 +334,7 @@ Launch day should be boring. Here’s the checklist I run on every WooCommerce s
         'WordPress developer & mentor. 2K+ fast, scalable websites delivered for 1.5K+ clients worldwide, WooCommerce, LMS, custom plugins and speed optimisation.',
       email: 'hello@habiburrehman.tech',
       location: 'Pakistan · Working worldwide',
-      socials: [{ platform: 'linkedin', url: 'https://www.linkedin.com/in/habibrrehman' }],
+      socials: SOCIALS.map((s) => ({ ...s })),
       announcementEnabled: false,
     },
   })
