@@ -8,7 +8,7 @@ export const SOCIALS = [
   { platform: 'x', url: 'https://x.com/habib_ur_rehmen' },
   { platform: 'tiktok', url: 'https://www.tiktok.com/@habiburrehman.tech' },
   { platform: 'github', url: 'https://github.com/HRrehman' },
-  { platform: 'whatsapp', url: 'https://whatsapp.com/channel/0029Vb418qNKWEKnPlLsSc2L' },
+  { platform: 'whatsapp', url: 'https://whatsapp.com/channel/0029Vb8zuRt4Y9ll40WLXI3F' },
 ] as const
 
 export async function applySocialsRefresh(payload: Payload, req?: PayloadRequest) {
