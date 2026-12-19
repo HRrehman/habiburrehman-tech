@@ -10,6 +10,7 @@ import * as migration_20261210_142323_hero_video from './20261210_142323_hero_vi
 import * as migration_20261213_120000_about_refresh from './20261213_120000_about_refresh';
 import * as migration_20261218_120000_socials_refresh from './20261218_120000_socials_refresh';
 import * as migration_20261218_130000_booking_url from './20261218_130000_booking_url';
+import * as migration_20261219_120000_intro_call_announcement from './20261219_120000_intro_call_announcement';
 
 export const migrations = [
   {
@@ -71,5 +72,10 @@ export const migrations = [
     up: migration_20261218_130000_booking_url.up,
     down: migration_20261218_130000_booking_url.down,
     name: '20261218_130000_booking_url',
+  },
+  {
+    up: migration_20261219_120000_intro_call_announcement.up,
+    down: migration_20261219_120000_intro_call_announcement.down,
+    name: '20261219_120000_intro_call_announcement',
   },
 ];
