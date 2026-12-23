@@ -212,6 +212,29 @@
         {
           "n": 8,
           "week": "Week 3",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "10:00 AM",
+          "format": "Image",
+          "title": "AI is a mirror",
+          "caption": "AI is a mirror. It gives back what you bring to it.\n\nSame tool, two people:\n\nLazy: “Write me a post about my business.”\nResult: something anyone could have posted.\n\nCurious: “My customers are busy clinic owners. They worry about missed calls. Give me 5 angles, then tell me which one is weakest and why.”\nResult: something worth reading.\n\nThe tool didn’t change. The question did.\n\n3 habits that make AI far more useful:\n\n1. Give context first: who it’s for, what you’ve tried, what good looks like\n2. Ask it to argue with you: “What am I missing?”\n3. Never take the first answer. The third one is usually where it gets good\n\nWhich habit do you already use? And what’s your best prompt trick? 👇\n\n#AI #Productivity #AITools #FutureOfWork #SmallBusiness",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "ai-mirror",
+            "images": [
+              "/hub/linkedin/ai-mirror/ai-mirror.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
           "day": "Wed",
           "date": "6 Jan",
           "time": "10:00 AM",
@@ -233,7 +256,7 @@
           }
         },
         {
-          "n": 9,
+          "n": 10,
           "week": "Week 3",
           "day": "Thu",
           "date": "7 Jan",
@@ -254,7 +277,7 @@
           }
         },
         {
-          "n": 10,
+          "n": 11,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -283,7 +306,7 @@
           }
         },
         {
-          "n": 11,
+          "n": 12,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
@@ -314,7 +337,7 @@
           }
         },
         {
-          "n": 12,
+          "n": 13,
           "week": "Week 4",
           "day": "Wed",
           "date": "13 Jan",
@@ -337,7 +360,7 @@
           }
         },
         {
-          "n": 13,
+          "n": 14,
           "week": "Week 4",
           "day": "Thu",
           "date": "14 Jan",
@@ -358,7 +381,7 @@
           }
         },
         {
-          "n": 14,
+          "n": 15,
           "week": "Week 4",
           "day": "Sat",
           "date": "16 Jan",
@@ -375,7 +398,7 @@
           "assets": {}
         },
         {
-          "n": 15,
+          "n": 16,
           "week": "Week 5",
           "day": "Mon",
           "date": "18 Jan",
@@ -405,7 +428,7 @@
           }
         },
         {
-          "n": 16,
+          "n": 17,
           "week": "Week 5",
           "day": "Wed",
           "date": "20 Jan",
@@ -428,7 +451,7 @@
       ],
       "scripts": [
         {
-          "title": "Reel A · “Watch me audit a website in 60 seconds” (post #13)",
+          "title": "Reel A · “Watch me audit a website in 60 seconds” (post #14)",
           "meta": "Type: screen recording + your voice (or face-cam corner). Length: 45–55 s.",
           "head": [
             "Time",
@@ -475,7 +498,7 @@
           "tips": "Tips: record at 1080p, zoom into the cursor area in editing, blur any real business names and phone numbers."
         },
         {
-          "title": "Reel B · “3 signs you’ve outgrown WordPress” (post #16)",
+          "title": "Reel B · “3 signs you’ve outgrown WordPress” (post #17)",
           "meta": "Type: talking head + kinetic text (like Reel 3). Length: ~35 s.",
           "head": [
             "Time",
@@ -794,6 +817,29 @@
         {
           "n": 10,
           "week": "Week 3",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "AI is a mirror",
+          "caption": "AI is a mirror. It gives back what you bring to it.\n\nSame tool, two people:\n\nLazy: “Write me a post about my business.”\nResult: something anyone could have posted.\n\nCurious: “My customers are busy clinic owners. They worry about missed calls. Give me 5 angles, then tell me which one is weakest and why.”\nResult: something worth reading.\n\nThe tool didn’t change. The question did.\n\n3 habits that make AI far more useful:\n\n1. Give context first: who it’s for, what you’ve tried, what good looks like\n2. Ask it to argue with you: “What am I missing?”\n3. Never take the first answer. The third one is usually where it gets good\n\nTry one of these on your next prompt, then tell me what changed 👇\n\nSave this for later 📌\n\n#ai #aitools #chatgpt #productivity #prompts #smallbusinesstips #staycurious",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "ai-mirror",
+            "images": [
+              "/hub/linkedin/ai-mirror/ai-mirror.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
           "day": "Wed",
           "date": "6 Jan",
           "time": "8:00 PM",
@@ -815,7 +861,7 @@
           }
         },
         {
-          "n": 11,
+          "n": 12,
           "week": "Week 3",
           "day": "Thu",
           "date": "7 Jan",
@@ -836,7 +882,7 @@
           }
         },
         {
-          "n": 12,
+          "n": 13,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -865,7 +911,7 @@
           }
         },
         {
-          "n": 13,
+          "n": 14,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
@@ -896,7 +942,7 @@
           }
         },
         {
-          "n": 14,
+          "n": 15,
           "week": "Week 4",
           "day": "Wed",
           "date": "13 Jan",
@@ -919,7 +965,7 @@
           }
         },
         {
-          "n": 15,
+          "n": 16,
           "week": "Week 4",
           "day": "Thu",
           "date": "14 Jan",
@@ -940,7 +986,7 @@
           }
         },
         {
-          "n": 16,
+          "n": 17,
           "week": "Week 4",
           "day": "Sat",
           "date": "16 Jan",
@@ -957,7 +1003,7 @@
           "assets": {}
         },
         {
-          "n": 17,
+          "n": 18,
           "week": "Week 5",
           "day": "Mon",
           "date": "18 Jan",
@@ -987,7 +1033,7 @@
           }
         },
         {
-          "n": 18,
+          "n": 19,
           "week": "Week 5",
           "day": "Wed",
           "date": "20 Jan",
@@ -1276,6 +1322,29 @@
         {
           "n": 10,
           "week": "Week 3",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "7:30 PM",
+          "format": "Image",
+          "title": "AI is a mirror",
+          "caption": "AI is a mirror. It gives back what you bring to it.\n\nSame tool, two people:\n\nLazy: “Write me a post about my business.”\nResult: something anyone could have posted.\n\nCurious: “My customers are busy clinic owners. They worry about missed calls. Give me 5 angles, then tell me which one is weakest and why.”\nResult: something worth reading.\n\nThe tool didn’t change. The question did.\n\n3 habits that make AI far more useful:\n\n1. Give context first: who it’s for, what you’ve tried, what good looks like\n2. Ask it to argue with you: “What am I missing?”\n3. Never take the first answer. The third one is usually where it gets good\n\nTry one of these on your next prompt, then tell me what changed 👇\n\n#ai #aitools #productivity",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "ai-mirror",
+            "images": [
+              "/hub/linkedin/ai-mirror/ai-mirror.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
           "day": "Wed",
           "date": "6 Jan",
           "time": "7:30 PM",
@@ -1297,7 +1366,7 @@
           }
         },
         {
-          "n": 11,
+          "n": 12,
           "week": "Week 3",
           "day": "Thu",
           "date": "7 Jan",
@@ -1318,7 +1387,7 @@
           }
         },
         {
-          "n": 12,
+          "n": 13,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -1347,7 +1416,7 @@
           }
         },
         {
-          "n": 13,
+          "n": 14,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
@@ -1378,7 +1447,7 @@
           }
         },
         {
-          "n": 14,
+          "n": 15,
           "week": "Week 4",
           "day": "Wed",
           "date": "13 Jan",
@@ -1401,7 +1470,7 @@
           }
         },
         {
-          "n": 15,
+          "n": 16,
           "week": "Week 4",
           "day": "Thu",
           "date": "14 Jan",
@@ -1422,7 +1491,7 @@
           }
         },
         {
-          "n": 16,
+          "n": 17,
           "week": "Week 4",
           "day": "Sat",
           "date": "16 Jan",
@@ -1439,7 +1508,7 @@
           "assets": {}
         },
         {
-          "n": 17,
+          "n": 18,
           "week": "Week 5",
           "day": "Mon",
           "date": "18 Jan",
@@ -1469,7 +1538,7 @@
           }
         },
         {
-          "n": 18,
+          "n": 19,
           "week": "Week 5",
           "day": "Wed",
           "date": "20 Jan",
@@ -1756,6 +1825,29 @@
         {
           "n": 10,
           "week": "Week 3",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "AI is a mirror",
+          "caption": "AI is a mirror.\n\nLazy question, lazy answer.\nCurious question, superpower.\n\n3 habits that help:\n→ give context first\n→ ask “what am I missing?”\n→ never take the first answer\n\nWhat’s your best prompt trick?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "ai-mirror",
+            "images": [
+              "/hub/linkedin/ai-mirror/ai-mirror.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
           "day": "Wed",
           "date": "6 Jan",
           "time": "7:00 PM",
@@ -1777,7 +1869,7 @@
           }
         },
         {
-          "n": 11,
+          "n": 12,
           "week": "Week 3",
           "day": "Thu",
           "date": "7 Jan",
@@ -1798,7 +1890,7 @@
           }
         },
         {
-          "n": 12,
+          "n": 13,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -1827,7 +1919,7 @@
           }
         },
         {
-          "n": 13,
+          "n": 14,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
@@ -1858,7 +1950,7 @@
           }
         },
         {
-          "n": 14,
+          "n": 15,
           "week": "Week 4",
           "day": "Wed",
           "date": "13 Jan",
@@ -1881,7 +1973,7 @@
           }
         },
         {
-          "n": 15,
+          "n": 16,
           "week": "Week 4",
           "day": "Thu",
           "date": "14 Jan",
@@ -1902,7 +1994,7 @@
           }
         },
         {
-          "n": 16,
+          "n": 17,
           "week": "Week 4",
           "day": "Sat",
           "date": "16 Jan",
@@ -1919,7 +2011,7 @@
           "assets": {}
         },
         {
-          "n": 17,
+          "n": 18,
           "week": "Week 5",
           "day": "Mon",
           "date": "18 Jan",
@@ -1947,7 +2039,7 @@
           }
         },
         {
-          "n": 18,
+          "n": 19,
           "week": "Week 5",
           "day": "Wed",
           "date": "20 Jan",
@@ -2357,6 +2449,29 @@
         {
           "n": 11,
           "week": "Week 3",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "AI is a mirror",
+          "caption": "AI is a mirror. It gives back what you bring to it.\n\nSame tool, two people:\n\nLazy: “Write me a post about my business.”\nResult: something anyone could have posted.\n\nCurious: “My customers are busy clinic owners. They worry about missed calls. Give me 5 angles, then tell me which one is weakest and why.”\nResult: something worth reading.\n\nThe tool didn’t change. The question did.\n\n3 habits that make AI far more useful:\n\n1. Give context first: who it’s for, what you’ve tried, what good looks like\n2. Ask it to argue with you: “What am I missing?”\n3. Never take the first answer. The third one is usually where it gets good\n\nTry one of these on your next prompt, then tell me what changed 👇\n\n#ai #aitools #chatgpt #productivity #prompts",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "ai-mirror",
+            "images": [
+              "/hub/linkedin/ai-mirror/ai-mirror.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 12,
+          "week": "Week 3",
           "day": "Wed",
           "date": "6 Jan",
           "time": "8:00 PM",
@@ -2378,7 +2493,7 @@
           }
         },
         {
-          "n": 12,
+          "n": 13,
           "week": "Week 3",
           "day": "Thu",
           "date": "7 Jan",
@@ -2399,7 +2514,7 @@
           }
         },
         {
-          "n": 13,
+          "n": 14,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -2428,7 +2543,7 @@
           }
         },
         {
-          "n": 14,
+          "n": 15,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
@@ -2459,7 +2574,7 @@
           }
         },
         {
-          "n": 15,
+          "n": 16,
           "week": "Week 4",
           "day": "Wed",
           "date": "13 Jan",
@@ -2482,7 +2597,7 @@
           }
         },
         {
-          "n": 16,
+          "n": 17,
           "week": "Week 4",
           "day": "Thu",
           "date": "14 Jan",
@@ -2503,7 +2618,7 @@
           }
         },
         {
-          "n": 17,
+          "n": 18,
           "week": "Week 4",
           "day": "Sat",
           "date": "16 Jan",
@@ -2520,7 +2635,7 @@
           "assets": {}
         },
         {
-          "n": 18,
+          "n": 19,
           "week": "Week 5",
           "day": "Mon",
           "date": "18 Jan",
@@ -2550,7 +2665,7 @@
           }
         },
         {
-          "n": 19,
+          "n": 20,
           "week": "Week 5",
           "day": "Wed",
           "date": "20 Jan",
