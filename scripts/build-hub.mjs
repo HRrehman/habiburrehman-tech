@@ -12,7 +12,7 @@ const PLATFORMS = [
     name: 'LinkedIn',
     dir: path.join(ROOT, 'Social/LinkedIn'),
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'linkedin.com/in/habibrrehman',
       rhythm: [
         ['Monday', '6:30 PM', 'Carousel'],
@@ -30,7 +30,7 @@ const PLATFORMS = [
     dir: path.join(ROOT, 'Social/Instagram'),
     shared: [{ key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') }],
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: '@habiburrehman.tech',
       rhythm: [
         ['Monday', '8:00 PM', 'Carousel'],
@@ -51,7 +51,7 @@ const PLATFORMS = [
       { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
     ],
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'facebook.com/habiburrehman.tech',
       rhythm: [['Monday', '7:30 PM', 'Multi-photo'], ['Wednesday', '7:30 PM', 'Image or Reel'], ['Thursday', '7:30 PM', 'Reel'], ['Saturday', '1:30 PM', 'Roman Urdu']],
       tip: 'Post as the Page. Link in the first comment. Carousels = one post with all slide images in order. 2–3 hashtags.',
@@ -67,7 +67,7 @@ const PLATFORMS = [
       { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
     ],
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'x.com/habib_ur_rehmen',
       rhythm: [['Monday', '7:00 PM', 'Thread'], ['Wednesday', '7:00 PM', 'Post + image'], ['Thursday', '7:00 PM', 'Video'], ['Saturday', '1:00 PM', 'Roman Urdu']],
       tip: 'Every --- line in a caption starts a new post in the thread. Links go in a reply to your own post. Reply to 10 founders or devs a day.',
@@ -79,7 +79,7 @@ const PLATFORMS = [
     name: 'GitHub',
     dir: path.join(ROOT, 'Social/GitHub'),
     meta: {
-      range: '20 Dec 2026 – 16 Jan 2027',
+      range: '27 Dec 2026 – 20 Jan 2027',
       handle: 'github.com/HRrehman',
       rhythm: [['Sunday', '8:00 PM', 'Publish repo'], ['Monday', 'with post', 'Link it'], ['Any day', '15 min', 'Commit'], ['Weekly', '1x', 'Pin it']],
       tip: 'One small useful public repo a week, tied to that week’s content. Clear README, MIT license, never commit keys or client names.',
@@ -95,7 +95,7 @@ const PLATFORMS = [
       { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
     ],
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'tiktok.com/@habiburrehman.tech',
       rhythm: [['Monday', '8:00 PM', 'Photo post'], ['Wednesday', '8:00 PM', 'Image or video'], ['Thursday', '8:00 PM', 'Video'], ['Saturday', '2:00 PM', 'Roman Urdu']],
       tip: 'Hook in the first 2 seconds. Add a trending sound to every post, photo posts too. 3–5 hashtags, "link in bio". Stay 15 minutes after posting and reply to every comment.',
@@ -111,7 +111,7 @@ const PLATFORMS = [
       { key: 'linkedin', dir: path.join(ROOT, 'Social/LinkedIn') },
     ],
     meta: {
-      range: '21 Dec 2026 – 16 Jan 2027',
+      range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'WhatsApp channel · Habib ur Rehman | Web Dev & Freelancing',
       rhythm: [['Monday', '9:00 PM', 'Tip + image'], ['Wednesday', '9:00 PM', 'Poll'], ['Saturday', '3:00 PM', 'Story or checklist'], ['Weekly', 'Status', 'Share link']],
       tip: 'English, 4–8 lines, one idea per update. Links work here. For carousel posts send only the first slide. One poll every week.',

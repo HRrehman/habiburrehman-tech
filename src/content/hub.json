@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "platforms": [
     {
       "key": "linkedin",
       "name": "LinkedIn",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "linkedin.com/in/habibrrehman",
         "rhythm": [
           [
@@ -37,8 +37,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "6:30 PM",
           "format": "Image",
           "title": "“I went independent”",
@@ -62,8 +62,31 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida kaha, lagbhag 6 saal ke baad\n2. June: Independent ho gaya, apne clients aur apna kaam\n3. October: LeadsFyndr launch kiya, mera apna AI SaaS\n4. December: Nayi website aur CV, khud design aur develop ki\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? Comment mein batayein 👇\n\n#Freelancing #FreelancersPakistan #WebDevelopment #2026Recap",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 3,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
           "time": "6:30 PM",
           "format": "Carousel",
           "title": "WordPress or a custom web app?",
@@ -90,10 +113,10 @@
           }
         },
         {
-          "n": 3,
-          "week": "Week 1",
-          "day": "Thu",
-          "date": "24 Dec",
+          "n": 4,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
           "time": "6:30 PM",
           "format": "Video",
           "title": "31-second intro (Reel 1)",
@@ -111,22 +134,22 @@
           }
         },
         {
-          "n": 4,
-          "week": "Week 1",
-          "day": "Sat",
-          "date": "26 Dec",
-          "time": "1:00 PM",
+          "n": 5,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "6:30 PM",
           "format": "Image",
-          "title": "Mera 2026 (Roman Urdu)",
-          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida kaha, lagbhag 6 saal ke baad\n2. June: Independent ho gaya, apne clients aur apna kaam\n3. October: LeadsFyndr launch kiya, mera apna AI SaaS\n4. December: Nayi website aur CV, khud design aur develop ki\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? Comment mein batayein 👇\n\n#Freelancing #FreelancersPakistan #WebDevelopment #2026Recap",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\nWhat I build, what breaks and what I learn. No polished highlight reel.\n\n2. Fewer, better projects\nSaying no to work that isn’t a fit, so I can give a full yes to the right clients.\n\n3. Teaching what I learn\nFree toolkits, honest posts and 1:1 mentorship.\n\nWhat’s one thing you’re changing in 2027?\n\nHappy New Year in advance 🎉\n\n#NewYear2027 #Goals #Freelancing #WebDevelopment",
           "comment": "",
           "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "w1-sat",
+            "dir": "w2-thu",
             "images": [
-              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
             ],
             "cover": "",
             "pdf": "",
@@ -134,10 +157,33 @@
           }
         },
         {
-          "n": 5,
+          "n": 6,
           "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein check\n3. Outreach: unki asal problem ke saath personal message\n\nGeneric \"Hi, I'm a web developer\" messages ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇\n\n#Freelancing #ClientHunting #FreelancersPakistan #LeadGeneration",
+          "comment": "Yeh system main LeadsFyndr se chalata hun, free trial: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 7,
+          "week": "Week 3",
           "day": "Mon",
-          "date": "28 Dec",
+          "date": "4 Jan",
           "time": "6:30 PM",
           "format": "Carousel",
           "title": "Slow WooCommerce store",
@@ -164,10 +210,33 @@
           }
         },
         {
-          "n": 6,
-          "week": "Week 2",
+          "n": 8,
+          "week": "Week 3",
           "day": "Wed",
-          "date": "30 Dec",
+          "date": "6 Jan",
+          "time": "6:30 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site (build in public)",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore.\n\nHere’s why, and the stack I chose:\n\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel for hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n→ My CV on its own domain: habiburrehman.cv\n\nThe lesson isn’t “WordPress is bad”. It’s “pick the tool that fits the job”. For a client blog, I still choose WordPress.\n\nDevelopers: what’s your stack for your own portfolio? 👇\n\n#NextJS #PayloadCMS #WebDevelopment #BuildInPublic",
+          "comment": "See it live: habiburrehman.tech",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
           "time": "6:30 PM",
           "format": "Video",
           "title": "Problems I solve (Reel 2)",
@@ -185,128 +254,7 @@
           }
         },
         {
-          "n": 7,
-          "week": "Week 2",
-          "day": "Thu",
-          "date": "31 Dec",
-          "time": "6:30 PM",
-          "format": "Image",
-          "title": "3 things for 2027",
-          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\nWhat I build, what breaks and what I learn. No polished highlight reel.\n\n2. Fewer, better projects\nSaying no to work that isn’t a fit, so I can give a full yes to the right clients.\n\n3. Teaching what I learn\nFree toolkits, honest posts and 1:1 mentorship.\n\nWhat’s one thing you’re changing in 2027?\n\nHappy New Year in advance 🎉\n\n#NewYear2027 #Goals #Freelancing #WebDevelopment",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-thu",
-            "images": [
-              "/hub/linkedin/w2-thu/w2-thu-2027.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 8,
-          "week": "Week 2",
-          "day": "Sat",
-          "date": "2 Jan",
-          "time": "1:00 PM",
-          "format": "Image",
-          "title": "Clients dhundne ka system (Roman Urdu)",
-          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein check\n3. Outreach: unki asal problem ke saath personal message\n\nGeneric \"Hi, I'm a web developer\" messages ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇\n\n#Freelancing #ClientHunting #FreelancersPakistan #LeadGeneration",
-          "comment": "Yeh system main LeadsFyndr se chalata hun, free trial: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-sat",
-            "images": [
-              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 9,
-          "week": "Week 3",
-          "day": "Mon",
-          "date": "4 Jan",
-          "time": "6:30 PM",
-          "format": "Carousel",
-          "title": "7 AI automations",
-          "caption": "You don’t need a big budget to use AI in your business. You need one boring task you hate doing.\n\nHere are 7 automations I set up for small businesses. Each one saves hours every week:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#AIAutomation #SmallBusiness #Productivity #n8n #AI",
-          "comment": "How each one works, with tools: habiburrehman.tech/blog/ai-automations-for-small-business",
-          "notes": [],
-          "docTitle": "7 AI automations for small businesses",
-          "poll": "",
-          "assets": {
-            "dir": "w3-mon",
-            "images": [
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
-            ],
-            "cover": "",
-            "pdf": "/hub/linkedin/w3-mon/w3-mon-ai-automations.pdf",
-            "video": ""
-          }
-        },
-        {
           "n": 10,
-          "week": "Week 3",
-          "day": "Wed",
-          "date": "6 Jan",
-          "time": "6:30 PM",
-          "format": "Image + opinion",
-          "title": "“AI didn’t replace me”",
-          "caption": "AI didn’t replace me. It changed what I sell.\n\nTwo years ago clients paid me for hours of code. Today a lot of that code takes minutes with AI.\n\nSo what are clients actually paying for now?\n\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being accountable when something breaks at 2 AM\n\nThe developers who struggle won’t be the ones AI replaces. They’ll be the ones who only ever sold typing.\n\nAgree or disagree? I want to hear both sides 👇\n\n#AI #WebDevelopment #FutureOfWork #Developers",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-wed",
-            "images": [
-              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 11,
-          "week": "Week 3",
-          "day": "Thu",
-          "date": "7 Jan",
-          "time": "6:30 PM",
-          "format": "Video",
-          "title": "Website audit in 60 seconds (NEW, record it)",
-          "caption": "Watch me audit a website in 60 seconds.\n\nFind a business → AI checks speed, SEO and mobile → a personal outreach message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇\n\n#LeadGeneration #Freelancing #AI #WebDesign",
-          "comment": "Try it free: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 12,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -335,10 +283,102 @@
           }
         },
         {
-          "n": 13,
+          "n": 11,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
+          "time": "6:30 PM",
+          "format": "Carousel",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI in your business. You need one boring task you hate doing.\n\nHere are 7 automations I set up for small businesses. Each one saves hours every week:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#AIAutomation #SmallBusiness #Productivity #n8n #AI",
+          "comment": "How each one works, with tools: habiburrehman.tech/blog/ai-automations-for-small-business",
+          "notes": [],
+          "docTitle": "7 AI automations for small businesses",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "/hub/linkedin/w3-mon/w3-mon-ai-automations.pdf",
+            "video": ""
+          }
+        },
+        {
+          "n": 12,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "6:30 PM",
+          "format": "Image + opinion",
+          "title": "“AI didn’t replace me”",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nTwo years ago clients paid me for hours of code. Today a lot of that code takes minutes with AI.\n\nSo what are clients actually paying for now?\n\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being accountable when something breaks at 2 AM\n\nThe developers who struggle won’t be the ones AI replaces. They’ll be the ones who only ever sold typing.\n\nAgree or disagree? I want to hear both sides 👇\n\n#AI #WebDevelopment #FutureOfWork #Developers",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 13,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "6:30 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a website in 60 seconds.\n\nFind a business → AI checks speed, SEO and mobile → a personal outreach message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇\n\n#LeadGeneration #Freelancing #AI #WebDesign",
+          "comment": "Try it free: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "1:00 PM",
+          "format": "Poll",
+          "title": "Poll (no image)",
+          "caption": "Developers aur freelancers se sawal 👇\n\n2027 mein aap sab se zyada kya seekhna chahte ho?",
+          "comment": "",
+          "notes": [
+            "the answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "assets": {}
+        },
+        {
+          "n": 15,
+          "week": "Week 5",
+          "day": "Mon",
+          "date": "18 Jan",
           "time": "6:30 PM",
           "format": "Carousel",
           "title": "Launch checklist",
@@ -365,33 +405,10 @@
           }
         },
         {
-          "n": 14,
-          "week": "Week 4",
+          "n": 16,
+          "week": "Week 5",
           "day": "Wed",
-          "date": "13 Jan",
-          "time": "6:30 PM",
-          "format": "Image",
-          "title": "How I rebuilt my site (build in public)",
-          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore.\n\nHere’s why, and the stack I chose:\n\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel for hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n→ My CV on its own domain: habiburrehman.cv\n\nThe lesson isn’t “WordPress is bad”. It’s “pick the tool that fits the job”. For a client blog, I still choose WordPress.\n\nDevelopers: what’s your stack for your own portfolio? 👇\n\n#NextJS #PayloadCMS #WebDevelopment #BuildInPublic",
-          "comment": "See it live: habiburrehman.tech",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w4-wed",
-            "images": [
-              "/hub/linkedin/w4-wed/w4-wed-stack.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 15,
-          "week": "Week 4",
-          "day": "Thu",
-          "date": "14 Jan",
+          "date": "20 Jan",
           "time": "6:30 PM",
           "format": "Video",
           "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
@@ -407,28 +424,11 @@
             "pdf": "",
             "video": ""
           }
-        },
-        {
-          "n": 16,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "1:00 PM",
-          "format": "Poll",
-          "title": "Poll (no image)",
-          "caption": "Developers aur freelancers se sawal 👇\n\n2027 mein aap sab se zyada kya seekhna chahte ho?",
-          "comment": "",
-          "notes": [
-            "the answers tell us what to post in February."
-          ],
-          "docTitle": "",
-          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
-          "assets": {}
         }
       ],
       "scripts": [
         {
-          "title": "Reel A · “Watch me audit a website in 60 seconds” (post #11)",
+          "title": "Reel A · “Watch me audit a website in 60 seconds” (post #13)",
           "meta": "Type: screen recording + your voice (or face-cam corner). Length: 45–55 s.",
           "head": [
             "Time",
@@ -475,7 +475,7 @@
           "tips": "Tips: record at 1080p, zoom into the cursor area in editing, blur any real business names and phone numbers."
         },
         {
-          "title": "Reel B · “3 signs you’ve outgrown WordPress” (post #15)",
+          "title": "Reel B · “3 signs you’ve outgrown WordPress” (post #16)",
           "meta": "Type: talking head + kinetic text (like Reel 3). Length: ~35 s.",
           "head": [
             "Time",
@@ -532,7 +532,7 @@
       "key": "instagram",
       "name": "Instagram",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "@habiburrehman.tech",
         "rhythm": [
           [
@@ -564,8 +564,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "1:00 PM",
           "format": "Image",
           "title": "Hi, I’m Habib",
@@ -589,8 +589,8 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "8:00 PM",
           "format": "Image",
           "title": "After 6 years, I went independent",
@@ -612,8 +612,8 @@
         {
           "n": 3,
           "week": "Week 1",
-          "day": "Tue",
-          "date": "22 Dec",
+          "day": "Fri",
+          "date": "25 Dec",
           "time": "8:00 PM",
           "format": "Carousel",
           "title": "What I can build for your business",
@@ -642,8 +642,31 @@
         {
           "n": 4,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper #2026recap #lahore #freelancer",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
           "time": "8:00 PM",
           "format": "Carousel",
           "title": "WordPress or a custom web app?",
@@ -670,10 +693,10 @@
           }
         },
         {
-          "n": 5,
-          "week": "Week 1",
-          "day": "Thu",
-          "date": "24 Dec",
+          "n": 6,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
           "time": "8:00 PM",
           "format": "Video",
           "title": "31-second intro (Reel 1)",
@@ -693,22 +716,22 @@
           }
         },
         {
-          "n": 6,
-          "week": "Week 1",
-          "day": "Sat",
-          "date": "26 Dec",
-          "time": "2:00 PM",
+          "n": 7,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "8:00 PM",
           "format": "Image",
-          "title": "Mera 2026 (Roman Urdu)",
-          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper #2026recap #lahore #freelancer",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer #webdeveloper #buildinpublic",
           "comment": "",
           "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "w1-sat",
+            "dir": "w2-thu",
             "images": [
-              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
             ],
             "cover": "",
             "pdf": "",
@@ -716,10 +739,33 @@
           }
         },
         {
-          "n": 7,
+          "n": 8,
           "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link bio mein)\n\n#freelancingpakistan #clienthunting #leadgeneration #fiverr #upwork #pakistanifreelancer",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
           "day": "Mon",
-          "date": "28 Dec",
+          "date": "4 Jan",
           "time": "8:00 PM",
           "format": "Carousel",
           "title": "Slow WooCommerce store",
@@ -746,10 +792,33 @@
           }
         },
         {
-          "n": 8,
-          "week": "Week 2",
+          "n": 10,
+          "week": "Week 3",
           "day": "Wed",
-          "date": "30 Dec",
+          "date": "6 Jan",
+          "time": "8:00 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment #buildinpublic #developer #vercel",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
           "time": "8:00 PM",
           "format": "Video",
           "title": "Problems I solve (Reel 2)",
@@ -767,128 +836,7 @@
           }
         },
         {
-          "n": 9,
-          "week": "Week 2",
-          "day": "Thu",
-          "date": "31 Dec",
-          "time": "8:00 PM",
-          "format": "Image",
-          "title": "3 things for 2027",
-          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer #webdeveloper #buildinpublic",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-thu",
-            "images": [
-              "/hub/linkedin/w2-thu/w2-thu-2027.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 10,
-          "week": "Week 2",
-          "day": "Sat",
-          "date": "2 Jan",
-          "time": "2:00 PM",
-          "format": "Image",
-          "title": "Clients dhundne ka system (Roman Urdu)",
-          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link bio mein)\n\n#freelancingpakistan #clienthunting #leadgeneration #fiverr #upwork #pakistanifreelancer",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-sat",
-            "images": [
-              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 11,
-          "week": "Week 3",
-          "day": "Mon",
-          "date": "4 Jan",
-          "time": "8:00 PM",
-          "format": "Carousel",
-          "title": "7 AI automations",
-          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity #chatgpt #n8n #businesstips #ai",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-mon",
-            "images": [
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
           "n": 12,
-          "week": "Week 3",
-          "day": "Wed",
-          "date": "6 Jan",
-          "time": "8:00 PM",
-          "format": "Image + opinion",
-          "title": "AI didn’t replace me",
-          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork #developers #programming #chatgpt",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-wed",
-            "images": [
-              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 13,
-          "week": "Week 3",
-          "day": "Thu",
-          "date": "7 Jan",
-          "time": "8:00 PM",
-          "format": "Video",
-          "title": "Website audit in 60 seconds (NEW, record it)",
-          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial: link in bio.\n\n#leadgeneration #freelancer #ai #webdesign #reels #saas",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 14,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -917,10 +865,102 @@
           }
         },
         {
-          "n": 15,
+          "n": 13,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
+          "time": "8:00 PM",
+          "format": "Carousel",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity #chatgpt #n8n #businesstips #ai",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "8:00 PM",
+          "format": "Image + opinion",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork #developers #programming #chatgpt",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial: link in bio.\n\n#leadgeneration #freelancer #ai #webdesign #reels #saas",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "2:00 PM",
+          "format": "Story poll",
+          "title": "Story poll",
+          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
+          "comment": "",
+          "notes": [
+            "Instagram feed has no polls, so post this as a Story with the Poll sticker (it takes up to 4 options). The answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
+          "assets": {}
+        },
+        {
+          "n": 17,
+          "week": "Week 5",
+          "day": "Mon",
+          "date": "18 Jan",
           "time": "8:00 PM",
           "format": "Carousel",
           "title": "Launch checklist",
@@ -947,33 +987,10 @@
           }
         },
         {
-          "n": 16,
-          "week": "Week 4",
+          "n": 18,
+          "week": "Week 5",
           "day": "Wed",
-          "date": "13 Jan",
-          "time": "8:00 PM",
-          "format": "Image",
-          "title": "How I rebuilt my site",
-          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment #buildinpublic #developer #vercel",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w4-wed",
-            "images": [
-              "/hub/linkedin/w4-wed/w4-wed-stack.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 17,
-          "week": "Week 4",
-          "day": "Thu",
-          "date": "14 Jan",
+          "date": "20 Jan",
           "time": "8:00 PM",
           "format": "Video",
           "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
@@ -989,23 +1006,6 @@
             "pdf": "",
             "video": ""
           }
-        },
-        {
-          "n": 18,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "2:00 PM",
-          "format": "Story poll",
-          "title": "Story poll",
-          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
-          "comment": "",
-          "notes": [
-            "Instagram feed has no polls, so post this as a Story with the Poll sticker (it takes up to 4 options). The answers tell us what to post in February."
-          ],
-          "docTitle": "",
-          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
-          "assets": {}
         }
       ],
       "scripts": []
@@ -1014,7 +1014,7 @@
       "key": "facebook",
       "name": "Facebook",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "facebook.com/habiburrehman.tech",
         "rhythm": [
           [
@@ -1046,8 +1046,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "1:00 PM",
           "format": "Image",
           "title": "Hi, I’m Habib",
@@ -1071,8 +1071,8 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "7:30 PM",
           "format": "Image",
           "title": "After 6 years, I went independent",
@@ -1094,8 +1094,8 @@
         {
           "n": 3,
           "week": "Week 1",
-          "day": "Tue",
-          "date": "22 Dec",
+          "day": "Fri",
+          "date": "25 Dec",
           "time": "7:30 PM",
           "format": "Carousel",
           "title": "What I can build for your business",
@@ -1124,8 +1124,31 @@
         {
           "n": 4,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "1:30 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
           "time": "7:30 PM",
           "format": "Carousel",
           "title": "WordPress or a custom web app?",
@@ -1152,10 +1175,10 @@
           }
         },
         {
-          "n": 5,
-          "week": "Week 1",
-          "day": "Thu",
-          "date": "24 Dec",
+          "n": 6,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
           "time": "7:30 PM",
           "format": "Video",
           "title": "31-second intro (Reel 1)",
@@ -1175,22 +1198,22 @@
           }
         },
         {
-          "n": 6,
-          "week": "Week 1",
-          "day": "Sat",
-          "date": "26 Dec",
-          "time": "1:30 PM",
+          "n": 7,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "7:30 PM",
           "format": "Image",
-          "title": "Mera 2026 (Roman Urdu)",
-          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer",
           "comment": "",
           "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "w1-sat",
+            "dir": "w2-thu",
             "images": [
-              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
             ],
             "cover": "",
             "pdf": "",
@@ -1198,10 +1221,33 @@
           }
         },
         {
-          "n": 7,
+          "n": 8,
           "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "1:30 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link comment mein)\n\n#freelancingpakistan #clienthunting #leadgeneration",
+          "comment": "Yeh system main LeadsFyndr se chalata hun, free trial: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
           "day": "Mon",
-          "date": "28 Dec",
+          "date": "4 Jan",
           "time": "7:30 PM",
           "format": "Carousel",
           "title": "Slow WooCommerce store",
@@ -1228,10 +1274,33 @@
           }
         },
         {
-          "n": 8,
-          "week": "Week 2",
+          "n": 10,
+          "week": "Week 3",
           "day": "Wed",
-          "date": "30 Dec",
+          "date": "6 Jan",
+          "time": "7:30 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment",
+          "comment": "See it live: habiburrehman.tech",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
           "time": "7:30 PM",
           "format": "Video",
           "title": "Problems I solve (Reel 2)",
@@ -1249,128 +1318,7 @@
           }
         },
         {
-          "n": 9,
-          "week": "Week 2",
-          "day": "Thu",
-          "date": "31 Dec",
-          "time": "7:30 PM",
-          "format": "Image",
-          "title": "3 things for 2027",
-          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-thu",
-            "images": [
-              "/hub/linkedin/w2-thu/w2-thu-2027.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 10,
-          "week": "Week 2",
-          "day": "Sat",
-          "date": "2 Jan",
-          "time": "1:30 PM",
-          "format": "Image",
-          "title": "Clients dhundne ka system (Roman Urdu)",
-          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link comment mein)\n\n#freelancingpakistan #clienthunting #leadgeneration",
-          "comment": "Yeh system main LeadsFyndr se chalata hun, free trial: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-sat",
-            "images": [
-              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 11,
-          "week": "Week 3",
-          "day": "Mon",
-          "date": "4 Jan",
-          "time": "7:30 PM",
-          "format": "Carousel",
-          "title": "7 AI automations",
-          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity",
-          "comment": "How each one works, with tools: habiburrehman.tech/blog/ai-automations-for-small-business",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-mon",
-            "images": [
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
           "n": 12,
-          "week": "Week 3",
-          "day": "Wed",
-          "date": "6 Jan",
-          "time": "7:30 PM",
-          "format": "Image + opinion",
-          "title": "AI didn’t replace me",
-          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-wed",
-            "images": [
-              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 13,
-          "week": "Week 3",
-          "day": "Thu",
-          "date": "7 Jan",
-          "time": "7:30 PM",
-          "format": "Video",
-          "title": "Website audit in 60 seconds (NEW, record it)",
-          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial link in the first comment.\n\n#leadgeneration #freelancer #ai",
-          "comment": "Try it free: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 14,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -1399,10 +1347,102 @@
           }
         },
         {
-          "n": 15,
+          "n": 13,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
+          "time": "7:30 PM",
+          "format": "Carousel",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity",
+          "comment": "How each one works, with tools: habiburrehman.tech/blog/ai-automations-for-small-business",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "7:30 PM",
+          "format": "Image + opinion",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "7:30 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial link in the first comment.\n\n#leadgeneration #freelancer #ai",
+          "comment": "Try it free: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "1:30 PM",
+          "format": "Poll",
+          "title": "Poll",
+          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
+          "comment": "",
+          "notes": [
+            "Facebook Pages can post polls from the app (Create post → Poll). If it is not there, post it as a question and let people answer in comments."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "assets": {}
+        },
+        {
+          "n": 17,
+          "week": "Week 5",
+          "day": "Mon",
+          "date": "18 Jan",
           "time": "7:30 PM",
           "format": "Carousel",
           "title": "Launch checklist",
@@ -1429,33 +1469,10 @@
           }
         },
         {
-          "n": 16,
-          "week": "Week 4",
+          "n": 18,
+          "week": "Week 5",
           "day": "Wed",
-          "date": "13 Jan",
-          "time": "7:30 PM",
-          "format": "Image",
-          "title": "How I rebuilt my site",
-          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment",
-          "comment": "See it live: habiburrehman.tech",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w4-wed",
-            "images": [
-              "/hub/linkedin/w4-wed/w4-wed-stack.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 17,
-          "week": "Week 4",
-          "day": "Thu",
-          "date": "14 Jan",
+          "date": "20 Jan",
           "time": "7:30 PM",
           "format": "Video",
           "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
@@ -1471,23 +1488,6 @@
             "pdf": "",
             "video": ""
           }
-        },
-        {
-          "n": 18,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "1:30 PM",
-          "format": "Poll",
-          "title": "Poll",
-          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
-          "comment": "",
-          "notes": [
-            "Facebook Pages can post polls from the app (Create post → Poll). If it is not there, post it as a question and let people answer in comments."
-          ],
-          "docTitle": "",
-          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
-          "assets": {}
         }
       ],
       "scripts": []
@@ -1496,7 +1496,7 @@
       "key": "x",
       "name": "X",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "x.com/habib_ur_rehmen",
         "rhythm": [
           [
@@ -1528,8 +1528,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "1:00 PM",
           "format": "Image",
           "title": "Hi, I’m Habib",
@@ -1553,8 +1553,8 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "7:00 PM",
           "format": "Image",
           "title": "After 6 years, I went independent",
@@ -1576,8 +1576,8 @@
         {
           "n": 3,
           "week": "Week 1",
-          "day": "Tue",
-          "date": "22 Dec",
+          "day": "Fri",
+          "date": "25 Dec",
           "time": "7:00 PM",
           "format": "Thread",
           "title": "What I can build for your business",
@@ -1606,8 +1606,31 @@
         {
           "n": 4,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha:\n\nMay: Pixelpk ko alvida\nJune: Independent\nOctober: LeadsFyndr launch\nDecember: Nayi website + CV\n\nSabaq: darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
           "time": "7:00 PM",
           "format": "Thread",
           "title": "WordPress or a custom web app?",
@@ -1634,10 +1657,10 @@
           }
         },
         {
-          "n": 5,
-          "week": "Week 1",
-          "day": "Thu",
-          "date": "24 Dec",
+          "n": 6,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
           "time": "7:00 PM",
           "format": "Video",
           "title": "31-second intro (Reel 1)",
@@ -1655,22 +1678,22 @@
           }
         },
         {
-          "n": 6,
-          "week": "Week 1",
-          "day": "Sat",
-          "date": "26 Dec",
-          "time": "1:00 PM",
+          "n": 7,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "7:00 PM",
           "format": "Image",
-          "title": "Mera 2026 (Roman Urdu)",
-          "caption": "2026 mere liye sab se bara saal tha:\n\nMay: Pixelpk ko alvida\nJune: Independent\nOctober: LeadsFyndr launch\nDecember: Nayi website + CV\n\nSabaq: darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment?",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s yours?",
           "comment": "",
           "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "w1-sat",
+            "dir": "w2-thu",
             "images": [
-              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
             ],
             "cover": "",
             "pdf": "",
@@ -1678,10 +1701,33 @@
           }
         },
         {
-          "n": 7,
+          "n": 8,
           "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "1:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka asal masla kaam nahi, client dhundna hai.\n\nMera 3-step system:\n1. Find: Google Maps se niche + city\n2. Audit: speed, SEO, mobile 60 second mein\n3. Outreach: unki asal problem ke saath message\n\n\"Hi, I'm a web developer\" ka reply nahi aata.",
+          "comment": "Yeh system LeadsFyndr se chalta hai: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
           "day": "Mon",
-          "date": "28 Dec",
+          "date": "4 Jan",
           "time": "7:00 PM",
           "format": "Thread",
           "title": "Slow WooCommerce store",
@@ -1708,10 +1754,33 @@
           }
         },
         {
-          "n": 8,
-          "week": "Week 2",
+          "n": 10,
+          "week": "Week 3",
           "day": "Wed",
-          "date": "30 Dec",
+          "date": "6 Jan",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress.\n\nNext.js 16 + Payload CMS + Turso + Vercel.\n\nNot because WordPress is bad. Because it wasn’t the right tool for this job.\n\nDevs: what’s your portfolio stack?",
+          "comment": "Live: habiburrehman.tech",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
           "time": "7:00 PM",
           "format": "Video",
           "title": "Problems I solve (Reel 2)",
@@ -1729,128 +1798,7 @@
           }
         },
         {
-          "n": 9,
-          "week": "Week 2",
-          "day": "Thu",
-          "date": "31 Dec",
-          "time": "7:00 PM",
-          "format": "Image",
-          "title": "3 things for 2027",
-          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s yours?",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-thu",
-            "images": [
-              "/hub/linkedin/w2-thu/w2-thu-2027.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 10,
-          "week": "Week 2",
-          "day": "Sat",
-          "date": "2 Jan",
-          "time": "1:00 PM",
-          "format": "Image",
-          "title": "Clients dhundne ka system (Roman Urdu)",
-          "caption": "Freelancers ka asal masla kaam nahi, client dhundna hai.\n\nMera 3-step system:\n1. Find: Google Maps se niche + city\n2. Audit: speed, SEO, mobile 60 second mein\n3. Outreach: unki asal problem ke saath message\n\n\"Hi, I'm a web developer\" ka reply nahi aata.",
-          "comment": "Yeh system LeadsFyndr se chalta hai: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-sat",
-            "images": [
-              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 11,
-          "week": "Week 3",
-          "day": "Mon",
-          "date": "4 Jan",
-          "time": "7:00 PM",
-          "format": "Thread",
-          "title": "7 AI automations",
-          "caption": "You don’t need a big budget to use AI. You need one boring task you hate.\n\n7 automations I set up for small businesses 🧵\n---\n1. Instant reply to every new lead, 24/7\n---\n2. A chatbot trained on your own website and FAQs\n---\n3. Appointment reminders by WhatsApp and email\n---\n4. Automatic review requests after each job\n---\n5. Inbox triage: sort, tag, draft replies\n---\n6. A weekly report written for you\n---\n7. One blog post → 5 social posts\n\nStart with one. Measure hours saved. Add the next.",
-          "comment": "How each one works: habiburrehman.tech/blog/ai-automations-for-small-business",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-mon",
-            "images": [
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
           "n": 12,
-          "week": "Week 3",
-          "day": "Wed",
-          "date": "6 Jan",
-          "time": "7:00 PM",
-          "format": "Image",
-          "title": "AI didn’t replace me",
-          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients don’t pay for typing anymore. They pay for:\n→ knowing what to build\n→ catching the 20% AI gets wrong\n→ being there when it breaks at 2 AM\n\nAgree?",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-wed",
-            "images": [
-              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 13,
-          "week": "Week 3",
-          "day": "Thu",
-          "date": "7 Jan",
-          "time": "7:00 PM",
-          "format": "Video",
-          "title": "Website audit in 60 seconds (NEW, record it)",
-          "caption": "Watch me audit a real business website in 60 seconds ⏱️\n\nThis is how I find clients now.",
-          "comment": "Try it free: leadsfyndr.com",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 14,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -1879,10 +1827,102 @@
           }
         },
         {
-          "n": 15,
+          "n": 13,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
+          "time": "7:00 PM",
+          "format": "Thread",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate.\n\n7 automations I set up for small businesses 🧵\n---\n1. Instant reply to every new lead, 24/7\n---\n2. A chatbot trained on your own website and FAQs\n---\n3. Appointment reminders by WhatsApp and email\n---\n4. Automatic review requests after each job\n---\n5. Inbox triage: sort, tag, draft replies\n---\n6. A weekly report written for you\n---\n7. One blog post → 5 social posts\n\nStart with one. Measure hours saved. Add the next.",
+          "comment": "How each one works: habiburrehman.tech/blog/ai-automations-for-small-business",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 14,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "7:00 PM",
+          "format": "Image",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients don’t pay for typing anymore. They pay for:\n→ knowing what to build\n→ catching the 20% AI gets wrong\n→ being there when it breaks at 2 AM\n\nAgree?",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "7:00 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a real business website in 60 seconds ⏱️\n\nThis is how I find clients now.",
+          "comment": "Try it free: leadsfyndr.com",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "1:00 PM",
+          "format": "Poll",
+          "title": "Poll",
+          "caption": "Developers, 2027 mein sab se zyada kya seekhna hai?",
+          "comment": "",
+          "notes": [
+            "X has native polls (the chart icon in the composer). The answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "assets": {}
+        },
+        {
+          "n": 17,
+          "week": "Week 5",
+          "day": "Mon",
+          "date": "18 Jan",
           "time": "7:00 PM",
           "format": "Thread",
           "title": "Launch checklist",
@@ -1907,33 +1947,10 @@
           }
         },
         {
-          "n": 16,
-          "week": "Week 4",
+          "n": 18,
+          "week": "Week 5",
           "day": "Wed",
-          "date": "13 Jan",
-          "time": "7:00 PM",
-          "format": "Image",
-          "title": "How I rebuilt my site",
-          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress.\n\nNext.js 16 + Payload CMS + Turso + Vercel.\n\nNot because WordPress is bad. Because it wasn’t the right tool for this job.\n\nDevs: what’s your portfolio stack?",
-          "comment": "Live: habiburrehman.tech",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w4-wed",
-            "images": [
-              "/hub/linkedin/w4-wed/w4-wed-stack.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 17,
-          "week": "Week 4",
-          "day": "Thu",
-          "date": "14 Jan",
+          "date": "20 Jan",
           "time": "7:00 PM",
           "format": "Video",
           "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
@@ -1949,23 +1966,6 @@
             "pdf": "",
             "video": ""
           }
-        },
-        {
-          "n": 18,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "1:00 PM",
-          "format": "Poll",
-          "title": "Poll",
-          "caption": "Developers, 2027 mein sab se zyada kya seekhna hai?",
-          "comment": "",
-          "notes": [
-            "X has native polls (the chart icon in the composer). The answers tell us what to post in February."
-          ],
-          "docTitle": "",
-          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
-          "assets": {}
         }
       ],
       "scripts": []
@@ -1974,7 +1974,7 @@
       "key": "github",
       "name": "GitHub",
       "meta": {
-        "range": "20 Dec 2026 – 16 Jan 2027",
+        "range": "27 Dec 2026 – 20 Jan 2027",
         "handle": "github.com/HRrehman",
         "rhythm": [
           [
@@ -2007,11 +2007,11 @@
           "n": 1,
           "week": "Week 1",
           "day": "Sun",
-          "date": "20 Dec",
+          "date": "27 Dec",
           "time": "8:00 PM",
           "format": "Repo",
           "title": "wp-or-webapp: the decision checklist",
-          "caption": "Repo name: wp-or-webapp\nDescription: 6 questions to decide between WordPress and a custom web app, with real examples\n\nWhat goes in it:\n- README.md with the 6 questions, the decision table and 3 example projects\n- checklist.md you can copy into a client brief\n\nLinks from: LinkedIn post #2 (Wed 23 Dec), Instagram #4, X #4",
+          "caption": "Repo name: wp-or-webapp\nDescription: 6 questions to decide between WordPress and a custom web app, with real examples\n\nWhat goes in it:\n- README.md with the 6 questions, the decision table and 3 example projects\n- checklist.md you can copy into a client brief\n\nLinks from: LinkedIn #3 (Mon 28 Dec), Instagram #5, X #5",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2022,11 +2022,11 @@
           "n": 2,
           "week": "Week 2",
           "day": "Sun",
-          "date": "27 Dec",
+          "date": "3 Jan",
           "time": "8:00 PM",
           "format": "Repo",
           "title": "woo-speed-kit: WooCommerce speed snippets",
-          "caption": "Repo name: woo-speed-kit\nDescription: Copy-paste snippets and a checklist to speed up WooCommerce stores\n\nWhat goes in it:\n- README.md with the 6-step order (measure, server, cache, images, scripts, database)\n- snippets/ with small PHP functions: disable cart fragments on non-shop pages, defer scripts, clean transients\n- before-after.md with a real PageSpeed screenshot (no client name)\n\nLinks from: LinkedIn #5 (Mon 28 Dec), Instagram #7, X #7",
+          "caption": "Repo name: woo-speed-kit\nDescription: Copy-paste snippets and a checklist to speed up WooCommerce stores\n\nWhat goes in it:\n- README.md with the 6-step order (measure, server, cache, images, scripts, database)\n- snippets/ with small PHP functions: disable cart fragments on non-shop pages, defer scripts, clean transients\n- before-after.md with a real PageSpeed screenshot (no client name)\n\nLinks from: LinkedIn #7 (Mon 4 Jan), Instagram #9, X #9",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2037,11 +2037,11 @@
           "n": 3,
           "week": "Week 3",
           "day": "Sun",
-          "date": "3 Jan",
+          "date": "10 Jan",
           "time": "8:00 PM",
           "format": "Repo",
           "title": "small-biz-automations: n8n workflows",
-          "caption": "Repo name: small-biz-automations\nDescription: 7 ready-to-import n8n workflows for small businesses: lead replies, reminders, review requests and more\n\nWhat goes in it:\n- workflows/*.json exported from n8n (remove credentials before export)\n- README.md with one line + one screenshot per workflow and setup steps\n\nLinks from: LinkedIn #9 (Mon 4 Jan), Instagram #11, X #11",
+          "caption": "Repo name: small-biz-automations\nDescription: 7 ready-to-import n8n workflows for small businesses: lead replies, reminders, review requests and more\n\nWhat goes in it:\n- workflows/*.json exported from n8n (remove credentials before export)\n- README.md with one line + one screenshot per workflow and setup steps\n\nLinks from: LinkedIn #11 (Mon 11 Jan), Instagram #13, X #13",
           "comment": "",
           "notes": [],
           "docTitle": "",
@@ -2052,11 +2052,11 @@
           "n": 4,
           "week": "Week 4",
           "day": "Sun",
-          "date": "10 Jan",
+          "date": "17 Jan",
           "time": "8:00 PM",
           "format": "Repo",
           "title": "website-launch-checklist",
-          "caption": "Repo name: website-launch-checklist\nDescription: The 40-point checklist I run before every website launch (WordPress and Next.js)\n\nWhat goes in it:\n- README.md with the full checklist as GitHub task lists (- [ ] item), grouped by Content, Forms, Speed & SEO, Security & legal\n- Encourage people to star it and open issues with extra checks\n\nLinks from: LinkedIn #13 (Mon 11 Jan), Instagram #15, X #15",
+          "caption": "Repo name: website-launch-checklist\nDescription: The 40-point checklist I run before every website launch (WordPress and Next.js)\n\nWhat goes in it:\n- README.md with the full checklist as GitHub task lists (- [ ] item), grouped by Content, Forms, Speed & SEO, Security & legal\n- Encourage people to star it and open issues with extra checks\n\nLinks from: LinkedIn #15 (Mon 18 Jan), Instagram #17, X #17",
           "comment": "",
           "notes": [
             "Claude can write each repo (README, snippets, workflows) the Saturday before. Just say “GitHub ka is hafte ka repo bana do”."
@@ -2072,7 +2072,7 @@
       "key": "tiktok",
       "name": "TikTok",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "tiktok.com/@habiburrehman.tech",
         "rhythm": [
           [
@@ -2104,8 +2104,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "1:00 PM",
           "format": "Image",
           "title": "Hi, I’m Habib",
@@ -2129,8 +2129,8 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "8:00 PM",
           "format": "Image",
           "title": "After 6 years, I went independent",
@@ -2152,8 +2152,8 @@
         {
           "n": 3,
           "week": "Week 1",
-          "day": "Tue",
-          "date": "22 Dec",
+          "day": "Fri",
+          "date": "25 Dec",
           "time": "8:00 PM",
           "format": "Photo post",
           "title": "What I can build for your business",
@@ -2182,8 +2182,31 @@
         {
           "n": 4,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Sat",
+          "date": "26 Dec",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Mera 2026 (Roman Urdu)",
+          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper #2026recap #lahore",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w1-sat",
+            "images": [
+              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Mon",
+          "date": "28 Dec",
           "time": "8:00 PM",
           "format": "Photo post",
           "title": "WordPress or a custom web app?",
@@ -2210,10 +2233,33 @@
           }
         },
         {
-          "n": 5,
-          "week": "Week 1",
-          "day": "Thu",
-          "date": "24 Dec",
+          "n": 6,
+          "week": "Week 2",
+          "day": "Tue",
+          "date": "29 Dec",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Website = jaal, traffic = paani (Reel 3, Roman Urdu)",
+          "caption": "Website bana li… phir bhi customer nahi aa rahe? 🤔\n\nWebsite jaal hai. Traffic paani. Jaal achha ho to machli khud aati hai 🎣\n\nAap ki website kis cheez mein kamzor hai? Comment karein, free mein bataunga 👇\n\n#webdesign #pakistanibusiness #websitedesign #lahore #smallbusiness",
+          "comment": "",
+          "notes": [
+            "best one for the Pakistani audience. Reply to every comment with a short tip."
+          ],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "reel3",
+            "images": [],
+            "cover": "/hub/tiktok/reel3/tiktok-reel3-cover.png",
+            "pdf": "",
+            "video": "/hub/tiktok/reel3/tiktok-reel3.mp4"
+          }
+        },
+        {
+          "n": 7,
+          "week": "Week 2",
+          "day": "Wed",
+          "date": "30 Dec",
           "time": "8:00 PM",
           "format": "Video",
           "title": "31-second intro (Reel 1)",
@@ -2233,22 +2279,22 @@
           }
         },
         {
-          "n": 6,
-          "week": "Week 1",
-          "day": "Sat",
-          "date": "26 Dec",
-          "time": "2:00 PM",
+          "n": 8,
+          "week": "Week 2",
+          "day": "Thu",
+          "date": "31 Dec",
+          "time": "8:00 PM",
           "format": "Image",
-          "title": "Mera 2026 (Roman Urdu)",
-          "caption": "2026 mere liye sab se bara saal tha. 5 moments jo sab kuch badal gaye:\n\n1. May: Pixelpk ko alvida, lagbhag 6 saal baad\n2. June: Independent, apne clients aur apna kaam\n3. October: LeadsFyndr launch, mera apna AI SaaS\n4. December: Nayi website aur CV, khud banayi\n5. 2027: Building in public, har hafte yahin\n\nSab se bara sabaq? Darr ke saath bhi faisla karna parta hai. Perfect waqt kabhi nahi aata.\n\nAap ka 2026 ka sab se bara moment kya tha? 👇\n\n#freelancingpakistan #pakistanideveloper #webdeveloper #2026recap #lahore",
+          "title": "3 things for 2027",
+          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer #webdeveloper #buildinpublic",
           "comment": "",
           "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "w1-sat",
+            "dir": "w2-thu",
             "images": [
-              "/hub/linkedin/w1-sat/w1-sat-2026-recap.png"
+              "/hub/linkedin/w2-thu/w2-thu-2027.png"
             ],
             "cover": "",
             "pdf": "",
@@ -2256,10 +2302,33 @@
           }
         },
         {
-          "n": 7,
+          "n": 9,
           "week": "Week 2",
+          "day": "Sat",
+          "date": "2 Jan",
+          "time": "2:00 PM",
+          "format": "Image",
+          "title": "Clients dhundne ka system (Roman Urdu)",
+          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link bio mein)\n\n#freelancingpakistan #clienthunting #leadgeneration #fiverr #upwork",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w2-sat",
+            "images": [
+              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 10,
+          "week": "Week 3",
           "day": "Mon",
-          "date": "28 Dec",
+          "date": "4 Jan",
           "time": "8:00 PM",
           "format": "Photo post",
           "title": "Slow WooCommerce store",
@@ -2286,33 +2355,33 @@
           }
         },
         {
-          "n": 8,
-          "week": "Week 2",
-          "day": "Tue",
-          "date": "29 Dec",
+          "n": 11,
+          "week": "Week 3",
+          "day": "Wed",
+          "date": "6 Jan",
           "time": "8:00 PM",
-          "format": "Video",
-          "title": "Website = jaal, traffic = paani (Reel 3, Roman Urdu)",
-          "caption": "Website bana li… phir bhi customer nahi aa rahe? 🤔\n\nWebsite jaal hai. Traffic paani. Jaal achha ho to machli khud aati hai 🎣\n\nAap ki website kis cheez mein kamzor hai? Comment karein, free mein bataunga 👇\n\n#webdesign #pakistanibusiness #websitedesign #lahore #smallbusiness",
+          "format": "Image",
+          "title": "How I rebuilt my site",
+          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment #buildinpublic #developer",
           "comment": "",
-          "notes": [
-            "best one for the Pakistani audience. Reply to every comment with a short tip."
-          ],
+          "notes": [],
           "docTitle": "",
           "poll": "",
           "assets": {
-            "dir": "reel3",
-            "images": [],
-            "cover": "/hub/tiktok/reel3/tiktok-reel3-cover.png",
+            "dir": "w4-wed",
+            "images": [
+              "/hub/linkedin/w4-wed/w4-wed-stack.png"
+            ],
+            "cover": "",
             "pdf": "",
-            "video": "/hub/tiktok/reel3/tiktok-reel3.mp4"
+            "video": ""
           }
         },
         {
-          "n": 9,
-          "week": "Week 2",
-          "day": "Wed",
-          "date": "30 Dec",
+          "n": 12,
+          "week": "Week 3",
+          "day": "Thu",
+          "date": "7 Jan",
           "time": "8:00 PM",
           "format": "Video",
           "title": "Problems I solve (Reel 2)",
@@ -2330,128 +2399,7 @@
           }
         },
         {
-          "n": 10,
-          "week": "Week 2",
-          "day": "Thu",
-          "date": "31 Dec",
-          "time": "8:00 PM",
-          "format": "Image",
-          "title": "3 things for 2027",
-          "caption": "3 things I’m doing differently in 2027:\n\n1. Building in public, every week\n2. Fewer, better projects\n3. Teaching what I learn\n\nWhat’s one thing you’re changing in 2027? 👇\n\nHappy New Year in advance 🎉\n\n#newyear2027 #goals #freelancer #webdeveloper #buildinpublic",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-thu",
-            "images": [
-              "/hub/linkedin/w2-thu/w2-thu-2027.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 11,
-          "week": "Week 2",
-          "day": "Sat",
-          "date": "2 Jan",
-          "time": "2:00 PM",
-          "format": "Image",
-          "title": "Clients dhundne ka system (Roman Urdu)",
-          "caption": "Freelancers ka sab se bara masla kaam nahi, client dhundna hai.\n\nMain roz 3–4 ghante sirf research mein lagata tha. Phir yeh 3-step system banaya:\n\n1. Find: Google Maps se apne niche aur city ke businesses\n2. Audit: har website ki speed, SEO aur mobile 60 second mein\n3. Outreach: unki asal problem ke saath personal message\n\n\"Hi, I'm a web developer\" ka reply nahi aata. Asal problem dikhao, reply aata hai.\n\nAap clients kahan se dhundte ho? 👇 (Yeh system LeadsFyndr se chalta hai, link bio mein)\n\n#freelancingpakistan #clienthunting #leadgeneration #fiverr #upwork",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w2-sat",
-            "images": [
-              "/hub/linkedin/w2-sat/w2-sat-client-system.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 12,
-          "week": "Week 3",
-          "day": "Mon",
-          "date": "4 Jan",
-          "time": "8:00 PM",
-          "format": "Photo post",
-          "title": "7 AI automations",
-          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity #chatgpt #n8n",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-mon",
-            "images": [
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
-              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
           "n": 13,
-          "week": "Week 3",
-          "day": "Wed",
-          "date": "6 Jan",
-          "time": "8:00 PM",
-          "format": "Image + opinion",
-          "title": "AI didn’t replace me",
-          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork #developers #programming",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-wed",
-            "images": [
-              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 14,
-          "week": "Week 3",
-          "day": "Thu",
-          "date": "7 Jan",
-          "time": "8:00 PM",
-          "format": "Video",
-          "title": "Website audit in 60 seconds (NEW, record it)",
-          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial: link in bio.\n\n#leadgeneration #freelancer #ai #webdesign #reels",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w3-thu",
-            "images": [],
-            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 15,
           "week": "Week 3",
           "day": "Sat",
           "date": "9 Jan",
@@ -2480,10 +2428,102 @@
           }
         },
         {
-          "n": 16,
+          "n": 14,
           "week": "Week 4",
           "day": "Mon",
           "date": "11 Jan",
+          "time": "8:00 PM",
+          "format": "Photo post",
+          "title": "7 AI automations",
+          "caption": "You don’t need a big budget to use AI. You need one boring task you hate doing 🤖\n\n7 automations I set up for small businesses:\n\n1. Instant lead replies\n2. A chatbot trained on your content\n3. Appointment reminders\n4. Review requests\n5. Inbox triage\n6. Weekly reports, written for you\n7. Content repurposing\n\nStart with one. Measure the hours saved. Then add the next.\n\nWhich one would save you the most time? 👇\n\n#aiautomation #smallbusiness #productivity #chatgpt #n8n",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-mon",
+            "images": [
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-01.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-02.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-03.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-04.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-05.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-06.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-07.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-08.png",
+              "/hub/linkedin/w3-mon/w3-mon-ai-automations-09.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 15,
+          "week": "Week 4",
+          "day": "Wed",
+          "date": "13 Jan",
+          "time": "8:00 PM",
+          "format": "Image + opinion",
+          "title": "AI didn’t replace me",
+          "caption": "AI didn’t replace me. It changed what I sell.\n\nClients used to pay for hours of code. Now a lot of that code takes minutes.\n\nSo what are they paying for?\n→ Knowing what to build (and what not to)\n→ Catching the 20% the AI gets wrong\n→ Making it fast, secure and maintainable\n→ Being there when it breaks at 2 AM\n\nAgree or disagree? 👇\n\n#ai #webdevelopment #futureofwork #developers #programming",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-wed",
+            "images": [
+              "/hub/linkedin/w3-wed/w3-wed-ai-quote.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 16,
+          "week": "Week 4",
+          "day": "Thu",
+          "date": "14 Jan",
+          "time": "8:00 PM",
+          "format": "Video",
+          "title": "Website audit in 60 seconds (NEW, record it)",
+          "caption": "Watch me audit a website in 60 seconds ⏱️\n\nFind a business → AI checks speed, SEO and mobile → a personal message, ready to send.\n\nThis is how I find clients now. Would you use this? 👇 Free trial: link in bio.\n\n#leadgeneration #freelancer #ai #webdesign #reels",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "assets": {
+            "dir": "w3-thu",
+            "images": [],
+            "cover": "/hub/linkedin/w3-thu/w3-thu-audit-cover.png",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 17,
+          "week": "Week 4",
+          "day": "Sat",
+          "date": "16 Jan",
+          "time": "2:00 PM",
+          "format": "Question video",
+          "title": "Question video",
+          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
+          "comment": "",
+          "notes": [
+            "TikTok has no feed polls. Record 15 seconds asking this question on camera and pin the best comment. The answers tell us what to post in February."
+          ],
+          "docTitle": "",
+          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
+          "assets": {}
+        },
+        {
+          "n": 18,
+          "week": "Week 5",
+          "day": "Mon",
+          "date": "18 Jan",
           "time": "8:00 PM",
           "format": "Photo post",
           "title": "Launch checklist",
@@ -2510,33 +2550,10 @@
           }
         },
         {
-          "n": 17,
-          "week": "Week 4",
+          "n": 19,
+          "week": "Week 5",
           "day": "Wed",
-          "date": "13 Jan",
-          "time": "8:00 PM",
-          "format": "Image",
-          "title": "How I rebuilt my site",
-          "caption": "I build WordPress sites for a living. My own site isn’t on WordPress anymore 👀\n\nThe stack:\n→ Next.js 16 for speed\n→ Payload CMS so I can still edit everything\n→ Turso + Vercel, hosting that costs almost nothing\n→ A custom dashboard instead of 20 plugins\n\nLesson: pick the tool that fits the job. For a client blog, I still choose WordPress.\n\nDevs, what’s your portfolio stack? 👇\n\n#nextjs #payloadcms #webdevelopment #buildinpublic #developer",
-          "comment": "",
-          "notes": [],
-          "docTitle": "",
-          "poll": "",
-          "assets": {
-            "dir": "w4-wed",
-            "images": [
-              "/hub/linkedin/w4-wed/w4-wed-stack.png"
-            ],
-            "cover": "",
-            "pdf": "",
-            "video": ""
-          }
-        },
-        {
-          "n": 18,
-          "week": "Week 4",
-          "day": "Thu",
-          "date": "14 Jan",
+          "date": "20 Jan",
           "time": "8:00 PM",
           "format": "Video",
           "title": "3 signs you’ve outgrown WordPress (NEW, record it)",
@@ -2552,23 +2569,6 @@
             "pdf": "",
             "video": ""
           }
-        },
-        {
-          "n": 19,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "2:00 PM",
-          "format": "Question video",
-          "title": "Question video",
-          "caption": "Developers aur freelancers, 2027 mein sab se zyada kya seekhna hai? 👇",
-          "comment": "",
-          "notes": [
-            "TikTok has no feed polls. Record 15 seconds asking this question on camera and pin the best comment. The answers tell us what to post in February."
-          ],
-          "docTitle": "",
-          "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
-          "assets": {}
         }
       ],
       "scripts": []
@@ -2577,7 +2577,7 @@
       "key": "whatsapp",
       "name": "WhatsApp",
       "meta": {
-        "range": "21 Dec 2026 – 16 Jan 2027",
+        "range": "24 Dec 2026 – 20 Jan 2027",
         "handle": "WhatsApp channel · Habib ur Rehman | Web Dev & Freelancing",
         "rhythm": [
           [
@@ -2609,8 +2609,8 @@
         {
           "n": 1,
           "week": "Week 1",
-          "day": "Mon",
-          "date": "21 Dec",
+          "day": "Thu",
+          "date": "24 Dec",
           "time": "9:00 PM",
           "format": "Image",
           "title": "Welcome",
@@ -2632,8 +2632,8 @@
         {
           "n": 2,
           "week": "Week 1",
-          "day": "Wed",
-          "date": "23 Dec",
+          "day": "Fri",
+          "date": "25 Dec",
           "time": "9:00 PM",
           "format": "Poll",
           "title": "Biggest challenge",
@@ -2844,10 +2844,10 @@
         },
         {
           "n": 12,
-          "week": "Week 4",
-          "day": "Sat",
-          "date": "16 Jan",
-          "time": "3:00 PM",
+          "week": "Week 5",
+          "day": "Wed",
+          "date": "20 Jan",
+          "time": "9:00 PM",
           "format": "Text",
           "title": "One month in",
           "caption": "One month of this channel 🎉\n\nThank you for being here. Coming next month:\n📌 One client-finding tip every week\n📌 One live Q&A every month\n📌 Free templates (proposal, pricing sheet)\n\nKnow someone starting freelancing? Send them this link:\nhttps://whatsapp.com/channel/0029Vb8zuRt4Y9ll40WLXI3F",
