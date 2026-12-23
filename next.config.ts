@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  headers: async () => [{ source: '/hub/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] }],
   webpack: (webpackConfig) => {
     webpackConfig.resolve.extensionAlias = {
       '.cjs': ['.cts', '.cjs'],
