@@ -41,6 +41,8 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: { card: 'summary_large_image', title, description: s.metaDescription || undefined, images: ['/og.png'] },
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
+    // Pinterest: proves the domain belongs to @hrrehmen
+    other: { 'p:domain_verify': '4ff5d0f7fd2eb0e9b0bf7690a18b4b41' },
   }
 }
 
