@@ -98,7 +98,7 @@ const PLATFORMS = [
       range: '24 Dec 2026 – 20 Jan 2027',
       handle: 'tiktok.com/@habiburrehman.tech',
       rhythm: [['Monday', '8:00 PM', 'Photo post'], ['Wednesday', '8:00 PM', 'Image or video'], ['Thursday', '8:00 PM', 'Video'], ['Saturday', '2:00 PM', 'Roman Urdu']],
-      tip: 'Hook in the first 2 seconds. Add a trending sound to every post, photo posts too. 3–5 hashtags, "link in bio". Stay 15 minutes after posting and reply to every comment.',
+      tip: 'Hook in the first 2 seconds. Add music to every post, photo posts too (TikTok Studio → Royalty-free sounds). 3–5 hashtags, "link in bio". Stay 15 minutes after posting and reply to every comment.',
       carousel: 'images',
     },
   },
