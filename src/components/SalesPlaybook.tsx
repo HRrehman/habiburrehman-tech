@@ -108,7 +108,7 @@ const MSGS: Msg[] = [
     key: 'jobs',
     label: 'Jobs',
     when: 'To a founder or recruiter who is hiring (search #4).',
-    text: "Hi [Name], saw you're hiring for [role]. I'm a full-stack developer (WordPress, Next.js, Node.js) with 6+ years and 2,000+ shipped projects, working remotely from Pakistan in US hours. Portfolio and CV: habiburrehman.cv. Open to a quick chat?",
+    text: "Hi [Name], saw you're hiring for [role]. I'm a full-stack developer (WordPress, Next.js, Node.js) with 6+ years and 2,000+ shipped projects, working remotely from Pakistan in US hours. Portfolio: habiburrehman.tech. Open to a quick chat?",
   },
   {
     key: 'gulf',
