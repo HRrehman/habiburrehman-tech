@@ -49,6 +49,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-lessons",
             "images": [
@@ -72,6 +74,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -95,6 +99,8 @@
           "notes": [],
           "docTitle": "WordPress or a custom web app? 6 questions",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-wed",
             "images": [
@@ -125,6 +131,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-thu",
             "images": [],
@@ -146,6 +154,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-thu",
             "images": [
@@ -169,6 +179,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -192,6 +204,8 @@
           "notes": [],
           "docTitle": "Slow WooCommerce store? Fix these 6 things first",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-mon",
             "images": [
@@ -222,6 +236,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "ai-mirror",
             "images": [
@@ -245,6 +261,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-wed",
             "images": [
@@ -268,6 +286,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-wed",
             "images": [],
@@ -289,6 +309,8 @@
           "notes": [],
           "docTitle": "Freelancing pricing: 5 ghaltiyan",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -318,6 +340,8 @@
           "notes": [],
           "docTitle": "7 AI automations for small businesses",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -349,6 +373,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-wed",
             "images": [
@@ -372,6 +398,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-thu",
             "images": [],
@@ -395,6 +423,8 @@
           ],
           "docTitle": "",
           "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -412,6 +442,8 @@
           ],
           "docTitle": "Website launch checklist: 12 checks",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -440,6 +472,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-thu",
             "images": [],
@@ -599,6 +633,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l1-hello",
             "images": [
@@ -622,6 +658,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-lessons",
             "images": [
@@ -645,6 +683,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l2-what-i-build",
             "images": [
@@ -675,6 +715,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -698,6 +740,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-wed",
             "images": [
@@ -730,6 +774,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-thu",
             "images": [],
@@ -751,6 +797,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-thu",
             "images": [
@@ -774,6 +822,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -797,6 +847,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-mon",
             "images": [
@@ -827,6 +879,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "ai-mirror",
             "images": [
@@ -850,6 +904,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-wed",
             "images": [
@@ -873,6 +929,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-wed",
             "images": [],
@@ -894,6 +952,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -923,6 +983,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -954,6 +1016,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-wed",
             "images": [
@@ -977,6 +1041,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-thu",
             "images": [],
@@ -1000,6 +1066,8 @@
           ],
           "docTitle": "",
           "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -1017,6 +1085,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -1045,6 +1115,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-thu",
             "images": [],
@@ -1104,6 +1176,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l1-hello",
             "images": [
@@ -1127,6 +1201,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-lessons",
             "images": [
@@ -1150,6 +1226,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l2-what-i-build",
             "images": [
@@ -1180,6 +1258,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -1203,6 +1283,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-wed",
             "images": [
@@ -1235,6 +1317,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-thu",
             "images": [],
@@ -1256,6 +1340,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-thu",
             "images": [
@@ -1279,6 +1365,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -1302,6 +1390,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-mon",
             "images": [
@@ -1332,6 +1422,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "ai-mirror",
             "images": [
@@ -1355,6 +1447,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-wed",
             "images": [
@@ -1378,6 +1472,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-wed",
             "images": [],
@@ -1399,6 +1495,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -1428,6 +1526,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -1459,6 +1559,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-wed",
             "images": [
@@ -1482,6 +1584,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-thu",
             "images": [],
@@ -1505,6 +1609,8 @@
           ],
           "docTitle": "",
           "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -1522,6 +1628,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -1550,6 +1658,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-thu",
             "images": [],
@@ -1609,6 +1719,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l1-hello",
             "images": [
@@ -1632,6 +1744,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-lessons",
             "images": [
@@ -1655,6 +1769,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l2-what-i-build",
             "images": [
@@ -1685,6 +1801,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -1708,6 +1826,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-wed",
             "images": [
@@ -1738,6 +1858,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-thu",
             "images": [],
@@ -1759,6 +1881,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-thu",
             "images": [
@@ -1782,6 +1906,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -1805,6 +1931,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-mon",
             "images": [
@@ -1835,6 +1963,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "ai-mirror",
             "images": [
@@ -1858,6 +1988,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-wed",
             "images": [
@@ -1881,6 +2013,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-wed",
             "images": [],
@@ -1902,6 +2036,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -1931,6 +2067,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -1962,6 +2100,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-wed",
             "images": [
@@ -1985,6 +2125,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-thu",
             "images": [],
@@ -2008,6 +2150,8 @@
           ],
           "docTitle": "",
           "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 1 week",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2023,6 +2167,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -2051,6 +2197,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-thu",
             "images": [],
@@ -2108,6 +2256,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2123,6 +2273,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2138,6 +2290,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2155,6 +2309,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
         }
       ],
@@ -2208,6 +2364,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l1-hello",
             "images": [
@@ -2233,6 +2391,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-lessons",
             "images": [
@@ -2258,6 +2418,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l2-what-i-build",
             "images": [
@@ -2290,6 +2452,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -2315,6 +2479,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-wed",
             "images": [
@@ -2348,6 +2514,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "reel3",
             "images": [],
@@ -2372,6 +2540,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-thu",
             "images": [],
@@ -2395,6 +2565,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-thu",
             "images": [
@@ -2420,6 +2592,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -2445,6 +2619,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-mon",
             "images": [
@@ -2477,6 +2653,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "ai-mirror",
             "images": [
@@ -2502,6 +2680,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-wed",
             "images": [
@@ -2527,6 +2707,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-wed",
             "images": [],
@@ -2550,6 +2732,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -2581,6 +2765,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -2614,6 +2800,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-wed",
             "images": [
@@ -2639,6 +2827,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-thu",
             "images": [],
@@ -2663,6 +2853,8 @@
           ],
           "docTitle": "",
           "poll": "AI automation · Next.js / React · Client hunting · Pricing & proposals · Duration: 24 hours",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2681,6 +2873,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -2711,6 +2905,8 @@
           ],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-thu",
             "images": [],
@@ -2768,6 +2964,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "l1-hello",
             "images": [
@@ -2793,6 +2991,8 @@
           ],
           "docTitle": "",
           "poll": "Finding clients · Pricing my work · Improving my skills · Getting paid (Payoneer etc.)",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2808,6 +3008,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w1-recap",
             "images": [
@@ -2831,6 +3033,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w2-sat",
             "images": [
@@ -2854,6 +3058,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "First international client · $1,000+ a month · Go full-time freelance · Start my own agency",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2869,6 +3075,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2884,6 +3092,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-mon",
             "images": [
@@ -2915,6 +3125,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "ChatGPT · Claude · Gemini · None yet",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -2930,6 +3142,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w3-sat",
             "images": [
@@ -2959,6 +3173,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {
             "dir": "w4-mon",
             "images": [
@@ -2987,6 +3203,8 @@
           "notes": [],
           "docTitle": "",
           "poll": "Finding clients · Pricing & proposals · AI automation · Next.js / React",
+          "board": "",
+          "link": "",
           "assets": {}
         },
         {
@@ -3002,7 +3220,345 @@
           "notes": [],
           "docTitle": "",
           "poll": "",
+          "board": "",
+          "link": "",
           "assets": {}
+        }
+      ],
+      "scripts": []
+    },
+    {
+      "key": "pinterest",
+      "name": "Pinterest",
+      "meta": {
+        "range": "29 Dec 2026 – 24 Jan 2027",
+        "handle": "pinterest.com/hrrehmen",
+        "rhythm": [
+          [
+            "Tuesday",
+            "9:00 PM",
+            "Pin"
+          ],
+          [
+            "Friday",
+            "9:00 PM",
+            "Pin"
+          ],
+          [
+            "Sunday",
+            "9:00 PM",
+            "Pin"
+          ],
+          [
+            "Later",
+            "2 per post",
+            "New blog posts"
+          ]
+        ],
+        "tip": "Pinterest is a search engine: put the words people search for in the title. Every pin needs its link and its board. No hashtags. Pinterest’s scheduler holds up to 10 pins at a time.",
+        "carousel": "images"
+      },
+      "banner": "",
+      "posts": [
+        {
+          "n": 1,
+          "week": "Week 1",
+          "day": "Tue",
+          "date": "29 Dec",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "Why Is My WordPress Site Slow? 5-Minute Checklist",
+          "caption": "Is your WordPress site slow? Run these 5 checks before you install another plugin: server response time (TTFB), active plugins, image sizes, number of requests, and page-builder add-ons. Fix them in the right order and most sites get noticeably faster without a redesign. Full step-by-step guide on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "WordPress Speed & Performance",
+          "link": "https://habiburrehman.tech/blog/your-wordpress-site-is-slow-heres-my-5-minute-diagnosis",
+          "assets": {
+            "dir": "p01-slow-site",
+            "images": [
+              "/hub/pinterest/p01-slow-site/p01-slow-site.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 2,
+          "week": "Week 1",
+          "day": "Fri",
+          "date": "1 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "WooCommerce Launch Checklist: Check This Before Going Live",
+          "caption": "Launching a WooCommerce store? Check payments, shipping, order emails, speed, backups and legal pages before you go live. This is the checklist I run on every online store, so launch day stays boring. Save this pin and read the full 25-point list on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "WooCommerce & Online Stores",
+          "link": "https://habiburrehman.tech/blog/the-woocommerce-launch-checklist-i-use-for-every-store",
+          "assets": {
+            "dir": "p02-woo-launch",
+            "images": [
+              "/hub/pinterest/p02-woo-launch/p02-woo-launch.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 3,
+          "week": "Week 1",
+          "day": "Sun",
+          "date": "3 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "7 AI Automations for Small Business Owners",
+          "caption": "Save hours every week with these 7 AI automations for small business: lead follow-up, website chatbot, appointment reminders, review requests, inbox triage, weekly reports and content repurposing. You can start with just one. See how each one works on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "AI Automation for Small Business",
+          "link": "https://habiburrehman.tech/blog/ai-automations-for-small-business",
+          "assets": {
+            "dir": "p03-ai-automations",
+            "images": [
+              "/hub/pinterest/p03-ai-automations/p03-ai-automations.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 4,
+          "week": "Week 2",
+          "day": "Tue",
+          "date": "5 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "WordPress or Custom Web App? How to Choose",
+          "caption": "WordPress or a custom web app for your business? Write down five things your users must be able to do. If most are read, browse or buy, start with WordPress. If most are log in and manage, you probably need a custom web app. Full comparison of cost, launch time and flexibility on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Web Design Tips for Business",
+          "link": "https://habiburrehman.tech/blog/wordpress-or-custom-web-app",
+          "assets": {
+            "dir": "p04-wp-vs-app",
+            "images": [
+              "/hub/pinterest/p04-wp-vs-app/p04-wp-vs-app.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 5,
+          "week": "Week 2",
+          "day": "Fri",
+          "date": "8 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "How to Speed Up a Slow WooCommerce Store",
+          "caption": "A slow online store loses customers between “Add to cart” and “Order received”. Here are 7 WooCommerce speed fixes in the order I apply them: hosting, caching, plugins, product images, database, cart requests and checkout. No redesign needed. Details on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "WooCommerce & Online Stores",
+          "link": "https://habiburrehman.tech/blog/how-i-took-a-woocommerce-store-from-9s-to-18s-without-a-redesign",
+          "assets": {
+            "dir": "p05-slow-store",
+            "images": [
+              "/hub/pinterest/p05-slow-store/p05-slow-store.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 6,
+          "week": "Week 2",
+          "day": "Sun",
+          "date": "10 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "5 Things That Make a Website Sell",
+          "caption": "What makes a small business website bring in customers? After 2,000+ website projects, I keep seeing the same 5 things: clarity before design, speed before features, one next step per page, proof before promises, and steady improvement after launch. Score your own homepage out of 5.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Web Design Tips for Business",
+          "link": "https://habiburrehman.tech/services",
+          "assets": {
+            "dir": "p06-sells",
+            "images": [
+              "/hub/pinterest/p06-sells/p06-sells.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 7,
+          "week": "Week 3",
+          "day": "Tue",
+          "date": "12 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "Elementor Design Tips: Make Your Site Look Custom",
+          "caption": "Make your Elementor website look custom and stay fast: set up a design system first, use containers, skip add-on packs, design for mobile first, break the grid on purpose and keep it easy to edit. 6 Elementor tips explained on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Web Design Tips for Business",
+          "link": "https://habiburrehman.tech/blog/elementor-sites-that-dont-look-like-elementor-sites",
+          "assets": {
+            "dir": "p07-elementor",
+            "images": [
+              "/hub/pinterest/p07-elementor/p07-elementor.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 8,
+          "week": "Week 3",
+          "day": "Fri",
+          "date": "15 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "How to Price Web Design Projects as a Freelancer",
+          "caption": "Freelance web designer or developer? Stop guessing your price. Estimate your hours, add 25% for revisions, multiply by your rate to get your floor, then compare it with the value to the client. Offer three packages and take a deposit. The full pricing method is on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Freelance Web Developer Tips",
+          "link": "https://habiburrehman.tech/blog/how-i-price-wordpress-projects-as-a-freelancer",
+          "assets": {
+            "dir": "p08-pricing",
+            "images": [
+              "/hub/pinterest/p08-pricing/p08-pricing.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 9,
+          "week": "Week 3",
+          "day": "Sun",
+          "date": "17 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "Free Website Launch Checklist & Freelancer Templates",
+          "caption": "Free toolkit for web designers and freelancers: a 40-point website launch checklist, a 5-minute speed diagnosis worksheet, a client onboarding kit and 20 AI prompts for developers. Enter your email once and everything unlocks.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Freelance Web Developer Tips",
+          "link": "https://habiburrehman.tech/toolkit",
+          "assets": {
+            "dir": "p09-toolkit",
+            "images": [
+              "/hub/pinterest/p09-toolkit/p09-toolkit.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 10,
+          "week": "Week 4",
+          "day": "Tue",
+          "date": "19 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "7 Freelancing Lessons From 2,000+ Web Projects",
+          "caption": "Freelancing tips from 6 years and 2,000+ web projects: speed beats perfection, communication is half the job, fast and boring wins, price the outcome, keep adding skills, teach what you learn, and let your reputation compound. Read the story behind each lesson on the blog.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "Freelance Web Developer Tips",
+          "link": "https://habiburrehman.tech/blog/from-a-30-website-to-2000-projects-what-i-learned",
+          "assets": {
+            "dir": "p10-lessons",
+            "images": [
+              "/hub/pinterest/p10-lessons/p10-lessons.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 11,
+          "week": "Week 4",
+          "day": "Fri",
+          "date": "22 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "WordPress Speed Optimization: What to Fix First",
+          "caption": "WordPress speed optimization works best in the right order: hosting, caching, images, plugins, then scripts. The first two give the biggest win for the least effort. Aim for a Largest Contentful Paint under 2.5 seconds on mobile, Google’s “good” mark for Core Web Vitals.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "WordPress Speed & Performance",
+          "link": "https://habiburrehman.tech/services/speed-core-web-vitals",
+          "assets": {
+            "dir": "p11-ttfb",
+            "images": [
+              "/hub/pinterest/p11-ttfb/p11-ttfb.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
+        },
+        {
+          "n": 12,
+          "week": "Week 4",
+          "day": "Sun",
+          "date": "24 Jan",
+          "time": "9:00 PM",
+          "format": "Pin",
+          "title": "How to Start With AI Automation in Your Business",
+          "caption": "New to AI automation? Start small. Pick one repetitive task that eats at least two hours a week, automate it, measure the time saved, then move to the next one. The goal isn’t to replace people. It’s to stop paying people to copy and paste.",
+          "comment": "",
+          "notes": [],
+          "docTitle": "",
+          "poll": "",
+          "board": "AI Automation for Small Business",
+          "link": "https://habiburrehman.tech/services/ai-automation",
+          "assets": {
+            "dir": "p12-chatbot",
+            "images": [
+              "/hub/pinterest/p12-chatbot/p12-chatbot.png"
+            ],
+            "cover": "",
+            "pdf": "",
+            "video": ""
+          }
         }
       ],
       "scripts": []

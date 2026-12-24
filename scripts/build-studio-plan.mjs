@@ -24,7 +24,7 @@ const posts = hub.platforms.flatMap((pf) => pf.posts.map((p) => {
     : images.slice(0, pf.key === 'whatsapp' ? 1 : pf.key === 'x' ? 4 : 10).map(jpg)
   const ready = !toRecord && pf.key !== 'github'
   const [day, mon] = p.date.split(' ')
-  const notes = [toRecord && 'Record this video first, then add it under Media.', poll && `Poll options: ${p.poll}. Polls can't be posted automatically: create it by hand.`, p.docTitle && `Document title: ${p.docTitle}`, ...p.notes].filter(Boolean).join('\n')
+  const notes = [toRecord && 'Record this video first, then add it under Media.', poll && `Poll options: ${p.poll}. Polls can't be posted automatically: create it by hand.`, p.docTitle && `Document title: ${p.docTitle}`, p.board && `Board: ${p.board}`, p.link && `Link: ${p.link}`, ...p.notes].filter(Boolean).join('\n')
   return {
     title: p.title.replace(/[“”]/g, '').slice(0, 200), platforms: [pf.key], format: FORMATS[p.format] || 'Post',
     status: ready ? 'scheduled' : 'draft', scheduled_on: `${MONTHS[mon]}-${day.padStart(2, '0')}`, scheduled_time: time24(p.time),

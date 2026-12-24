@@ -16,6 +16,8 @@ type Post = {
   notes: string[]
   docTitle: string
   poll: string
+  board: string
+  link: string
   assets: Assets
 }
 type Script = {
@@ -185,10 +187,24 @@ function Card({
         </div>
         <h3>{p.title}</h3>
 
+        {p.link &&
+          [
+            ['Title', p.title],
+            ['Link', p.link],
+            ['Board', p.board],
+          ].map(([label, text]) => (
+            <div className="hb-block sm" key={label}>
+              <div className="hb-bh">
+                <b>{label}</b>
+                <Copy text={text} />
+              </div>
+              <pre>{text}</pre>
+            </div>
+          ))}
         {p.caption && (
           <div className="hb-block">
             <div className="hb-bh">
-              <b>Caption</b>
+              <b>{p.link ? 'Description' : 'Caption'}</b>
               <Copy text={p.caption} />
             </div>
             <pre>{p.caption}</pre>

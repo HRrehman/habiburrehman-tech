@@ -118,6 +118,18 @@ const PLATFORMS = [
       carousel: 'images',
     },
   },
+  {
+    key: 'pinterest',
+    name: 'Pinterest',
+    dir: path.join(ROOT, 'Social/Pinterest'),
+    meta: {
+      range: '29 Dec 2026 – 24 Jan 2027',
+      handle: 'pinterest.com/hrrehmen',
+      rhythm: [['Tuesday', '9:00 PM', 'Pin'], ['Friday', '9:00 PM', 'Pin'], ['Sunday', '9:00 PM', 'Pin'], ['Later', '2 per post', 'New blog posts']],
+      tip: 'Pinterest is a search engine: put the words people search for in the title. Every pin needs its link and its board. No hashtags. Pinterest’s scheduler holds up to 10 pins at a time.',
+      carousel: 'images',
+    },
+  },
 ]
 
 const copy = (from, to) => {
@@ -158,6 +170,8 @@ function parse(platform) {
         notes: [],
         docTitle: '',
         poll: '',
+        board: '',
+        link: '',
         assets: {},
       }
       posts.push(cur)
@@ -184,6 +198,8 @@ function parse(platform) {
     if (asset && !cur.assets.dir) cur.assets.dir = asset[1]
     const poll = l.match(/^\*\*Poll options:\*\* (.+)$/)
     if (poll) cur.poll = poll[1].replace(/`/g, '')
+    const pin = l.match(/^\*\*(Board|Link):\*\* (.+)$/)
+    if (pin) cur[pin[1].toLowerCase()] = pin[2]
     const note = l.match(/^\*\*(Note|After posting|Why):\*\* (.+)$/)
     if (note) cur.notes.push(note[2])
   }
