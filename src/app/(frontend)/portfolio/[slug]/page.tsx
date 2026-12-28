@@ -6,6 +6,7 @@ import { Newsletter, ProjectCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { ButtonLink, PageHero, Stripes } from '@/components/ui'
 import { getProject, getProjects } from '@/lib/data'
+import { isSampleProject } from '@/lib/sampleProjects'
 import { pageMeta } from '@/lib/seo'
 import { JsonLd, PERSON_ID, breadcrumbs } from '@/components/JsonLd'
 
@@ -20,11 +21,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = await getProject((await params).slug)
   if (!project) return {}
-  return pageMeta({
+  const meta = pageMeta({
     title: project.seo?.metaTitle || (project.category ? `${project.title}: ${project.category} Project` : project.title),
     description: project.seo?.metaDescription || project.summary,
     path: `/portfolio/${project.slug}`,
   })
+  return isSampleProject(project.slug) ? { ...meta, robots: { index: false, follow: true } } : meta
 }
 
 export default async function ProjectPage({ params }: Props) {
