@@ -6,15 +6,16 @@ import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
 import { getMentorship, getSettings, getTestimonials, profilePhoto } from '@/lib/data'
 import { JsonLd, faqPage } from '@/components/JsonLd'
 import { Faq } from '@/components/Faq'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Web Developer Mentorship: 1-on-1 Calls',
   description:
     'One-on-one mentorship for freelancers and developers: landing clients, pricing, WordPress, full-stack and AI tools. Practical plans from a developer with 2,000+ projects.',
-  alternates: { canonical: '/mentorship' },
-}
+  path: '/mentorship',
+})
 
 export default async function MentorshipPage() {
   const [page, settings, testimonials] = await Promise.all([getMentorship(), getSettings(), getTestimonials()])

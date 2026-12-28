@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionConfig, Where } from 'payload'
 import { revalidateAfterChange, revalidateAfterDelete } from '../hooks/revalidate'
 import { seoFields, slugField } from './fields'
 
@@ -24,7 +24,10 @@ export const Posts: CollectionConfig = {
   },
   versions: { drafts: true },
   access: {
-    read: ({ req }) => (req.user ? true : { _status: { equals: 'published' } }),
+    read: ({ req }) =>
+      req.user
+        ? true
+        : ({ and: [{ _status: { equals: 'published' } }, { publishedAt: { less_than_equal: new Date().toISOString() } }] } as Where),
   },
   hooks: { afterChange: [revalidateAfterChange], afterDelete: [revalidateAfterDelete] },
   defaultSort: '-publishedAt',
@@ -44,7 +47,11 @@ export const Posts: CollectionConfig = {
     {
       name: 'publishedAt',
       type: 'date',
-      admin: { position: 'sidebar', date: { pickerAppearance: 'dayOnly' } },
+      admin: {
+        position: 'sidebar',
+        date: { pickerAppearance: 'dayAndTime' },
+        description: 'Pick a future date to schedule: the post goes live by itself then.',
+      },
       hooks: {
         beforeChange: [
           ({ value, siblingData }) =>

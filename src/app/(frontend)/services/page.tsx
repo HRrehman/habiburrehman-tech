@@ -2,15 +2,16 @@ import type { Metadata } from 'next'
 import { CtaBand, Newsletter, ServiceCard, TestimonialCard } from '@/components/Blocks'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
 import { getHome, getServices, getTestimonials, PROCESS } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Web Development Services: WordPress, Web Apps & AI',
   description:
     'WordPress websites, WooCommerce and Shopify stores, custom web apps and dashboards, AI automation, speed optimisation and website care. Fixed quotes, fast delivery.',
-  alternates: { canonical: '/services' },
-}
+  path: '/services',
+})
 
 export default async function ServicesPage() {
   const [services, testimonials, home] = await Promise.all([getServices(), getTestimonials(), getHome()])

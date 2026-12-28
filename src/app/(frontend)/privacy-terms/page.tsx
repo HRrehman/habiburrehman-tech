@@ -2,15 +2,16 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PageHero, Stripes } from '@/components/ui'
 import { getSettings } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Privacy Policy & Terms',
   description:
     'How habiburrehman.tech collects and protects your data, and the terms for using the site, the free toolkit, mentorship calls and project work.',
-  alternates: { canonical: '/privacy-terms' },
-}
+  path: '/privacy-terms',
+})
 
 const UPDATED = '10 December 2026'
 

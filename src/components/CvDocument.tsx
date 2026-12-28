@@ -53,7 +53,7 @@ function Mark() {
 }
 
 /** Two A4 pages. On screen they reflow for small viewports; in print each is exactly one sheet. */
-export function CvDocument() {
+export function CvDocument({ nameAs: Name = 'h1' }: { nameAs?: 'h1' | 'div' }) {
   const c = CV.contact
   const [current, pixelpk, redPanda] = CV.experience
   return (
@@ -66,7 +66,7 @@ export function CvDocument() {
           </div>
           <div className="cv-id">
             <p className="cv-kicker">Curriculum Vitae</p>
-            <h1>{CV.name}</h1>
+            <Name className="cv-name">{CV.name}</Name>
             <h2>{CV.title}</h2>
             <p className="cv-tag">{CV.tagline}</p>
           </div>

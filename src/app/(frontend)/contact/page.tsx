@@ -4,13 +4,14 @@ import { ContactForm } from '@/components/Forms'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
 import { getServices, getSettings } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Contact: Start a Project',
   description:
     'Start a WordPress, web app or AI automation project, or book a mentorship call with Habib ur Rehman. Replies within 24 hours.',
-  alternates: { canonical: '/contact' },
-}
+  path: '/contact',
+})
 
 type Props = { searchParams: Promise<{ type?: string; service?: string }> }
 

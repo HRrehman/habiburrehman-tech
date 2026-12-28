@@ -4768,7 +4768,7 @@ main > * + * { margin-top: -1px; }
   text-transform: uppercase;
   color: var(--sage);
 }
-.cv-id h1 {
+.cv-id .cv-name {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 600;
@@ -4970,7 +4970,7 @@ main > * + * { margin-top: -1px; }
   .cv-doc { width: 100%; gap: 22px; }
   .cv-page { width: 100%; height: auto; border-radius: 18px; }
   .cv-top { flex-direction: column; align-items: flex-start; gap: 16px; padding: 26px 20px 22px; }
-  .cv-id h1 { font-size: 32px; }
+  .cv-id .cv-name { font-size: 32px; }
   .cv-mark { top: 20px; right: 20px; }
   .cv-contact { padding: 12px 20px; flex-direction: column; }
   .cv-body { grid-template-columns: 1fr; }

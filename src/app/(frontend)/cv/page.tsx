@@ -3,14 +3,14 @@ import { CvDocument } from '@/components/CvDocument'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
 import { CV_PDF } from '@/lib/cv'
+import { pageMeta } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'CV · Full-Stack Web Developer',
   description:
     'CV of Habib ur Rehman: full-stack web developer and WordPress expert with 6+ years of experience, 2,000+ projects, custom web apps and AI automation. View online or download the PDF.',
-  alternates: { canonical: '/cv' },
-  openGraph: { title: 'Habib ur Rehman · CV', url: '/cv' },
-}
+  path: '/cv',
+})
 
 export default function CvPage() {
   return (
@@ -33,7 +33,7 @@ export default function CvPage() {
       <Stripes />
       <section className="section on-light cv-section">
         <div className="cv-wrap">
-          <CvDocument />
+          <CvDocument nameAs="div" />
           <div className="cv-after">
             <a className="btn" href={CV_PDF} download>
               Download CV (PDF) <Icon name="arrow" />

@@ -8,15 +8,16 @@ import { PageHero, Stripes } from '@/components/ui'
 import { TOOL_CATEGORIES } from '@/collections/Tools'
 import { getHome, getTools } from '@/lib/data'
 import { TOOLKIT } from '@/lib/toolkit'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Free Developer Toolkit: Checklists, Templates & AI Prompts',
   description:
     'Free website launch checklist, WordPress speed worksheet, client onboarding kit and 20 AI prompts for developers, plus the tools I use to build websites, web apps and automations.',
-  alternates: { canonical: '/toolkit' },
-}
+  path: '/toolkit',
+})
 
 export default async function ToolkitPage() {
   const [tools, home] = await Promise.all([getTools(), getHome()])

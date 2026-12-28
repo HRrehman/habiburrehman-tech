@@ -59,6 +59,12 @@ export const getProject = cache(async (slug: string) =>
     .then((r) => r.docs[0] ?? null),
 )
 
+/** Published and due: a post with a future date goes live by itself on that day (pages refresh hourly). */
+const livePosts = () => ({
+  _status: { equals: 'published' as const },
+  publishedAt: { less_than_equal: new Date().toISOString() },
+})
+
 export const getPosts = cache(async (limit = 100) =>
   (await payload())
     .find({
@@ -66,7 +72,7 @@ export const getPosts = cache(async (limit = 100) =>
       sort: '-publishedAt',
       limit,
       depth: 1,
-      where: { _status: { equals: 'published' } },
+      where: livePosts(),
     })
     .then((r) => r.docs),
 )
@@ -75,7 +81,7 @@ export const getPost = cache(async (slug: string) =>
   (await payload())
     .find({
       collection: 'posts',
-      where: { slug: { equals: slug }, _status: { equals: 'published' } },
+      where: { slug: { equals: slug }, ...livePosts() },
       limit: 1,
       depth: 1,
     })

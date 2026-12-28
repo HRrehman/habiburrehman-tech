@@ -3,10 +3,10 @@ import type { Payload, PayloadRequest } from 'payload'
 import { BLOG_POSTS } from './blog'
 import { toLexical } from './lexical'
 
-/** Creates or updates every post in BLOG_POSTS (matched by slug), with its branded cover image. */
-export async function applyBlog(payload: Payload, req?: PayloadRequest) {
+/** Creates or updates the posts in BLOG_POSTS (matched by slug), with their branded cover images. Pass slugs to touch only those. */
+export async function applyBlog(payload: Payload, req?: PayloadRequest, slugs?: string[]) {
   const ctx = { req, overrideAccess: true, depth: 0 } as const
-  for (const p of BLOG_POSTS) {
+  for (const p of BLOG_POSTS.filter((x) => !slugs || slugs.includes(x.slug))) {
     const existingMedia = await payload.find({ collection: 'media', where: { alt: { equals: p.cover.alt } }, limit: 1, ...ctx })
     const coverId =
       existingMedia.docs[0]?.id ??

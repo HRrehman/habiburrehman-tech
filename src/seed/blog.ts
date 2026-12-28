@@ -372,4 +372,241 @@ Most small-business automations cost a few dollars to a few tens of dollars a mo
 Use business APIs that don’t train on your data, keep accounts in your name, and only send each step the information it needs.
 `,
   },
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'how-much-does-a-website-cost',
+    title: 'How Much Does a Website Cost in 2027? An Honest Breakdown',
+    category: 'WordPress',
+    excerpt:
+      'Two quotes for the same website can be ten times apart. Here is what you are really paying for, what I charge as a starting point, and how to compare quotes without getting burned.',
+    metaTitle: 'How Much Does a Website Cost in 2027? Honest Guide',
+    metaDescription:
+      'What a business website, online store or web app really costs in 2027: starting prices, the yearly costs people forget, and how to compare two quotes fairly.',
+    readTime: 6,
+    publishedAt: '2026-12-28T04:00:00Z',
+    cover: { file: 'blog-website-cost.png', alt: 'Price tag graphic for a guide to website costs in 2027', kicker: 'Pricing', title: 'What does a website really cost?', tone: 'orange', icon: 'tag' },
+    body: `
+Ask three developers for a price and you can get three numbers that look like they belong to different projects. Usually nobody is lying. They are pricing **different things** and calling all of them “a website”.
+Here is how I break it down for clients, with my own starting prices, so you can plan a budget before you talk to anyone.
+## The short answer
+These are the prices my own projects start from. Bigger scope costs more, and other developers will be higher or lower, but they give you a real reference point:
+- **WordPress business website:** from $299
+- **WooCommerce or Shopify store:** from $499
+- **AI automation or integration:** from $399
+- **Custom web app or dashboard:** from $1,200
+The full list, with what is included in each, is on my [services page](/services).
+## What actually changes the price
+### 1. The number of different page designs
+Ten service pages that share one layout are quick. Five pages that each need their own design are not. Count **layouts**, not pages.
+### 2. Who writes the content
+Waiting for text and photos is the most common reason a website runs late. If the developer has to write and source everything, that is extra work, and it should be in the quote.
+### 3. What the site has to do
+Reading is cheap. Doing is expensive. Bookings, payments, logins, memberships, multiple languages and connections to other software each add setup and testing.
+### 4. Moving from an old site
+Keeping your Google rankings during a move means mapping every old address to a new one. It is careful work, and skipping it is how businesses lose traffic.
+## The yearly costs people forget
+The build is a one-time cost. Running the site is not. Ask about these before you sign anything:
+- **Domain name:** renewed every year.
+- **Hosting:** monthly or yearly. The cheapest plan is often the reason a site is slow.
+- **Premium plugins or themes:** many are yearly licences.
+- **Maintenance:** updates, backups and security, done by you or by someone you pay.
+> Always ask: “What will this website cost me in its second year?” The answer tells you a lot about the person quoting.
+## How to compare two quotes fairly
+Put them side by side and check that both answer these questions:
+1. How many layouts are being designed, and how many rounds of changes are included?
+2. Is the mobile version designed, or just “responsive”?
+3. Are speed, basic SEO and tracking included?
+4. Who owns the domain, the hosting account and the files? It should be **you**.
+5. What happens in the first 30 days after launch if something breaks?
+A cheap quote that skips three of these is not cheaper. You will pay for the missing parts later.
+## How to spend less without getting less
+- **Launch smaller.** A strong home page, one page per main service and a contact page beats fifteen thin pages.
+- **Have your text and photos ready** before the project starts.
+- **Choose WordPress if your site is mainly content.** You only need custom code when your users have to log in and do things. This guide helps you decide: [WordPress or a custom web app](/blog/wordpress-or-custom-web-app).
+- **Ask for a fixed price** with a written scope, so there are no surprises.
+## Get a number for your project
+Send me two or three lines about your business and what the website should achieve, and I’ll reply with a fixed quote and an honest opinion on what you can leave out for now. [Tell me about your project](/contact).
+## FAQ
+### Why do some developers charge ten times more for the same website?
+Often it is not the same website. Strategy, custom design, copywriting, testing and support after launch take time, and some quotes include them while others leave them out.
+### Is a free website builder good enough?
+For testing an idea, yes. Once customers find you through Google or you need your own features, the limits usually cost more than a proper site would have.
+### How long does a business website take?
+Most of my WordPress business websites take 5 to 14 days once the content is ready.
+`,
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'why-your-website-is-not-getting-customers',
+    title: 'Why Your Website Isn’t Getting Customers (and What to Fix First)',
+    category: 'WordPress',
+    excerpt:
+      'A website with no enquiries has one of two problems: nobody is coming, or people come and leave. Find out which one you have in ten minutes, then fix the right thing.',
+    metaTitle: 'Website Not Getting Customers? What to Fix First',
+    metaDescription:
+      'Your website looks fine but brings no enquiries? Work out whether you have a traffic problem or a trust problem, then fix these seven things in the right order.',
+    readTime: 6,
+    publishedAt: '2027-01-04T04:00:00Z',
+    cover: { file: 'blog-no-customers.png', alt: 'Magnet graphic for a guide on turning website visitors into customers', kicker: 'Growth', title: 'Why your website gets no customers', tone: 'forest', icon: 'magnet' },
+    body: `
+Think of your website as a net and your visitors as the water. A perfect net in an empty pond catches nothing. A net full of holes in a busy river catches nothing either. The result looks the same, but the fix is completely different.
+So before you redesign anything, find out **which problem you have**.
+## Step 1: Traffic problem or website problem?
+Open your analytics and look at the last 30 days. If you have no analytics, install it today; without it you are guessing.
+- **Very few visitors:** you have a traffic problem. A new design will not help yet.
+- **Plenty of visitors, hardly any enquiries:** you have a website problem. More ads will only waste money.
+As a rough guide, if a few hundred people who could really buy from you visited and nobody contacted you, look at the website first.
+## If visitors come but don’t contact you
+### 1. The first screen doesn’t say what you do
+A stranger should understand three things without scrolling: what you do, who it is for and what to do next. “Welcome to our website” says none of them.
+### 2. There are too many choices
+Five buttons give people five reasons to do nothing. Pick **one main action** for each page: call, book, or ask for a quote.
+### 3. There is no reason to trust you
+Show real reviews with names, real photos, real work and a clear way to reach you. One true, specific result is stronger than a paragraph of “quality solutions”.
+### 4. The page is slow on a phone
+Test it on mobile data, not on your office Wi-Fi. If it takes more than a few seconds, people leave before they read a word. My [5-minute speed diagnosis](/blog/your-wordpress-site-is-slow-heres-my-5-minute-diagnosis) shows you where the time goes.
+### 5. The form asks for too much, or doesn’t work
+Name, contact and one question are enough to start. And test it: send yourself a message today. I regularly find forms whose emails have been going to spam for months.
+## If hardly anyone visits
+### 6. Google has no page to show
+If you offer six services on one page, Google has nothing specific to rank. Give every main service **its own page**, written in the words your customers type. Then answer their common questions in short articles.
+### 7. You aren’t sending anyone
+A new website does not bring traffic on its own. Start with what is free: a complete Google Business Profile if you serve a local area, your link on every social profile, and useful posts where your customers already spend time. Add ads once the page is proven to convert.
+> Fix the holes first, then add water.
+## What to fix first
+If you only have one afternoon, do it in this order:
+1. Send a test message through your own form.
+2. Rewrite the first screen so it says what you do and for whom.
+3. Keep one main button.
+4. Add your two best reviews near that button.
+5. Check the page on a phone, on mobile data.
+None of that needs a redesign.
+## Want a second pair of eyes?
+Send me your link and I’ll tell you the first thing I would fix. If the site needs more than small changes, my [WordPress website service](/services/custom-wordpress-development) covers the structure, design, speed and SEO basics in one fixed price. [Send me your website](/contact).
+## FAQ
+### How long until a new website brings customers?
+From ads or your existing audience, it can be the same week. From Google search, expect months, not days, and steady work on useful pages.
+### Do I need a new website or just changes?
+If the site is editable, loads reasonably fast and works on mobile, changes are usually enough. If every small edit is a struggle, a rebuild pays off.
+### How many enquiries should my website bring?
+It depends on your price and your market. Measure your own number this month, improve one thing, and compare it next month.
+`,
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'woocommerce-vs-shopify',
+    title: 'WooCommerce vs Shopify: Which One Is Right for Your Store?',
+    category: 'WooCommerce',
+    excerpt:
+      'I build on both, so I have no side to defend. Here is how WooCommerce and Shopify really compare on cost, control, upkeep and SEO, and a simple way to choose.',
+    metaTitle: 'WooCommerce vs Shopify: How to Choose for Your Store',
+    metaDescription:
+      'WooCommerce or Shopify? A fair comparison of cost, control, maintenance, payments and SEO from a developer who builds on both, plus a two-minute way to decide.',
+    readTime: 6,
+    publishedAt: '2027-01-11T04:00:00Z',
+    cover: { file: 'blog-woo-vs-shopify.png', alt: 'Shopping cart graphic comparing WooCommerce and Shopify', kicker: 'WooCommerce', title: 'WooCommerce or Shopify?', tone: 'pine', icon: 'cart' },
+    body: `
+Most comparisons of WooCommerce and Shopify are written by someone who earns a commission from one of them. I build stores on both, so here is the version I give clients on a call.
+**The short version:** Shopify is a shop you rent. WooCommerce is a shop you own. Renting is easier. Owning gives you more control, and more responsibility.
+## Cost
+Shopify charges a monthly fee, and depending on how you take payments it can also charge a fee on each sale. Paid apps are usually monthly too, and they add up quietly.
+WooCommerce itself is free. You pay for hosting, your domain, and any premium extensions, and those are often yearly licences. You also need someone to keep it updated.
+- **Small, simple store:** the total is often similar. Shopify is more predictable.
+- **Store with many special features:** WooCommerce is often cheaper to run, because you aren’t renting every feature monthly.
+Prices change, so compare today’s plans on both sites with **your** list of features, not with a generic table.
+## Control
+WooCommerce lets you change almost anything: the checkout, product options, pricing rules, how orders flow into your other systems. Your data sits in your own database.
+Shopify is flexible inside its own rules. For most shops those rules are fine. When they aren’t, you are waiting for an app or paying for a higher plan.
+## Upkeep
+This is where Shopify wins clearly. Hosting, security and updates are handled for you.
+With WooCommerce, updates, backups and security are your job, or the job of someone you pay. A neglected WooCommerce store gets slow and risky. If nobody will look after it, choose Shopify or get a [care plan](/services/care-security-maintenance).
+## Speed
+Both can be fast, and both can be ruined by too many add-ons. Shopify’s hosting is good by default. WooCommerce depends on yours. If your store is already slow, start with these [WooCommerce speed fixes](/blog/how-i-took-a-woocommerce-store-from-9s-to-18s-without-a-redesign).
+## SEO and content
+Both can rank well. WordPress has the edge if content is a big part of how you sell: guides, comparisons, recipes, lookbooks. Shopify’s blog does the job but is basic.
+## Payments
+Check this one before anything else. Not every payment option is available in every country, and it can decide the question for you. WooCommerce has more freedom to connect local gateways and cash on delivery.
+## Choose Shopify if
+- You want to launch quickly and never think about hosting
+- You sell a normal product range with normal options
+- Nobody on your team is technical
+- A fixed monthly bill suits you
+## Choose WooCommerce if
+- You already have a WordPress site that brings traffic
+- You need custom product options, pricing rules or integrations
+- Content is a big part of your marketing
+- You want to own the whole system
+> The best platform is the one your team will actually keep up to date.
+## Still unsure?
+Tell me what you sell, where you sell it and roughly how many products you have, and I’ll tell you which one I would pick and why. My [store development service](/services/woocommerce-stores) covers both. [Ask me about your store](/contact).
+And whichever you pick, go through this [launch checklist](/blog/the-woocommerce-launch-checklist-i-use-for-every-store) before you open the doors.
+## FAQ
+### Can I move from Shopify to WooCommerce later, or the other way?
+Yes. Products, customers and orders can be moved in both directions. Plan the redirects properly so you keep your Google rankings.
+### Is WooCommerce secure?
+Yes, if it is kept updated, runs on good hosting and has backups. Most problems come from old plugins, not from WooCommerce itself.
+### Which is better for a very small shop?
+If you want zero maintenance, Shopify. If you already have a WordPress website, adding WooCommerce is usually the simplest step.
+`,
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'redesign-website-without-losing-seo',
+    title: 'How to Redesign Your Website Without Losing Your Google Rankings',
+    category: 'WordPress',
+    excerpt:
+      'A redesign can wipe out years of Google traffic in one afternoon. It almost always comes down to a few skipped steps. Here is the checklist to follow before, during and after launch.',
+    metaTitle: 'Website Redesign Without Losing SEO: A Checklist',
+    metaDescription:
+      'Redesigning your website? Keep your Google rankings with this checklist: record your best pages, keep URLs, set up 301 redirects and check the right things after launch.',
+    readTime: 6,
+    publishedAt: '2027-01-18T04:00:00Z',
+    cover: { file: 'blog-redesign-seo.png', alt: 'Checklist graphic for redesigning a website without losing SEO', kicker: 'SEO', title: 'Redesign without losing rankings', tone: 'cream', icon: 'check' },
+    body: `
+The new site looks great. A month later the phone is quiet, because half the pages Google used to send people to no longer exist.
+It is one of the most avoidable problems in web development. Google doesn’t punish a new design. It loses track of you when **addresses change, content disappears or the new site is accidentally hidden**. Here is how to prevent all three.
+## Before you design anything
+### 1. Write down what works today
+Open Google Search Console and export your pages by clicks for the last 12 months. Usually a small number of pages bring most of the traffic. Those are the pages you **protect**.
+### 2. Make a full list of your current addresses
+Crawl the site or export the sitemap. Every address on that list needs an answer: keep it, improve it, or redirect it.
+### 3. Take a full backup
+Files and database, stored somewhere other than the server. You want a way back.
+## While you build
+### 4. Keep the same addresses where you can
+If /services/web-design works, leave it alone. A “cleaner” address is almost never worth the risk.
+### 5. Keep the content that ranks
+You can rewrite and improve it. Don’t cut an 800-word page to two lines and a big photo because it looks modern. The words are why it ranks.
+### 6. Carry over titles and descriptions
+Page titles, meta descriptions, headings and image alt text are easy to forget when moving to a new theme.
+### 7. Build on a private copy
+Work on a staging site that search engines are told not to index. Then write in large letters on your launch list: **remove that setting**.
+## On launch day
+### 8. Add 301 redirects for every changed address
+A 301 tells Google the page moved for good. Point each old page to its **closest match**, not to the home page. Sending everything to the home page is treated much like a missing page.
+### 9. Make sure the site can be found
+In WordPress, check Settings → Reading and confirm that “Discourage search engines” is **off**. This one checkbox has cost businesses more traffic than any algorithm update I know of.
+### 10. Submit the new sitemap
+Add it in Search Console, then test your five most important pages with the URL inspection tool.
+## After launch
+- **Day 1:** click through your top 20 old addresses and confirm each one lands in the right place.
+- **Week 1:** check Search Console for “Not found” pages and add the redirects you missed.
+- **Weeks 2 to 6:** compare clicks with the same weeks before. Small movement is normal while Google re-reads the site.
+- **After that:** if an important page is still down, compare the old and new versions. Something was removed.
+> A redesign should change how your site looks, not what Google knows about you.
+## Do you even need a redesign?
+If the site is slow, fix the speed first; it is cheaper and safer. Start with [this 5-minute diagnosis](/blog/your-wordpress-site-is-slow-heres-my-5-minute-diagnosis). If it brings visitors but no enquiries, a clearer first screen and one main button may be enough.
+If you do need one, my [WordPress website service](/services/custom-wordpress-development) includes the redirect plan and the checks above. [Send me your current site](/contact) and I’ll tell you which pages to protect.
+## FAQ
+### How long does it take Google to accept a redesign?
+Expect some movement for a few weeks. If redirects are right and the content is still there, rankings normally settle.
+### Will changing my domain name hurt SEO?
+It is riskier than a redesign alone. Do it only with a good reason, redirect every page, and use the Change of Address tool in Search Console.
+### Can I recover traffic after a bad redesign?
+Often, yes. Restore the missing content and add the missing redirects, the sooner the better. An old backup or the Wayback Machine helps you find what was there.
+`,
+  },
 ]

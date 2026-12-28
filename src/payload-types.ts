@@ -183,6 +183,9 @@ export interface Post {
         | 'AI & Automation'
       )
     | null;
+  /**
+   * Pick a future date to schedule: the post goes live by itself then.
+   */
   publishedAt?: string | null;
   /**
    * Minutes (optional).

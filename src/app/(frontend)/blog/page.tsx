@@ -5,15 +5,16 @@ import { Newsletter, PostCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
 import { formatDate, getPosts, mediaUrl } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Blog: WordPress, Web Apps, AI & Freelancing',
   description:
     'Practical guides on WordPress speed, WooCommerce, custom web apps, AI automation and freelancing, from a developer with 2,000+ projects.',
-  alternates: { canonical: '/blog' },
-}
+  path: '/blog',
+})
 
 export default async function BlogPage() {
   const posts = await getPosts()

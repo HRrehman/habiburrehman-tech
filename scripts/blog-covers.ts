@@ -1,6 +1,6 @@
 /**
  * Renders branded 1600x900 blog covers into public/images/blog/ with headless Chromium.
- * Run: npx tsx scripts/blog-covers.ts
+ * Run: npx tsx scripts/blog-covers.ts [slug ...]   (no slug = all of them)
  */
 import fs from 'fs'
 import path from 'path'
@@ -15,6 +15,8 @@ const ICONS: Record<string, string> = {
   wrench: '<path d="M14.5 6.5a4 4 0 0 0 5 5L21 13l-8 8a2.8 2.8 0 0 1-4-4l8-8-1.5-1.5a4 4 0 0 1-5-5l2.5 2.5 2-.5.5-2-2.5-2.5"/>',
   check: '<rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3"/>',
   app: '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/><path d="M12.5 13h5M12.5 16.5h3"/>',
+  tag: '<path d="M3.5 12.2V5a1.5 1.5 0 0 1 1.5-1.5h7.2a2 2 0 0 1 1.4.6l6.8 6.8a2 2 0 0 1 0 2.8l-6.7 6.7a2 2 0 0 1-2.8 0l-6.8-6.8a2 2 0 0 1-.6-1.4Z"/><circle cx="8.5" cy="8.5" r="1.5"/>',
+  magnet: '<path d="M5 4h4v8a3 3 0 0 0 6 0V4h4v8a7 7 0 0 1-14 0V4Z"/><path d="M5 8h4M15 8h4"/>',
   ai: '<path d="M12 3.5 13.8 8.2 18.5 10 13.8 11.8 12 16.5 10.2 11.8 5.5 10 10.2 8.2Z"/><path d="M18.5 15.5 19.4 17.6 21.5 18.5 19.4 19.4 18.5 21.5 17.6 19.4 15.5 18.5 17.6 17.6Z"/>',
 }
 
@@ -62,7 +64,8 @@ h1 em{font-style:normal;color:${t.accent}}
 const exe = path.join(process.env.LOCALAPPDATA || '', 'ms-playwright', 'chromium-1248', 'chrome-win64', 'chrome.exe')
 const browser = await chromium.launch(fs.existsSync(exe) ? { executablePath: exe } : {})
 const page = await browser.newPage({ viewport: { width: 1600, height: 900 } })
-for (const p of BLOG_POSTS) {
+const only = process.argv.slice(2)
+for (const p of BLOG_POSTS.filter((x) => !only.length || only.includes(x.slug))) {
   await page.setContent(html(p), { waitUntil: 'load' })
   await page.evaluate(() => document.fonts.ready)
   await page.screenshot({ path: path.resolve('public/images/blog', p.cover.file) })

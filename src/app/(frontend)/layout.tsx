@@ -84,6 +84,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
       name: 'Habib ur Rehman',
       url: SITE_URL,
       publisher: { '@id': PERSON_ID },

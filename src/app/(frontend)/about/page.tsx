@@ -6,15 +6,16 @@ import { Icon } from '@/components/Icon'
 import { Headline, PageHero, Stripes } from '@/components/ui'
 import { CV } from '@/lib/cv'
 import { getAbout, getHome, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'About Habib ur Rehman, Full-Stack Web Developer',
   description:
     'Since 2019: 2,000+ projects, 1,500+ clients and a journey from WordPress to full-stack web apps and AI automation. The story of Habib ur Rehman, developer and mentor.',
-  alternates: { canonical: '/about' },
-}
+  path: '/about',
+})
 
 const DEFAULT_GALLERY = [
   ['/images/desk-code.webp', 'Habib coding at his desk'],

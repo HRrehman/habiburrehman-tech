@@ -7,6 +7,7 @@ import { Newsletter, PostCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { PageHero, Stripes } from '@/components/ui'
 import { formatDate, getPost, getPosts, getSettings, mediaUrl, profilePhoto } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 import { JsonLd, PERSON_ID, SITE_URL, breadcrumbs } from '@/components/JsonLd'
 
 export const revalidate = 3600
@@ -21,28 +22,30 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await getPost((await params).slug)
   if (!post) return {}
   const image = mediaUrl(post.coverImage, 'large')
-  return {
+  return pageMeta({
     title: post.seo?.metaTitle || post.title,
     description: post.seo?.metaDescription || post.excerpt,
-    alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: {
-      type: 'article',
-      title: post.seo?.metaTitle || post.title,
-      description: post.seo?.metaDescription || post.excerpt,
+    path: `/blog/${post.slug}`,
+    bareTitle: true,
+    image: image ? { url: image, width: 1600, height: 900, alt: post.title } : undefined,
+    article: {
       publishedTime: post.publishedAt ?? undefined,
       modifiedTime: post.updatedAt,
-      authors: ['Habib ur Rehman'],
       section: post.category ?? undefined,
-      images: image ? [{ url: image, width: 1600, height: 900, alt: post.title }] : undefined,
     },
-  }
+  })
 }
 
 export default async function PostPage({ params }: Props) {
   const post = await getPost((await params).slug)
   if (!post) notFound()
 
-  const related = (await getPosts(12)).filter((p) => p.id !== post.id).slice(0, 3)
+  // Same topic first, then the newest of the rest.
+  const more = (await getPosts()).filter((p) => p.id !== post.id)
+  const related = [
+    ...more.filter((p) => p.category === post.category),
+    ...more.filter((p) => p.category !== post.category),
+  ].slice(0, 3)
   const cover = mediaUrl(post.coverImage, 'large')
 
   return (
@@ -54,7 +57,7 @@ export default async function PostPage({ params }: Props) {
             '@type': 'BlogPosting',
             headline: post.seo?.metaTitle || post.title,
             description: post.seo?.metaDescription || post.excerpt,
-            image: cover ? [cover] : undefined,
+            image: cover ? [new URL(cover, SITE_URL).toString()] : undefined,
             datePublished: post.publishedAt ?? post.createdAt,
             dateModified: post.updatedAt,
             author: { '@id': PERSON_ID, '@type': 'Person', name: 'Habib ur Rehman', url: SITE_URL },

@@ -11,6 +11,7 @@ import * as migration_20261213_120000_about_refresh from './20261213_120000_abou
 import * as migration_20261218_120000_socials_refresh from './20261218_120000_socials_refresh';
 import * as migration_20261218_130000_booking_url from './20261218_130000_booking_url';
 import * as migration_20261219_120000_intro_call_announcement from './20261219_120000_intro_call_announcement';
+import * as migration_20261228_170000_weekly_blog_seo from './20261228_170000_weekly_blog_seo';
 
 export const migrations = [
   {
@@ -77,5 +78,10 @@ export const migrations = [
     up: migration_20261219_120000_intro_call_announcement.up,
     down: migration_20261219_120000_intro_call_announcement.down,
     name: '20261219_120000_intro_call_announcement',
+  },
+  {
+    up: migration_20261228_170000_weekly_blog_seo.up,
+    down: migration_20261228_170000_weekly_blog_seo.down,
+    name: '20261228_170000_weekly_blog_seo',
   },
 ];

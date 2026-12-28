@@ -4,15 +4,16 @@ import { PortfolioGrid } from '@/components/PortfolioGrid'
 import { ProjectCard } from '@/components/Blocks'
 import { PageHero, Stripes } from '@/components/ui'
 import { getProjects } from '@/lib/data'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Portfolio: Websites, Stores & Web Apps',
   description:
     'Selected WordPress websites, WooCommerce stores, web apps and automation projects by Habib ur Rehman, with the results they delivered.',
-  alternates: { canonical: '/portfolio' },
-}
+  path: '/portfolio',
+})
 
 export default async function PortfolioPage() {
   const projects = await getProjects()

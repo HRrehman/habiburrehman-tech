@@ -2,12 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { RichText } from '@payloadcms/richtext-lexical/react'
-import { CtaBand, Newsletter, ProjectCard, ServiceCard, TestimonialCard } from '@/components/Blocks'
+import { CtaBand, Newsletter, PostCard, ProjectCard, ServiceCard, TestimonialCard } from '@/components/Blocks'
 import { Icon } from '@/components/Icon'
 import { ButtonLink, Headline, PageHero, Stripes } from '@/components/ui'
-import { getProjects, getService, getServices, getTestimonials, PROCESS } from '@/lib/data'
+import { getPosts, getProjects, getService, getServices, getTestimonials, PROCESS } from '@/lib/data'
 import { JsonLd, PERSON_ID, SITE_URL, breadcrumbs, faqPage } from '@/components/JsonLd'
 import { Faq } from '@/components/Faq'
+import { pageMeta } from '@/lib/seo'
 
 export const revalidate = 3600
 
@@ -20,11 +21,21 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = await getService((await params).slug)
   if (!service) return {}
-  return {
+  return pageMeta({
     title: service.seo?.metaTitle || service.title,
     description: service.seo?.metaDescription || service.description,
-    alternates: { canonical: `/services/${service.slug}` },
-  }
+    path: `/services/${service.slug}`,
+  })
+}
+
+/** Blog categories that answer questions about each service, shown as guides on its page. */
+const GUIDES: Record<string, string[]> = {
+  'custom-wordpress-development': ['WordPress', 'Design'],
+  'custom-web-apps': ['Web Apps'],
+  'ai-automation': ['AI & Automation'],
+  'woocommerce-stores': ['WooCommerce'],
+  'speed-core-web-vitals': ['Performance', 'WooCommerce'],
+  'care-security-maintenance': ['WordPress', 'Performance'],
 }
 
 /** Puts the last word of a title in the highlight colour, e.g. "WooCommerce *Stores.*" */
@@ -38,11 +49,15 @@ export default async function ServicePage({ params }: Props) {
   const service = await getService((await params).slug)
   if (!service) notFound()
 
-  const [allServices, projects, testimonials] = await Promise.all([
+  const [allServices, projects, testimonials, posts] = await Promise.all([
     getServices(),
     getProjects(),
     getTestimonials(),
+    getPosts(),
   ])
+  const onTopic = (p: (typeof posts)[number]) => !!GUIDES[service.slug ?? '']?.includes(p.category ?? '')
+  // Matching guides first, topped up with the newest posts so the row is always full.
+  const guides = [...posts.filter(onTopic), ...posts.filter((p) => !onTopic(p))].slice(0, 3)
   const related = projects.filter((p) => p.category === service.relatedCategory).slice(0, 3)
   const shownProjects = related.length ? related : projects.slice(0, 3)
   const others = allServices.filter((s) => s.id !== service.id).slice(0, 3)
@@ -60,12 +75,12 @@ export default async function ServicePage({ params }: Props) {
             url: `${SITE_URL}/services/${service.slug}`,
             provider: { '@id': PERSON_ID },
             areaServed: 'Worldwide',
-            ...(service.startingPrice?.match(/$([d,]+)/)
+            ...(service.startingPrice?.match(/\$([\d,]+)/)
               ? {
                   offers: {
                     '@type': 'Offer',
                     priceCurrency: 'USD',
-                    price: service.startingPrice.match(/$([d,]+)/)![1].replace(/,/g, ''),
+                    price: service.startingPrice.match(/\$([\d,]+)/)![1].replace(/,/g, ''),
                     description: service.startingPrice,
                   },
                 }
@@ -212,6 +227,22 @@ export default async function ServicePage({ params }: Props) {
                 </h2>
               </div>
               <Faq items={service.faqs.map((x) => ({ question: x.question, answer: x.answer }))} />
+            </div>
+          )}
+
+          {guides.length > 0 && (
+            <div style={{ marginTop: 100 }}>
+              <div className="section-head" data-reveal>
+                <span className="eyebrow">From the Blog</span>
+                <h2>
+                  Helpful <span className="hl">guides.</span>
+                </h2>
+              </div>
+              <div className="cards-3 swipe">
+                {guides.map((p, i) => (
+                  <PostCard key={p.id} post={p} delay={i * 0.08} />
+                ))}
+              </div>
             </div>
           )}
 
