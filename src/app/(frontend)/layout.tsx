@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import React from 'react'
+import { Analytics } from '@vercel/analytics/next'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Blocks'
 import { Reveal } from '@/components/Reveal'
@@ -109,6 +110,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Footer />
         <Reveal />
         <WhatsAppButton number={s.whatsapp} photo={profilePhoto(s, 'thumb')} />
+        {/* Visitor counts without cookies. The privacy page describes this: keep both in step. */}
+        <Analytics />
       </body>
     </html>
   )

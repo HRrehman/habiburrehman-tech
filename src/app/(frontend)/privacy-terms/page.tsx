@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMeta({
   path: '/privacy-terms',
 })
 
-const UPDATED = '10 December 2026'
+const UPDATED = '29 December 2026'
 
 export default async function LegalPage() {
   const s = await getSettings()
@@ -58,6 +58,10 @@ export default async function LegalPage() {
             <li>
               <strong>Technical data:</strong> standard server logs (such as IP address and browser type) kept by the
               hosting provider for security and reliability.
+            </li>
+            <li>
+              <strong>Visit statistics:</strong> anonymous, cookie-free counts of page views, referring sites, country and
+              device type, through Vercel Web Analytics. They can’t be used to identify you or follow you to other sites.
             </li>
           </ul>
           <p>
