@@ -2,8 +2,9 @@ import type { Access, CollectionConfig } from 'payload'
 
 const signedIn: Access = ({ req }) => Boolean(req.user)
 
-// Submissions from the public site. Anyone may create; only signed-in admins can read or edit.
-const inboxAccess = { create: () => true, read: signedIn, update: signedIn, delete: signedIn }
+// Submissions from the public site. The forms save through server actions (overrideAccess) after their
+// spam checks, so the public API stays closed: only signed-in admins can create, read or edit here.
+const inboxAccess = { create: signedIn, read: signedIn, update: signedIn, delete: signedIn }
 
 export const Subscribers: CollectionConfig = {
   slug: 'subscribers',

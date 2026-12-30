@@ -9,37 +9,34 @@ const reduced = () => typeof window !== 'undefined' && window.matchMedia('(prefe
 export function Typewriter({ words, typeMs = 85, deleteMs = 45, holdMs = 1600 }: { words: string[]; typeMs?: number; deleteMs?: number; holdMs?: number }) {
   const first = words[0] ?? ''
   const [text, setText] = useState(first)
-  const state = useRef({ i: 0, deleting: false, started: false })
 
   useEffect(() => {
     if (words.length < 2 || reduced()) return
-    let t: ReturnType<typeof setTimeout>
-    const step = () => {
-      const st = state.current
-      const word = words[st.i]
-      setText((cur) => {
-        let next = cur
-        let delay = typeMs
-        if (!st.deleting) {
-          if (cur.length < word.length) next = word.slice(0, cur.length + 1)
-          else {
-            st.deleting = true
-            delay = holdMs
-          }
-        } else if (cur.length > 0) {
-          next = cur.slice(0, -1)
-          delay = deleteMs
-        } else {
-          st.deleting = false
-          st.i = (st.i + 1) % words.length
-          delay = 260
-        }
-        t = setTimeout(step, delay)
-        return next
-      })
-    }
     // Start by holding the server-rendered first word, then delete it.
-    state.current.deleting = true
+    let cur = words[0]
+    let i = 0
+    let deleting = true
+    let t: ReturnType<typeof setTimeout>
+    // Work out the next step here, not inside setText: React may run an updater more than once, and each
+    // extra run used to start another timer. The pile-up kept a submitted form stuck on “Sending…”.
+    const step = () => {
+      let delay = typeMs
+      if (deleting && cur) {
+        cur = cur.slice(0, -1)
+        delay = deleteMs
+      } else if (deleting) {
+        deleting = false
+        i = (i + 1) % words.length
+        delay = 260
+      } else if (cur.length < words[i].length) {
+        cur = words[i].slice(0, cur.length + 1)
+      } else {
+        deleting = true
+        delay = holdMs
+      }
+      setText(cur)
+      t = setTimeout(step, delay)
+    }
     t = setTimeout(step, holdMs)
     return () => clearTimeout(t)
   }, [words, typeMs, deleteMs, holdMs])

@@ -171,8 +171,10 @@ export function adminMessageEmail(m: MessageData) {
   return { subject, html, text }
 }
 
+/** Goes to an address nobody has verified, so it never repeats what was typed into the form. */
 export function visitorAutoReplyEmail(m: MessageData) {
-  const first = m.name.split(' ')[0]
+  const typed = m.name.split(' ')[0]
+  const first = /^[\p{L}\p{M}'’-]{2,20}$/u.test(typed) ? typed : 'friend'
   const subject = m.type === 'mentorship' ? `Got it, ${first}. Let’s plan your call.` : `Got your message, ${first}!`
   const next =
     m.type === 'mentorship'
@@ -183,14 +185,12 @@ export function visitorAutoReplyEmail(m: MessageData) {
     label: 'Message received',
     body: `${h1(`Thanks, ${esc(first)}. I’ve got it.`)}
       <p style="margin:0 0 6px;">${next}</p>
-      <p style="margin:0;color:${C.muted};">Here’s a copy of what you sent:</p>
-      ${quote(m.message)}
       <p style="margin:24px 0 0;">While you wait, have a look at some recent work:</p>
       ${button(`${SITE}/portfolio`, 'See the portfolio →')}
       <p style="margin:26px 0 0;">Talk soon,<br><strong style="font-family:${DISPLAY};font-size:18px;color:${C.forest};">Habib ur Rehman</strong><br>
       <span style="font-size:13.5px;color:${C.muted};">Full-stack web developer · WordPress expert · Mentor</span></p>`,
   })
-  const text = `Thanks, ${first}. I've got your message.\n\n${next}\n\nYour message:\n${m.message}\n\nTalk soon,\nHabib ur Rehman\n${SITE}`
+  const text = `Thanks, ${first}. I've got your message.\n\n${next}\n\nTalk soon,\nHabib ur Rehman\n${SITE}`
   return { subject, html, text }
 }
 
@@ -231,6 +231,21 @@ export function welcomeEmail(source: keyof typeof SOURCE_LABEL) {
   return { subject, html, text: toolkit ? `Your toolkit: ${SITE}/toolkit?unlocked=1#resources` : `Welcome! Latest posts: ${SITE}/blog` }
 }
 
+export function confirmEmail(source: keyof typeof SOURCE_LABEL, token: string) {
+  const link = `${SITE}/subscribe/confirm?t=${token}`
+  const what = source === 'toolkit' ? 'the free toolkit and my newsletter, Dil Ki Baat' : 'my newsletter, Dil Ki Baat'
+  const subject = 'Please confirm your email'
+  const html = layout({
+    preheader: 'One click and you’re in.',
+    label: 'Confirm',
+    body: `${h1('One click and you’re in.')}
+      <p style="margin:0;">Someone, hopefully you, asked for ${what} with this email address. Confirm it and you’re on the list.</p>
+      ${button(link, 'Confirm my email →')}
+      <p style="margin:22px 0 0;color:${C.muted};">Wasn’t you? Ignore this email. You won’t be added and I won’t write again. The link works for 7 days.</p>`,
+  })
+  return { subject, html, text: `Confirm your email: ${link}\n\nWasn’t you? Ignore this email and you won’t be added.` }
+}
+
 /* ---------------------------------- sending --------------------------------- */
 
 async function send(s: Settings, mail: { to: string | string[]; subject: string; html: string; text: string; replyTo?: string }) {
@@ -253,6 +268,30 @@ export async function notifyMessage(payload: Payload, m: MessageData) {
     res.forEach((r) => r.status === 'rejected' && payload.logger.error({ err: r.reason }, 'Email notification failed'))
   } catch (err) {
     payload.logger.error({ err }, 'Email notification failed')
+  }
+}
+
+/** True when the confirm email went out: without it nobody can join, so the form has to know. */
+export async function sendConfirmation(payload: Payload, email: string, source: keyof typeof SOURCE_LABEL, token: string) {
+  if (process.env.NODE_ENV === 'development') payload.logger.info(`Confirm link: /subscribe/confirm?t=${token}`)
+  try {
+    const s = await getEmailSettings(payload)
+    if (!s.enabled) return false
+    await send(s, { to: email, ...confirmEmail(source, token) })
+    return true
+  } catch (err) {
+    payload.logger.error({ err }, 'Confirm email failed')
+    return false
+  }
+}
+
+/** For someone already on the list who asks for the toolkit again. Never throws. */
+export async function sendWelcome(payload: Payload, email: string, source: keyof typeof SOURCE_LABEL) {
+  try {
+    const s = await getEmailSettings(payload)
+    if (s.enabled) await send(s, { to: email, ...welcomeEmail(source) })
+  } catch (err) {
+    payload.logger.error({ err }, 'Welcome email failed')
   }
 }
 

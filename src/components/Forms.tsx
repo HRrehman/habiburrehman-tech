@@ -4,12 +4,46 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useActionState, useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { sendMessage, subscribe, type FormState } from '@/app/(frontend)/actions'
+import { confirmSubscription, formToken, sendMessage, subscribe, type FormState } from '@/app/(frontend)/actions'
 import { Icon } from './Icon'
 
 const Honeypot = () => (
   <input type="text" name="company" tabIndex={-1} autoComplete="off" className="sr-only" aria-hidden="true" />
 )
+
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+/**
+ * Every submission carries a token the server gave this page a moment earlier (see lib/formGuard).
+ * It is fetched when the visitor first touches the form. The server refuses tokens younger than
+ * 2 seconds, so a very quick autofill + click waits here instead of seeing an error.
+ */
+function useGuarded(action: (prev: FormState, data: FormData) => Promise<FormState>) {
+  const token = useRef<{ value: Promise<string>; at: number } | null>(null)
+  const prepare = useCallback(() => {
+    if (token.current && Date.now() - token.current.at < 60 * 60_000) return token.current
+    const next = { value: formToken(), at: Date.now() }
+    next.value.catch(() => {
+      if (token.current === next) token.current = null
+    })
+    token.current = next
+    return next
+  }, [])
+  const guarded = useCallback(
+    async (prev: FormState, data: FormData): Promise<FormState> => {
+      try {
+        const t = prepare()
+        data.set('ft', await t.value)
+        await wait(Math.max(0, t.at + 3_000 - Date.now()))
+        return await action(prev, data)
+      } catch {
+        return { ok: false, message: 'That didn’t go through. Please reload the page and try again.' }
+      }
+    },
+    [action, prepare],
+  )
+  return { guarded, prepare }
+}
 
 export function SubscribeForm({
   source,
@@ -22,7 +56,8 @@ export function SubscribeForm({
   light?: boolean
   left?: boolean
 }) {
-  const [state, action, pending] = useActionState<FormState, FormData>(subscribe, null)
+  const { guarded, prepare } = useGuarded(subscribe)
+  const [state, action, pending] = useActionState<FormState, FormData>(guarded, null)
 
   // Toolkit sign-ups unlock the resources on this device straight away.
   useEffect(() => {
@@ -44,7 +79,7 @@ export function SubscribeForm({
   return (
     <div>
       {shown && <SuccessModal source={source} email={shown.email} onClose={close} />}
-      <form action={action} className={`subscribe${light ? ' light' : ''}${left ? ' left' : ''}`}>
+      <form action={action} onFocus={prepare} className={`subscribe${light ? ' light' : ''}${left ? ' left' : ''}`}>
         <label htmlFor={`email-${source}`} className="sr-only">
           Email address
         </label>
@@ -65,7 +100,7 @@ export function SubscribeForm({
       <p className={`form-note${left ? ' left' : ''} ${state ? (state.ok ? 'ok' : 'err') : ''}`} role="status">
         {state?.ok ? (
           <>
-            <Icon name="check" width={15} height={15} /> {source === 'toolkit' ? 'Unlocked on this device.' : 'You’re subscribed.'}
+            <Icon name="check" width={15} height={15} /> {source === 'toolkit' ? 'Unlocked. Check your inbox to confirm.' : 'Check your inbox to confirm.'}
           </>
         ) : (
           state?.message
@@ -122,12 +157,12 @@ function SuccessModal({ source, email, onClose }: { source: string; email?: stri
             <i key={i} style={{ '--a': `${i * 60}deg` } as React.CSSProperties} />
           ))}
         </div>
-        <span className="eyebrow">{toolkit ? 'Toolkit unlocked' : 'Welcome aboard'}</span>
-        <h3 id="ok-title">{toolkit ? 'You’re in. Everything is open.' : 'You’re on the list!'}</h3>
+        <span className="eyebrow">{toolkit ? 'Toolkit unlocked' : 'One more step'}</span>
+        <h3 id="ok-title">{toolkit ? 'Everything is open.' : 'Check your inbox.'}</h3>
         <p>
           {toolkit
-            ? 'All 4 resources are unlocked on this device. I’ve also emailed the links to '
-            : 'Thanks for subscribing. A welcome email with my free toolkit is on its way to '}
+            ? 'All 4 resources are unlocked on this device. To get the links by email too, confirm with the button I sent to '
+            : 'You’re almost in. Click the confirm button in the email I just sent to '}
           <b>{email || 'your inbox'}</b>.
         </p>
         {toolkit && (
@@ -158,6 +193,39 @@ function SuccessModal({ source, email, onClose }: { source: string; email?: stri
   )
 }
 
+export function ConfirmForm({ token }: { token: string }) {
+  const [state, action, pending] = useActionState<FormState, FormData>(confirmSubscription, null)
+  const text = { margin: '16px auto 34px', maxWidth: 480, color: 'var(--muted-dark)' }
+  const title = { fontSize: 'clamp(30px, 4vw, 48px)' }
+
+  if (state?.ok)
+    return (
+      <div role="status">
+        <h1 style={title}>You’re in.</h1>
+        <p style={text}>Your email is confirmed. A welcome email is on its way.</p>
+        <Link href="/toolkit?unlocked=1#resources" className="btn">
+          Open the free toolkit <Icon name="arrow" />
+        </Link>
+      </div>
+    )
+
+  return (
+    <form action={action}>
+      <h1 style={title}>Confirm your email.</h1>
+      <p style={text}>One click and you’re on the list for Dil Ki Baat: practical tips on websites, web apps and AI.</p>
+      <input type="hidden" name="t" value={token} />
+      <button className="btn" disabled={pending}>
+        {pending ? 'Confirming…' : 'Yes, add me'} <Icon name="arrow" />
+      </button>
+      {state && !state.ok && (
+        <p className="form-note err" role="alert">
+          {state.message}
+        </p>
+      )}
+    </form>
+  )
+}
+
 export function ContactForm({
   services,
   defaultType = 'project',
@@ -165,7 +233,8 @@ export function ContactForm({
   services: string[]
   defaultType?: string
 }) {
-  const [state, action, pending] = useActionState<FormState, FormData>(sendMessage, null)
+  const { guarded, prepare } = useGuarded(sendMessage)
+  const [state, action, pending] = useActionState<FormState, FormData>(guarded, null)
 
   if (state?.ok) {
     return (
@@ -178,7 +247,7 @@ export function ContactForm({
   }
 
   return (
-    <form action={action} className="form-card">
+    <form action={action} onFocus={prepare} className="form-card">
       <h3>Tell me about your project</h3>
       <div className="form-grid">
         <div className="field">

@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMeta({
   path: '/privacy-terms',
 })
 
-const UPDATED = '29 December 2026'
+const UPDATED = '30 December 2026'
 
 export default async function LegalPage() {
   const s = await getSettings()
@@ -53,11 +53,13 @@ export default async function LegalPage() {
               project type, service and budget.
             </li>
             <li>
-              <strong>Newsletter and toolkit sign-ups:</strong> your email address and which form you used.
+              <strong>Newsletter and toolkit sign-ups:</strong> your email address and which form you used, saved only
+              after you click the confirm link I email you.
             </li>
             <li>
               <strong>Technical data:</strong> standard server logs (such as IP address and browser type) kept by the
-              hosting provider for security and reliability.
+              hosting provider for security and reliability. The forms also use your IP address for a short time to
+              block spam; it isn’t saved with your message.
             </li>
             <li>
               <strong>Visit statistics:</strong> anonymous, cookie-free counts of page views, referring sites, country and
