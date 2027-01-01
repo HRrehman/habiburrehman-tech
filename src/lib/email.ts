@@ -74,7 +74,7 @@ function transport(s: Settings) {
   })
 }
 
-const from = (s: Settings) => `"${(s.fromName || 'Habib ur Rehman').replace(/"/g, '')}" <${s.fromEmail || s.username}>`
+const from = (s: Settings) => ({ name: s.fromName || 'Habib ur Rehman', address: s.fromEmail || s.username || '' })
 
 /* ---------------------------------- layout --------------------------------- */
 
@@ -248,7 +248,7 @@ export function confirmEmail(source: keyof typeof SOURCE_LABEL, token: string) {
 
 /* ---------------------------------- sending --------------------------------- */
 
-async function send(s: Settings, mail: { to: string | string[]; subject: string; html: string; text: string; replyTo?: string }) {
+async function send(s: Settings, mail: { to: string | string[]; subject: string; html: string; text: string; replyTo?: string | { name: string; address: string } }) {
   await transport(s).sendMail({ from: from(s), ...mail })
 }
 
@@ -262,7 +262,7 @@ export async function notifyMessage(payload: Payload, m: MessageData) {
     if (!s.enabled) return
     const jobs: Promise<unknown>[] = []
     if (s.notifyMessages !== false && recipients(s).length)
-      jobs.push(send(s, { to: recipients(s), replyTo: `"${m.name.replace(/"/g, '')}" <${m.email}>`, ...adminMessageEmail(m) }))
+      jobs.push(send(s, { to: recipients(s), replyTo: { name: m.name, address: m.email }, ...adminMessageEmail(m) }))
     if (s.autoReply) jobs.push(send(s, { to: m.email, ...visitorAutoReplyEmail(m) }))
     const res = await Promise.allSettled(jobs)
     res.forEach((r) => r.status === 'rejected' && payload.logger.error({ err: r.reason }, 'Email notification failed'))
