@@ -14,6 +14,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Old service pages Google still knows about
+  redirects: async () =>
+    ['custom-plugins-api-integrations', 'lms-membership-platforms'].map((slug) => ({
+      source: `/services/${slug}`,
+      destination: '/services/custom-wordpress-development',
+      permanent: true,
+    })),
   headers: async () => [{ source: '/hub/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] }],
   webpack: (webpackConfig) => {
     webpackConfig.resolve.extensionAlias = {
